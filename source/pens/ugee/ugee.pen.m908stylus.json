@@ -5,7 +5,23 @@
   "PenName": "M908 Stylus",
   "PenFamily": "",
   "ReleaseYear": "",
+  "PressureSensitive": "YES",
+  "Tilt": "YES",
+  "Hover": "YES",
   "_id": "a33cdf9e-b49d-45f1-b793-a2aa81cbfcdc",
   "_CreateDate": "2026-04-19T00:00:00.000Z",
-  "_ModifiedDate": "2026-04-19T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "STORE",
+      "URL": "https://shop.ugee.com/pages/m908-specifications",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.ugee.com/drawing-tablets/m908",
+      "ContentType": "HTML"
+    }
+  ],
+  "Notes": "UGEE's current M908 specifications advertise up to 16,384 pressure levels after a firmware upgrade and list PH23; this record does not establish the exact pen/firmware revision."
 }

@@ -7,9 +7,33 @@
       "PenName": "P01",
       "PenFamily": "",
       "ReleaseYear": "2018",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Weight": "10",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "ccc9f328-948a-4a80-ab7d-88c20fb1db94",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-09-25T00:56:56.027Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/p01-battery-free-stylus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/deco-fun-xs-s-l.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/star-g640-line-friends-edition.html",
+          "ContentType": "HTML"
+        }
+      ],
+      "Notes": "Tilt support depends on the pairing: Deco Fun S/L support tilt, but Deco Fun XS and Star G640 do not."
     },
     {
       "EntityId": "xppen.pen.p0116k",
@@ -18,9 +42,27 @@
       "PenName": "P01(16K)",
       "PenFamily": "",
       "ReleaseYear": "2024",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "16384",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "544a0e13-b1ce-4277-9f32-7cc86d85f223",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "STORE",
+          "URL": "https://www.xp-pen.com/store/buy/deco-640.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://www.xp-pen.com/Uploads/images/manual/deco640/Deco%20640%20User%20Manual%20%28Portuguese_la_pt%29.pdf#page=14",
+          "ContentType": "PDF"
+        }
+      ],
+      "Notes": "The Deco 640 specification calls the bundled pen P01(16K); the FAQ on the same page calls it PN01D."
     },
     {
       "EntityId": "xppen.pen.p02s",
@@ -29,9 +71,31 @@
       "PenName": "P02S",
       "PenFamily": "",
       "ReleaseYear": "2018",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Weight": "20",
+      "Hover": "YES",
       "_id": "a8e48cb0-4180-4d39-89c0-4d14382cee31",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/p02s-battery-stylus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/artist-22-pro.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://download01.xp-pen.com/file/2020/06/Artist%2022E%20Pro%20User%20Manual%28English%29.pdf#page=8",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.p03",
@@ -40,9 +104,32 @@
       "PenName": "P03",
       "PenFamily": "",
       "ReleaseYear": "2018",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Weight": "10",
+      "Hover": "YES",
       "_id": "ef761813-d601-49ce-958c-f966493e079b",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/p03-battery-free-stylus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/deco-01.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://download01.xp-pen.com/file/2020/06/Deco%2001%20User%20Manual%28English%29%20.pdf#page=14",
+          "ContentType": "PDF"
+        }
+      ],
+      "Notes": "XPPen describes the barrel as triangular."
     },
     {
       "EntityId": "xppen.pen.p05",
@@ -150,9 +237,38 @@
       "PenName": "P06",
       "PenFamily": "",
       "ReleaseYear": "",
+      "ButtonCount": "1",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Eraser": "YES",
+      "Weight": "10",
+      "Hover": "YES",
       "_id": "a44e5179-4796-4749-818d-82f2da1d25ed",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/p06-battery-free-stylus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/deco-02.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://download01.xp-pen.com/file/2020/06/Deco%2002%20User%20Manual%28English%29%20.pdf#page=8",
+          "ContentType": "PDF"
+        },
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://download01.xp-pen.com/file/2020/06/Deco%2002%20User%20Manual%28English%29%20.pdf#page=15",
+          "ContentType": "PDF"
+        }
+      ],
+      "Notes": "XPPen describes the barrel as hexagonal."
     },
     {
       "EntityId": "xppen.pen.p55c",
@@ -172,9 +288,27 @@
       "PenName": "PA1",
       "PenFamily": "",
       "ReleaseYear": "2019",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Weight": "13.3",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "ae3d3a7b-0bb1-4623-8778-979b44c72ddf",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/pa1-battery-free-stylus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/deco-pro-series-bluetooth.html",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.pa2",
@@ -183,9 +317,27 @@
       "PenName": "PA2",
       "PenFamily": "",
       "ReleaseYear": "2019",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Weight": "13.5",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "af190815-d858-4a75-bd46-379a9a9386fe",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/pa2-battery-free-stylus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "STORE",
+          "URL": "https://www.xp-pen.com/store/buy/artist-15_6pro.html",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.pa5",
@@ -194,9 +346,27 @@
       "PenName": "PA5",
       "PenFamily": "",
       "ReleaseYear": "2020",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Weight": "12.7",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "d2df048b-865b-4707-941f-5b201e5ce2e2",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/pa5-battery-free-stylus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/innovator-16.html",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.pa6",
@@ -205,9 +375,27 @@
       "PenName": "PA6",
       "PenFamily": "",
       "ReleaseYear": "2020",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Weight": "13.2",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "7ce2cd3a-142f-439e-ab30-c0aaf0ff6b4e",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/pa6-battery-free-stylus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/artist-24.html",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.pd04b",
@@ -407,9 +595,38 @@
       "PenName": "PH02",
       "PenFamily": "",
       "ReleaseYear": "2021",
+      "ButtonCount": "1",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Eraser": "YES",
+      "Weight": "14.6",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "652f6a0f-8f2b-44bf-9fd2-f0a46b84f170",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "STORE",
+          "URL": "https://www.xp-pen.com/store/buy/ph02-battery-free-stylus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/ph2-battery-free-stylus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "STORE",
+          "URL": "https://www.xp-pen.com/ie-store/buy/star-g960s-plus.html",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://download01.xp-pen.com/file/2020/04/Star%20G960S%26Star%20G960S%20Plus%20Manual%28English%29.pdf#page=12",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.ph10b",

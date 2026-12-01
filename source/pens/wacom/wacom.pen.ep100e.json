@@ -5,6 +5,7 @@
   "PenName": "Graphire1 pen",
   "PenFamily": "wacom.penfamily.wacom_ep",
   "ReleaseYear": "1999",
+  "PenTech": "PASSIVE_EMR",
   "ButtonCount": "2",
   "PressureSensitive": "YES",
   "PressureLevels": "512",
@@ -14,8 +15,15 @@
   "Length": "145",
   "Diameter": "12.5",
   "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "45e7f4d5-f3bf-43f5-9a8f-5d92d60b6fba",
   "_CreateDate": "2026-04-01T18:30:12.000Z",
-  "_ModifiedDate": "2026-05-11T19:24:15.137Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://101.wacom.com/productsupport/manual/GraphireManual.pdf",
+      "ContentType": "PDF"
+    }
+  ]
 }

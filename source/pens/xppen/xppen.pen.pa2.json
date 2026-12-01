@@ -5,7 +5,25 @@
   "PenName": "PA2",
   "PenFamily": "",
   "ReleaseYear": "2019",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Weight": "13.5",
+  "Tilt": "YES",
+  "Hover": "YES",
   "_id": "af190815-d858-4a75-bd46-379a9a9386fe",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/pa2-battery-free-stylus.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "STORE",
+      "URL": "https://www.xp-pen.com/store/buy/artist-15_6pro.html",
+      "ContentType": "HTML"
+    }
+  ]
 }

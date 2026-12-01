@@ -5,6 +5,7 @@
   "PenName": "Graphire4 pen",
   "PenFamily": "wacom.penfamily.wacom_ep",
   "ReleaseYear": "2005",
+  "PenTech": "PASSIVE_EMR",
   "ButtonCount": "2",
   "PressureSensitive": "YES",
   "PressureLevels": "512",
@@ -14,8 +15,15 @@
   "Length": "137.8",
   "Diameter": "12",
   "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "0ec200ea-d21d-4527-b0e5-b05131d24790",
   "_CreateDate": "2026-04-01T18:26:13.000Z",
-  "_ModifiedDate": "2026-05-11T19:24:15.137Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://101.wacom.com/productsupport/manual/G4Manual.pdf#page=45",
+      "ContentType": "PDF"
+    }
+  ]
 }

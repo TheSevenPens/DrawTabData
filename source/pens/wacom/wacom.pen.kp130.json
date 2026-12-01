@@ -5,6 +5,7 @@
   "PenName": "Intuos4 Inking Pen",
   "PenFamily": "wacom.penfamily.wacom_kpgen1",
   "ReleaseYear": "2005",
+  "PenTech": "PASSIVE_EMR",
   "ButtonCount": "0",
   "PressureSensitive": "YES",
   "PressureLevels": "2048",
@@ -13,9 +14,17 @@
   "Weight": "12",
   "Length": "151",
   "Diameter": "12.5",
+  "Tilt": "YES",
   "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "f5e2d9ca-fcd1-42a9-9eae-928ef8603253",
   "_CreateDate": "2026-04-01T09:11:12.000Z",
-  "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://cdn.wacom.com/f/manual/0x00b9/UM-EN.pdf#page=82",
+      "ContentType": "PDF"
+    }
+  ]
 }

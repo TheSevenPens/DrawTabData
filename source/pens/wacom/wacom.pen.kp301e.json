@@ -5,17 +5,26 @@
   "PenName": "Pro Pen Slim",
   "PenFamily": "wacom.penfamily.wacom_kpgen2",
   "ReleaseYear": "2010",
+  "PenTech": "PASSIVE_EMR",
   "ButtonCount": "2",
   "PressureSensitive": "YES",
   "PressureLevels": "8192",
   "Wheel": "NO",
   "Eraser": "YES",
+  "Shape": "THIN",
   "Weight": "12",
   "Length": "157",
   "Diameter": "10",
+  "Tilt": "YES",
   "BarrelRotation": "NO",
   "_id": "872e9815-b73f-411c-a355-92ffdabef543",
   "_CreateDate": "2026-04-01T09:11:12.000Z",
-  "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "STORE",
+      "URL": "https://estore.wacom.com/en-us/kp301e00dz.html",
+      "ContentType": "HTML"
+    }
+  ]
 }

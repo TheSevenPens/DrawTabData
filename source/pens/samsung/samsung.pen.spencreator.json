@@ -4,11 +4,28 @@
   "PenId": "SPENCREATOR",
   "PenName": "S Pen Creator",
   "PenFamily": "samsung.penfamily.spen",
+  "ReleaseYear": "",
+  "PressureSensitive": "YES",
+  "PressureLevels": "4096",
+  "Weight": "10.6",
+  "Length": "153.35",
+  "Tilt": "YES",
   "Tags": [
     "UDEMR"
   ],
-  "ReleaseYear": "",
   "_id": "992a52af-e558-46d9-8f45-13841364a25a",
   "_CreateDate": "2026-04-01T21:04:23.000Z",
-  "_ModifiedDate": "2026-05-10T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.samsung.com/us/mobile-accessories/galaxy-s-pen-creator-edition-sku-ej-p5600swegus/",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://images.samsung.com/is/content/samsung/assets/jp/explore/news/galaxy-tab-s9-fe/NewsRelease_galaxy-tab-s9-fe_231012_v1.pdf#page=10",
+      "ContentType": "PDF"
+    }
+  ]
 }

@@ -5,7 +5,22 @@
   "PenName": "U-Pencil",
   "PenFamily": "",
   "ReleaseYear": "",
+  "PressureSensitive": "YES",
+  "PressureLevels": "4096",
+  "Tilt": "YES",
   "_id": "a3498b9f-38f2-430b-a2f2-fbe78d5a0187",
   "_CreateDate": "2026-04-03T05:56:10.000Z",
-  "_ModifiedDate": "2026-04-03T05:56:10.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.ugee.com/drawing-pad/ut2",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.ugee.com/drawing-pad/ut3",
+      "ContentType": "HTML"
+    }
+  ]
 }

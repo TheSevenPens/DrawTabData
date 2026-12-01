@@ -7,12 +7,25 @@
       "PenName": "Mars Lumograph Digital",
       "PenFamily": "staedtler.penfamily.udemr",
       "ReleaseYear": "",
+      "ButtonCount": "0",
+      "PressureSensitive": "YES",
+      "PressureLevels": "4096",
+      "Eraser": "NO",
+      "Weight": "8.7",
+      "Length": "175",
       "Tags": [
         "UDEMR"
       ],
       "_id": "a1e4a3c7-6f4f-48ce-8c30-0c7f8979f1f0",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-28T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.staedtler.com/us/en/discover/noris-digital/",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "staedtler.pen.norisdigital",
@@ -21,12 +34,25 @@
       "PenName": "Noris Digital",
       "PenFamily": "staedtler.penfamily.udemr",
       "ReleaseYear": "",
+      "ButtonCount": "0",
+      "PressureSensitive": "YES",
+      "PressureLevels": "4096",
+      "Eraser": "NO",
+      "Weight": "8.7",
+      "Length": "175",
       "Tags": [
         "UDEMR"
       ],
       "_id": "5a1e298a-a2bd-4ddd-be16-7da4ea6c4206",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-28T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.staedtler.com/us/en/discover/noris-digital/",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "staedtler.pen.norisdigitaljumbo",
@@ -35,12 +61,25 @@
       "PenName": "Noris Digital Jumbo",
       "PenFamily": "staedtler.penfamily.udemr",
       "ReleaseYear": "",
+      "ButtonCount": "0",
+      "PressureSensitive": "YES",
+      "PressureLevels": "4096",
+      "Eraser": "YES",
+      "Weight": "10",
+      "Length": "140",
       "Tags": [
         "UDEMR"
       ],
       "_id": "55f04ad6-036c-4ee4-b879-7534812e16be",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-28T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.staedtler.com/us/en/discover/noris-digital/",
+          "ContentType": "HTML"
+        }
+      ]
     }
   ]
 }

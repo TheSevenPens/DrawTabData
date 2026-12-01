@@ -5,7 +5,29 @@
   "PenName": "Apple Pencil (2nd Generation)",
   "PenFamily": "apple.penfamily.applepencil",
   "ReleaseYear": "2018",
+  "ButtonCount": "0",
+  "PressureSensitive": "YES",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Weight": "18.2",
+  "Length": "166",
+  "Diameter": "8.9",
+  "Tilt": "YES",
+  "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "16d1e00b-e857-4970-ab60-fde3054555fa",
   "_CreateDate": "2026-04-19T00:00:00.000Z",
-  "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://support.apple.com/en-us/111889",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.apple.com/ipad/compare/?modelList=ipad-pro-12-9-2nd-gen%2Cipad-pro-12-9-6th-gen%2Cipad-pro-11-4th-gen",
+      "ContentType": "HTML"
+    }
+  ]
 }

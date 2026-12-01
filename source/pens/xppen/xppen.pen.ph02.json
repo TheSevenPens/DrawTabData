@@ -5,7 +5,36 @@
   "PenName": "PH02",
   "PenFamily": "",
   "ReleaseYear": "2021",
+  "ButtonCount": "1",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Eraser": "YES",
+  "Weight": "14.6",
+  "Tilt": "YES",
+  "Hover": "YES",
   "_id": "652f6a0f-8f2b-44bf-9fd2-f0a46b84f170",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "STORE",
+      "URL": "https://www.xp-pen.com/store/buy/ph02-battery-free-stylus.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/ph2-battery-free-stylus.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "STORE",
+      "URL": "https://www.xp-pen.com/ie-store/buy/star-g960s-plus.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://download01.xp-pen.com/file/2020/04/Star%20G960S%26Star%20G960S%20Plus%20Manual%28English%29.pdf#page=12",
+      "ContentType": "PDF"
+    }
+  ]
 }

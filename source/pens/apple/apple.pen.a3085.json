@@ -5,7 +5,29 @@
   "PenName": "Apple Pencil (USB-C)",
   "PenFamily": "apple.penfamily.applepencil",
   "ReleaseYear": "2023",
+  "ButtonCount": "0",
+  "PressureSensitive": "NO",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Weight": "20.5",
+  "Length": "155",
+  "Diameter": "8.9",
+  "Tilt": "YES",
+  "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "893d55e9-3697-45c8-999b-eb566097c6df",
   "_CreateDate": "2026-04-24T00:00:00.000Z",
-  "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.apple.com/apple-pencil/",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.apple.com/shop/product/muwa3am/a/apple-pencil-usb-c",
+      "ContentType": "HTML"
+    }
+  ]
 }

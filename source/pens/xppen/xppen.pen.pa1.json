@@ -5,7 +5,25 @@
   "PenName": "PA1",
   "PenFamily": "",
   "ReleaseYear": "2019",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Weight": "13.3",
+  "Tilt": "YES",
+  "Hover": "YES",
   "_id": "ae3d3a7b-0bb1-4623-8778-979b44c72ddf",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/pa1-battery-free-stylus.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/deco-pro-series-bluetooth.html",
+      "ContentType": "HTML"
+    }
+  ]
 }

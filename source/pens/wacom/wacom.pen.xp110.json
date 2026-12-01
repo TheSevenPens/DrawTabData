@@ -5,6 +5,7 @@
   "PenName": "Intuos2 Ink Pen",
   "PenFamily": "wacom.penfamily.wacom_xp",
   "ReleaseYear": "2001",
+  "PenTech": "PASSIVE_EMR",
   "ButtonCount": "0",
   "PressureSensitive": "YES",
   "PressureLevels": "1024",
@@ -13,9 +14,17 @@
   "Weight": "12",
   "Length": "151",
   "Diameter": "12.5",
+  "Tilt": "YES",
   "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "aa92b276-1af1-4ff4-ba49-32cd95dde699",
   "_CreateDate": "2026-04-01T09:11:12.000Z",
-  "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://cdn-media.wacom.com/en-us/events/-/media/graveyard/wacomdotcom/files/store-manuals/legacy-models/intuos2-users-manual-win.pdf",
+      "ContentType": "PDF"
+    }
+  ]
 }

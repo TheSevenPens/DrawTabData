@@ -5,7 +5,25 @@
   "PenName": "P01(16K)",
   "PenFamily": "",
   "ReleaseYear": "2024",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "16384",
+  "Tilt": "YES",
+  "Hover": "YES",
   "_id": "544a0e13-b1ce-4277-9f32-7cc86d85f223",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "STORE",
+      "URL": "https://www.xp-pen.com/store/buy/deco-640.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://www.xp-pen.com/Uploads/images/manual/deco640/Deco%20640%20User%20Manual%20%28Portuguese_la_pt%29.pdf#page=14",
+      "ContentType": "PDF"
+    }
+  ],
+  "Notes": "The Deco 640 specification calls the bundled pen P01(16K); the FAQ on the same page calls it PN01D."
 }

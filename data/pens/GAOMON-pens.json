@@ -7,9 +7,28 @@
       "PenName": "Artpaint AP31 pen",
       "PenFamily": "",
       "ReleaseYear": "2018",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Weight": "10.5",
+      "Length": "163",
+      "Diameter": "10.8",
+      "Hover": "YES",
       "_id": "65f59f12-d013-40b9-bb03-5cf8727ad118",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-28T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://driver.gaomon.net/Manual/Multilingual/User_Manual_M10K_2018_Multilingual.pdf#page=18",
+          "ContentType": "PDF"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://gaomon.net/products/m10k-2018-pen-tablet",
+          "ContentType": "HTML"
+        }
+      ]
     }
   ]
 }

@@ -6,12 +6,29 @@
   "PenFamily": "",
   "ReleaseYear": "",
   "PenTech": "ACTIVE_EMR",
-  "Hover": "YES",
   "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
   "Wheel": "NO",
   "Eraser": "NO",
   "Shape": "STANDARD",
+  "Weight": "16.5",
+  "Length": "177.5",
+  "Diameter": "13.5",
+  "Hover": "YES",
   "_id": "c31e4f08-4a9f-4d27-9a7f-28aec9325f5c",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "STORE",
+      "URL": "https://store.huion.com/uk/products/rechargeable-pen-pe150",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://manuals.plus/m/7ec00e71261a7423ed6e349787c8df3ab5eb29518db528a479aad35edbc67f68.pdf#page=18",
+      "ContentType": "PDF"
+    }
+  ]
 }

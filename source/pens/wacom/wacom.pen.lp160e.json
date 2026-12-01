@@ -5,6 +5,7 @@
   "PenName": "Bamboo CTH Pen",
   "PenFamily": "wacom.penfamily.wacom_lp",
   "ReleaseYear": "2009",
+  "PenTech": "PASSIVE_EMR",
   "ButtonCount": "2",
   "PressureSensitive": "YES",
   "PressureLevels": "1024",
@@ -14,8 +15,15 @@
   "Length": "154",
   "Diameter": "11.8",
   "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "32cac3dc-5d5d-41d7-b9f3-010cd18cac17",
   "_CreateDate": "2026-04-01T09:11:12.000Z",
-  "_ModifiedDate": "2026-05-11T19:21:28.965Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://www.manualslib.com/manual/2733518/Wacom-Bamboo-Pen-Ctl-460.html?page=71",
+      "ContentType": "HTML"
+    }
+  ]
 }
