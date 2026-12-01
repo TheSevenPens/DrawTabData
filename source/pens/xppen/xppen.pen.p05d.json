@@ -5,7 +5,29 @@
   "PenName": "P05D",
   "PenFamily": "",
   "ReleaseYear": "2020",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Weight": "14.5",
+  "Tilt": "YES",
+  "Hover": "YES",
   "_id": "18f417f5-af0d-47fc-a4a0-d762e926a099",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+  "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/p05d-battery-free-stylus.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/deco-mini7w-v2.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    }
+  ]
 }
