@@ -5,7 +5,36 @@
   "PenName": "P06",
   "PenFamily": "",
   "ReleaseYear": "",
+  "ButtonCount": "1",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Eraser": "YES",
+  "Weight": "10",
+  "Hover": "YES",
   "_id": "a44e5179-4796-4749-818d-82f2da1d25ed",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/p06-battery-free-stylus.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/deco-02.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://download01.xp-pen.com/file/2020/06/Deco%2002%20User%20Manual%28English%29%20.pdf#page=8",
+      "ContentType": "PDF"
+    },
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://download01.xp-pen.com/file/2020/06/Deco%2002%20User%20Manual%28English%29%20.pdf#page=15",
+      "ContentType": "PDF"
+    }
+  ],
+  "Notes": "XPPen describes the barrel as hexagonal."
 }

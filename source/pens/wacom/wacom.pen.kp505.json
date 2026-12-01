@@ -5,6 +5,7 @@
   "PenName": "Pro Pen 3D",
   "PenFamily": "wacom.penfamily.wacom_kpgen2",
   "ReleaseYear": "2017",
+  "PenTech": "PASSIVE_EMR",
   "ButtonCount": "3",
   "PressureSensitive": "YES",
   "PressureLevels": "8192",
@@ -13,9 +14,16 @@
   "Weight": "15",
   "Length": "157",
   "Diameter": "15",
+  "Tilt": "YES",
   "BarrelRotation": "NO",
   "_id": "16bff042-9d5c-4649-bdb3-d446cb97c27f",
   "_CreateDate": "2026-04-01T09:11:12.000Z",
-  "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "STORE",
+      "URL": "https://estore.wacom.com/en-au/accessories/wacom-pro-pen-3d.html",
+      "ContentType": "HTML"
+    }
+  ]
 }

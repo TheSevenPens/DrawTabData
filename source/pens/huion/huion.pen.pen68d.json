@@ -6,13 +6,22 @@
   "PenFamily": "",
   "ReleaseYear": "2015",
   "PenTech": "ACTIVE_EMR",
+  "ButtonCount": "2",
   "PressureSensitive": "YES",
   "PressureLevels": "2048",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Shape": "STANDARD",
   "BarrelRotation": "NO",
   "Hover": "YES",
-  "ButtonCount": "2",
-  "Wheel": "NO",
   "_id": "919cb748-1d52-4895-9747-fb28fd779672",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://support.huion.com/en/support/solutions/articles/44001905769-tips-for-fixing-the-digital-pen-pen68-and-pen68d-",
+      "ContentType": "HTML"
+    }
+  ]
 }

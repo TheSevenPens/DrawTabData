@@ -5,7 +5,29 @@
   "PenName": "P02S",
   "PenFamily": "",
   "ReleaseYear": "2018",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Weight": "20",
+  "Hover": "YES",
   "_id": "a8e48cb0-4180-4d39-89c0-4d14382cee31",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/p02s-battery-stylus.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/artist-22-pro.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://download01.xp-pen.com/file/2020/06/Artist%2022E%20Pro%20User%20Manual%28English%29.pdf#page=8",
+      "ContentType": "PDF"
+    }
+  ]
 }

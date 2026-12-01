@@ -5,7 +5,20 @@
   "PenName": "M5 Pen",
   "PenFamily": "digidraw.penfamily.digidraw_magicpen5",
   "ReleaseYear": "",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "16384",
+  "Diameter": "9",
+  "Tilt": "YES",
+  "Hover": "YES",
   "_id": "08bf5f70-5d18-4652-847d-a4c65afed2de",
   "_CreateDate": "2026-04-20T00:00:00.000Z",
-  "_ModifiedDate": "2026-04-20T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "STORE",
+      "URL": "https://shop.digidraw.com/products/digidraw-magic-pen-5-0-battery-free-stylus-pen",
+      "ContentType": "HTML"
+    }
+  ]
 }

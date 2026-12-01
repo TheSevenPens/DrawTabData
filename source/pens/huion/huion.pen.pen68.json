@@ -6,15 +6,23 @@
   "PenFamily": "",
   "ReleaseYear": "",
   "PenTech": "ACTIVE_EMR",
+  "ButtonCount": "2",
   "PressureSensitive": "YES",
   "PressureLevels": "2048",
-  "BarrelRotation": "NO",
-  "Hover": "YES",
-  "ButtonCount": "2",
   "Wheel": "NO",
   "Eraser": "NO",
   "Shape": "STANDARD",
+  "Tilt": "NO",
+  "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "87c611b7-bf1f-4de1-869b-8d629699e8e6",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.huion.com/products/420",
+      "ContentType": "HTML"
+    }
+  ]
 }

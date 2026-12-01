@@ -5,8 +5,15 @@
   "PenName": "H-Pencil (HS200)",
   "PenFamily": "",
   "ReleaseYear": "2023",
+  "ButtonCount": "2",
   "PressureSensitive": "YES",
   "PressureLevels": "4096",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Shape": "THIN",
+  "Weight": "15",
+  "Length": "165",
+  "Diameter": "9.5",
   "Tilt": "YES",
   "Hover": "YES",
   "Notes": "Rechargeable active-capacitive stylus, not EMR.",
@@ -24,10 +31,14 @@
       "Title": "Kamvas Slate 10 user manual",
       "Author": "Huion",
       "ContentType": "PDF"
+    },
+    {
+      "Type": "STORE",
+      "URL": "https://store.huion.com/products/huion-active-capacitive-stylus-hs200-for-chromebook",
+      "ContentType": "HTML"
     }
   ],
   "_id": "a66f4312-8f04-423f-9bc3-ceab71c27b03",
   "_CreateDate": "2026-11-26T04:54:35.198Z",
-  "_ModifiedDate": "2026-11-26T04:54:35.198Z",
-  "ButtonCount": "2"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z"
 }

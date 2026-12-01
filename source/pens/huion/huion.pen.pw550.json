@@ -2,6 +2,22 @@
   "EntityId": "huion.pen.pw550",
   "Brand": "HUION",
   "PenId": "PW550",
+  "PenName": "PW550",
+  "PenFamily": "huion.penfamily.huion_pw550",
+  "ReleaseYear": "2023",
+  "PenTech": "PASSIVE_EMR",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Shape": "STANDARD",
+  "Weight": "15.5",
+  "Length": "157.5",
+  "Diameter": "12",
+  "Tilt": "YES",
+  "BarrelRotation": "NO",
+  "Hover": "YES",
   "Links": [
     {
       "Type": "STORE",
@@ -23,25 +39,14 @@
       "Author": "Huion",
       "ContentType": "HTML",
       "PublishDate": "2023-02-14"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.huion.com/products/kamvas-studio-24",
+      "ContentType": "HTML"
     }
   ],
-  "PenName": "PW550",
-  "PenFamily": "huion.penfamily.huion_pw550",
-  "ReleaseYear": "2023",
-  "PenTech": "PASSIVE_EMR",
-  "PressureSensitive": "YES",
-  "PressureLevels": "8192",
-  "Tilt": "YES",
-  "BarrelRotation": "NO",
-  "Hover": "NO",
-  "ButtonCount": "2",
-  "Wheel": "NO",
-  "Eraser": "NO",
-  "Shape": "STANDARD",
-  "Weight": "15.5",
-  "Length": "157.5",
-  "Diameter": "12",
   "_id": "725013ee-bd80-4b68-91ee-6c66a56245cf",
   "_CreateDate": "2026-04-04T00:00:00.000Z",
-  "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z"
 }

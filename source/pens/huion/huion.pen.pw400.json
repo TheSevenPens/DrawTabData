@@ -6,16 +6,31 @@
   "PenFamily": "",
   "ReleaseYear": "2021",
   "PenTech": "PASSIVE_EMR",
+  "ButtonCount": "2",
   "PressureSensitive": "YES",
   "PressureLevels": "8192",
-  "Tilt": "YES",
-  "BarrelRotation": "NO",
-  "Hover": "YES",
-  "ButtonCount": "2",
   "Wheel": "NO",
   "Eraser": "NO",
   "Shape": "STANDARD",
+  "Weight": "12",
+  "Length": "163.7",
+  "Diameter": "14.3",
+  "Tilt": "YES",
+  "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "9afe9979-b1b7-489f-9e88-4a4190a38120",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-11-01T11:38:17.613Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "STORE",
+      "URL": "https://tw.huion.store/products/pw400",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "STORE",
+      "URL": "https://huionjp.base.shop/items/89025760",
+      "ContentType": "HTML"
+    }
+  ]
 }

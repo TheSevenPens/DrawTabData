@@ -5,6 +5,7 @@
   "PenName": "Intuos3 Airbrush Pen",
   "PenFamily": "wacom.penfamily.wacom_zp",
   "ReleaseYear": "2004",
+  "PenTech": "PASSIVE_EMR",
   "ButtonCount": "2",
   "PressureSensitive": "YES",
   "PressureLevels": "1024",
@@ -13,9 +14,17 @@
   "Weight": "23.1",
   "Length": "162.5",
   "Diameter": "17.5",
+  "Tilt": "YES",
   "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "7b3bc640-abd6-4ed2-b1ae-6ed41575226c",
   "_CreateDate": "2026-04-01T09:11:12.000Z",
-  "_ModifiedDate": "2026-05-11T19:24:57.945Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://cdn.wacom.com/u/productsupport/manuals/Intuos3/User%27s%20Manual.pdf#page=81",
+      "ContentType": "PDF"
+    }
+  ]
 }

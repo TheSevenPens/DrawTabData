@@ -5,7 +5,30 @@
   "PenName": "P03",
   "PenFamily": "",
   "ReleaseYear": "2018",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Weight": "10",
+  "Hover": "YES",
   "_id": "ef761813-d601-49ce-958c-f966493e079b",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/p03-battery-free-stylus.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/deco-01.html",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://download01.xp-pen.com/file/2020/06/Deco%2001%20User%20Manual%28English%29%20.pdf#page=14",
+      "ContentType": "PDF"
+    }
+  ],
+  "Notes": "XPPen describes the barrel as triangular."
 }

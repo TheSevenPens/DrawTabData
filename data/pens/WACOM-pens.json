@@ -149,26 +149,32 @@
       "Weight": "11.1",
       "Length": "148.2",
       "Diameter": "11.5",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "Tags": [
         "UDEMR"
       ],
       "_id": "1b387c8c-8fcf-4d0e-aeff-98a7e43a12fa",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://estore.wacom.com/media/sebwite/productdownloads/w/a/wacomone_factsheet_en.pdf#page=2",
+          "ContentType": "PDF"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.wacom.com/en-us/getting-started/wacom-one-gen1",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.cp923",
       "Brand": "WACOM",
       "PenId": "CP-923",
-      "Links": [
-        {
-          "Type": "REVIEW",
-          "URL": "https://youtu.be/415ngQOHiME",
-          "Title": "Pressure problems with new Wacom One (2023/GEN2) drawing tablets",
-          "Author": "SevenPens"
-        }
-      ],
       "PenName": "Wacom One Standard Pen",
       "PenFamily": "wacom.penfamily.wacom_cp",
       "ReleaseYear": "2023",
@@ -180,13 +186,33 @@
       "Weight": "9.9",
       "Length": "149.9",
       "Diameter": "9.8",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
+      "Links": [
+        {
+          "Type": "REVIEW",
+          "URL": "https://youtu.be/415ngQOHiME",
+          "Title": "Pressure problems with new Wacom One (2023/GEN2) drawing tablets",
+          "Author": "SevenPens"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.wacom.com/en-gb/products/wacom-one-pen-tablet",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://101.wacom.com/UserHelp/en/TOC/CTC6110WLTOC.html",
+          "ContentType": "HTML"
+        }
+      ],
       "Tags": [
         "UDEMR"
       ],
       "_id": "c20e6dda-1f36-4616-89de-5245ab2436d4",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z"
     },
     {
       "EntityId": "wacom.pen.ep100e",
@@ -195,6 +221,7 @@
       "PenName": "Graphire1 pen",
       "PenFamily": "wacom.penfamily.wacom_ep",
       "ReleaseYear": "1999",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "512",
@@ -204,10 +231,17 @@
       "Length": "145",
       "Diameter": "12.5",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "45e7f4d5-f3bf-43f5-9a8f-5d92d60b6fba",
       "_CreateDate": "2026-04-01T18:30:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:15.137Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/manual/GraphireManual.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.ep120e",
@@ -216,6 +250,7 @@
       "PenName": "Graphire2 Pen",
       "PenFamily": "wacom.penfamily.wacom_ep",
       "ReleaseYear": "2001",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "512",
@@ -225,10 +260,17 @@
       "Length": "145",
       "Diameter": "12.5",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "0ca766f6-ce85-4d70-a992-419e6799eff1",
       "_CreateDate": "2026-04-01T18:30:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:15.137Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/mac_manuals/Graphire2UsesManual.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.ep130",
@@ -237,6 +279,7 @@
       "PenName": "Graphire3 pen",
       "PenFamily": "wacom.penfamily.wacom_ep",
       "ReleaseYear": "2003",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "512",
@@ -246,10 +289,17 @@
       "Length": "145",
       "Diameter": "12.5",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "a5ed6d37-00cb-4039-ae17-382d9a0f946b",
       "_CreateDate": "2026-04-01T18:30:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:15.137Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn-media.wacom.com/en-us/events/-/media/graveyard/wacomdotcom/files/store-manuals/legacy-models/graphire3-users-manual.pdf#page=60",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.ep130e",
@@ -258,6 +308,7 @@
       "PenName": "EP-130E",
       "PenFamily": "wacom.penfamily.wacom_ep",
       "ReleaseYear": "2005",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "512",
@@ -267,10 +318,17 @@
       "Length": "145",
       "Diameter": "12.5",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "52aa1d2d-2a00-4619-bb90-263a64f86047",
       "_CreateDate": "2026-04-01T18:30:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:15.137Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/manual/BTManual.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.ep140e",
@@ -279,6 +337,7 @@
       "PenName": "Graphire4 pen",
       "PenFamily": "wacom.penfamily.wacom_ep",
       "ReleaseYear": "2005",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "512",
@@ -288,10 +347,17 @@
       "Length": "137.8",
       "Diameter": "12",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "0ec200ea-d21d-4527-b0e5-b05131d24790",
       "_CreateDate": "2026-04-01T18:26:13.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:15.137Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/manual/G4Manual.pdf#page=45",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.ep150",
@@ -321,6 +387,7 @@
       "PenName": "Bamboo Pen",
       "PenFamily": "wacom.penfamily.wacom_ep",
       "ReleaseYear": "2007",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "512",
@@ -330,10 +397,17 @@
       "Length": "142.5",
       "Diameter": "11.4",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "f2d6f58a-823e-44d9-8669-d5978b2ba21e",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:15.137Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/manual/Bamboo_UserManual.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.ep155e",
@@ -342,6 +416,7 @@
       "PenName": "EP-155E",
       "PenFamily": "wacom.penfamily.wacom_ep",
       "ReleaseYear": "2007",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "512",
@@ -351,10 +426,17 @@
       "Length": "152.5",
       "Diameter": "12",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "b3bf9089-7ae7-4aa4-bf08-28a0edfa650a",
       "_CreateDate": "2026-04-01T18:26:13.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:15.137Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/manual/BambooFun_UserManual.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.fp100",
@@ -400,12 +482,24 @@
       "PenName": "FP-320",
       "PenFamily": "wacom.penfamily.wacom_fp",
       "ReleaseYear": "",
+      "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "512",
+      "Weight": "12",
+      "Length": "146.5",
+      "Diameter": "12.5",
+      "Hover": "YES",
       "Notes": "The pen shipped with the DTF-720; its manual lists \"Pen with replacement nibs (FP-320)\" and specifies 512 pressure levels and a rocker side switch. Button count not recorded: a rocker is ambiguous between one control and two.",
       "_id": "30ff1fb6-f069-49cd-8af1-9b9a0869e663",
       "_CreateDate": "2026-09-04T00:00:00.000Z",
-      "_ModifiedDate": "2026-09-04T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/manual/DTF720_Manual.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.fp410",
@@ -454,6 +548,7 @@
       "PenName": "Intuos1 Inking Pen",
       "PenFamily": "wacom.penfamily.wacom_gp",
       "ReleaseYear": "1998",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "0",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -462,11 +557,19 @@
       "Weight": "12",
       "Length": "151",
       "Diameter": "12.5",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "758812c6-24c6-4b7f-821a-3934fb3a5efc",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:20:52.076Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/manual/IntuosUserManual.pdf#page=142",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.gp120",
@@ -475,6 +578,7 @@
       "PenName": "Intuos1 Stroke Pen",
       "PenFamily": "wacom.penfamily.wacom_gp",
       "ReleaseYear": "1998",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "0",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -483,11 +587,19 @@
       "Weight": "12",
       "Length": "151",
       "Diameter": "12.5",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "9d7bd8d4-79f2-4f60-9204-bfeee9faa9de",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:20:52.076Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/manual/IntuosUserManual.pdf#page=142",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.gp300e",
@@ -496,6 +608,7 @@
       "PenName": "Intuos1 Classic Pen",
       "PenFamily": "wacom.penfamily.wacom_gp",
       "ReleaseYear": "1998",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -504,11 +617,19 @@
       "Weight": "13",
       "Length": "151",
       "Diameter": "12.2",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "67727a73-82e9-4129-b86d-1a6cec0d00a0",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:20:52.076Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/manual/IntuosUserManual.pdf#page=142",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.gp400e",
@@ -517,6 +638,7 @@
       "PenName": "Intuos1 Airbrush Pen",
       "PenFamily": "wacom.penfamily.wacom_gp",
       "ReleaseYear": "1998",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "1",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -525,11 +647,19 @@
       "Weight": "24",
       "Length": "162.5",
       "Diameter": "17.5",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "febdc99b-5724-44b5-9fe7-6f3115ba6cef",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:20:52.076Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://101.wacom.com/productsupport/manual/IntuosUserManual.pdf#page=142",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.kp130",
@@ -538,6 +668,7 @@
       "PenName": "Intuos4 Inking Pen",
       "PenFamily": "wacom.penfamily.wacom_kpgen1",
       "ReleaseYear": "2005",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "0",
       "PressureSensitive": "YES",
       "PressureLevels": "2048",
@@ -546,11 +677,19 @@
       "Weight": "12",
       "Length": "151",
       "Diameter": "12.5",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "f5e2d9ca-fcd1-42a9-9eae-928ef8603253",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn.wacom.com/f/manual/0x00b9/UM-EN.pdf#page=82",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.kp132",
@@ -601,6 +740,7 @@
       "PenName": "Intuos4 Classic Pen",
       "PenFamily": "wacom.penfamily.wacom_kpgen1",
       "ReleaseYear": "2005",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "2048",
@@ -609,11 +749,19 @@
       "Weight": "12",
       "Length": "150.7",
       "Diameter": "12.2",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "3bbdec04-feb1-4ff5-8012-2dc2b484b29f",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn.wacom.com/f/manual/0x00b9/UM-EN.pdf#page=82",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.kp301e",
@@ -622,19 +770,28 @@
       "PenName": "Pro Pen Slim",
       "PenFamily": "wacom.penfamily.wacom_kpgen2",
       "ReleaseYear": "2010",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "8192",
       "Wheel": "NO",
       "Eraser": "YES",
+      "Shape": "THIN",
       "Weight": "12",
       "Length": "157",
       "Diameter": "10",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
       "_id": "872e9815-b73f-411c-a355-92ffdabef543",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "STORE",
+          "URL": "https://estore.wacom.com/en-us/kp301e00dz.html",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.kp400e",
@@ -643,6 +800,7 @@
       "PenName": "Intuos4 Airbrush Pen",
       "PenFamily": "wacom.penfamily.wacom_kpgen1",
       "ReleaseYear": "2005",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "1",
       "PressureSensitive": "YES",
       "PressureLevels": "2048",
@@ -651,11 +809,19 @@
       "Weight": "23",
       "Length": "162.5",
       "Diameter": "17.5",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "97a8bbb7-5677-4490-a229-b2535d3aef9f",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn.wacom.com/f/manual/0x00b9/UM-EN.pdf#page=82",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.kp501e",
@@ -664,6 +830,7 @@
       "PenName": "Intuos4 Grip Pen",
       "PenFamily": "wacom.penfamily.wacom_kpgen1",
       "ReleaseYear": "2009",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "2048",
@@ -672,11 +839,19 @@
       "Weight": "17",
       "Length": "156.5",
       "Diameter": "14.9",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "e029b730-38bf-4d48-a53b-5fd5a0949356",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn.wacom.com/f/manual/0x00b9/UM-EN.pdf#page=82",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.kp503e",
@@ -733,6 +908,7 @@
       "PenName": "Pro Pen 3D",
       "PenFamily": "wacom.penfamily.wacom_kpgen2",
       "ReleaseYear": "2017",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "3",
       "PressureSensitive": "YES",
       "PressureLevels": "8192",
@@ -741,11 +917,18 @@
       "Weight": "15",
       "Length": "157",
       "Diameter": "15",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
       "_id": "16bff042-9d5c-4649-bdb3-d446cb97c27f",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "STORE",
+          "URL": "https://estore.wacom.com/en-au/accessories/wacom-pro-pen-3d.html",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.kp701e",
@@ -823,6 +1006,7 @@
       "PenName": "Bamboo CTL Pen",
       "PenFamily": "wacom.penfamily.wacom_lp",
       "ReleaseYear": "2009",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -832,10 +1016,17 @@
       "Length": "149",
       "Diameter": "11.8",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "9a6cd959-56b3-4788-9f66-ed6d4283d6ff",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:21:28.965Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://www.manualslib.com/manual/2733518/Wacom-Bamboo-Pen-Ctl-460.html?page=72",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.lp160e",
@@ -844,6 +1035,7 @@
       "PenName": "Bamboo CTH Pen",
       "PenFamily": "wacom.penfamily.wacom_lp",
       "ReleaseYear": "2009",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -853,10 +1045,17 @@
       "Length": "154",
       "Diameter": "11.8",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "32cac3dc-5d5d-41d7-b9f3-010cd18cac17",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:21:28.965Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://www.manualslib.com/manual/2733518/Wacom-Bamboo-Pen-Ctl-460.html?page=71",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.lp161e",
@@ -1489,6 +1688,7 @@
       "PenName": "Intuos2 Ink Pen",
       "PenFamily": "wacom.penfamily.wacom_xp",
       "ReleaseYear": "2001",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "0",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -1497,11 +1697,19 @@
       "Weight": "12",
       "Length": "151",
       "Diameter": "12.5",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "aa92b276-1af1-4ff4-ba49-32cd95dde699",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn-media.wacom.com/en-us/events/-/media/graveyard/wacomdotcom/files/store-manuals/legacy-models/intuos2-users-manual-win.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.xp120",
@@ -1510,6 +1718,7 @@
       "PenName": "Intuos2 Stroke Pen",
       "PenFamily": "wacom.penfamily.wacom_xp",
       "ReleaseYear": "2001",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "0",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -1518,11 +1727,19 @@
       "Weight": "12",
       "Length": "151",
       "Diameter": "12.5",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "faafabaf-c2d5-4004-8a81-50ec93d5ec6d",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn-media.wacom.com/en-us/events/-/media/graveyard/wacomdotcom/files/store-manuals/legacy-models/intuos2-users-manual-win.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.xp300e",
@@ -1531,6 +1748,7 @@
       "PenName": "Intuos2 Classic Pen",
       "PenFamily": "wacom.penfamily.wacom_xp",
       "ReleaseYear": "2001",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -1539,11 +1757,19 @@
       "Weight": "13",
       "Length": "151",
       "Diameter": "12.2",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "46f8c55e-362e-46d7-a4ce-d4922625b36f",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn-media.wacom.com/en-us/events/-/media/graveyard/wacomdotcom/files/store-manuals/legacy-models/intuos2-users-manual-win.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.xp400e",
@@ -1552,6 +1778,7 @@
       "PenName": "Intuos2 Airbrush Pen",
       "PenFamily": "wacom.penfamily.wacom_xp",
       "ReleaseYear": "2001",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "1",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -1560,11 +1787,19 @@
       "Weight": "24",
       "Length": "162.5",
       "Diameter": "32.6",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "4eebed84-5f33-4ca0-9399-b0b7c5893471",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn-media.wacom.com/en-us/events/-/media/graveyard/wacomdotcom/files/store-manuals/legacy-models/intuos2-users-manual-win.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.xp501e",
@@ -1573,6 +1808,7 @@
       "PenName": "Intuos2 Grip Pen",
       "PenFamily": "wacom.penfamily.wacom_xp",
       "ReleaseYear": "2001",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -1581,11 +1817,19 @@
       "Weight": "17",
       "Length": "160",
       "Diameter": "14",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "f0bd2e7f-3a93-4d92-be60-c1c8072fa21a",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn-media.wacom.com/en-us/events/-/media/graveyard/wacomdotcom/files/store-manuals/legacy-models/intuos2-users-manual-win.pdf",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.zp130",
@@ -1594,6 +1838,7 @@
       "PenName": "Intuos3 Ink Pen",
       "PenFamily": "wacom.penfamily.wacom_zp",
       "ReleaseYear": "2004",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "0",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -1602,11 +1847,19 @@
       "Weight": "12",
       "Length": "151.5",
       "Diameter": "12.5",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "7c70cace-df93-4f8a-bf53-37089fe825e5",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:57.945Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn.wacom.com/u/productsupport/manuals/Intuos3/User%27s%20Manual.pdf#page=81",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.zp300e",
@@ -1615,6 +1868,7 @@
       "PenName": "Intuos3 Classic Pen",
       "PenFamily": "wacom.penfamily.wacom_zp",
       "ReleaseYear": "2004",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -1623,11 +1877,19 @@
       "Weight": "12",
       "Length": "150.7",
       "Diameter": "12.2",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "d891dd9c-c6ae-4314-9307-ca3f88664554",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:57.945Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn.wacom.com/u/productsupport/manuals/Intuos3/User%27s%20Manual.pdf#page=81",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.zp400e",
@@ -1636,6 +1898,7 @@
       "PenName": "Intuos3 Airbrush Pen",
       "PenFamily": "wacom.penfamily.wacom_zp",
       "ReleaseYear": "2004",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -1644,11 +1907,19 @@
       "Weight": "23.1",
       "Length": "162.5",
       "Diameter": "17.5",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "7b3bc640-abd6-4ed2-b1ae-6ed41575226c",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:57.945Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn.wacom.com/u/productsupport/manuals/Intuos3/User%27s%20Manual.pdf#page=81",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.zp501e",
@@ -1657,6 +1928,7 @@
       "PenName": "Intuos3 Grip Pen",
       "PenFamily": "wacom.penfamily.wacom_zp",
       "ReleaseYear": "2004",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -1665,11 +1937,19 @@
       "Weight": "17",
       "Length": "174.8",
       "Diameter": "14.8",
+      "Tilt": "YES",
       "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "2ba8e3c5-77c2-4e0f-9521-09ac35b806b3",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:57.945Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn.wacom.com/u/productsupport/manuals/Intuos3/User%27s%20Manual.pdf#page=81",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "wacom.pen.zp600",
@@ -1678,6 +1958,7 @@
       "PenName": "Intuos3 Art Marker Pen",
       "PenFamily": "wacom.penfamily.wacom_zp",
       "ReleaseYear": "2004",
+      "PenTech": "PASSIVE_EMR",
       "ButtonCount": "0",
       "PressureSensitive": "YES",
       "PressureLevels": "1024",
@@ -1686,11 +1967,19 @@
       "Weight": "14",
       "Length": "146.7",
       "Diameter": "15.5",
+      "Tilt": "YES",
       "BarrelRotation": "YES",
+      "Hover": "YES",
       "_id": "79d0abb9-038f-4e2d-ad43-d8c6394b33e4",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-11T19:24:57.945Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://cdn.wacom.com/u/productsupport/manuals/Intuos3/User%27s%20Manual.pdf#page=81",
+          "ContentType": "PDF"
+        }
+      ]
     }
   ]
 }

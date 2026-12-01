@@ -7,8 +7,15 @@
       "PenName": "H-Pencil (HS200)",
       "PenFamily": "",
       "ReleaseYear": "2023",
+      "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "4096",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Shape": "THIN",
+      "Weight": "15",
+      "Length": "165",
+      "Diameter": "9.5",
       "Tilt": "YES",
       "Hover": "YES",
       "Notes": "Rechargeable active-capacitive stylus, not EMR.",
@@ -26,12 +33,16 @@
           "Title": "Kamvas Slate 10 user manual",
           "Author": "Huion",
           "ContentType": "PDF"
+        },
+        {
+          "Type": "STORE",
+          "URL": "https://store.huion.com/products/huion-active-capacitive-stylus-hs200-for-chromebook",
+          "ContentType": "HTML"
         }
       ],
       "_id": "a66f4312-8f04-423f-9bc3-ceab71c27b03",
       "_CreateDate": "2026-11-26T04:54:35.198Z",
-      "_ModifiedDate": "2026-11-26T04:54:35.198Z",
-      "ButtonCount": "2"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z"
     },
     {
       "EntityId": "huion.pen.hs230",
@@ -40,8 +51,12 @@
       "PenName": "H-Pencil (HS230)",
       "PenFamily": "",
       "ReleaseYear": "2025",
+      "ButtonCount": "1",
       "PressureSensitive": "YES",
       "PressureLevels": "4096",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Shape": "THIN",
       "Tilt": "YES",
       "Hover": "YES",
       "Notes": "Rechargeable active-capacitive stylus, not EMR.",
@@ -59,11 +74,16 @@
           "Title": "Kamvas Slate 11 user manual",
           "Author": "Huion",
           "ContentType": "PDF"
+        },
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://driverdl.huion.com/instruction/Kamvas-Slate-11/User_Manual_Kamvas_Slate_11_EN.pdf#page=5",
+          "ContentType": "PDF"
         }
       ],
       "_id": "1b5f4777-0c6c-4e85-974b-f3e443cd6955",
       "_CreateDate": "2026-11-26T04:54:35.198Z",
-      "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z"
     },
     {
       "EntityId": "huion.pen.pe150",
@@ -73,14 +93,31 @@
       "PenFamily": "",
       "ReleaseYear": "",
       "PenTech": "ACTIVE_EMR",
-      "Hover": "YES",
       "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
       "Wheel": "NO",
       "Eraser": "NO",
       "Shape": "STANDARD",
+      "Weight": "16.5",
+      "Length": "177.5",
+      "Diameter": "13.5",
+      "Hover": "YES",
       "_id": "c31e4f08-4a9f-4d27-9a7f-28aec9325f5c",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "STORE",
+          "URL": "https://store.huion.com/uk/products/rechargeable-pen-pe150",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://manuals.plus/m/7ec00e71261a7423ed6e349787c8df3ab5eb29518db528a479aad35edbc67f68.pdf#page=18",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "huion.pen.pe330",
@@ -90,14 +127,32 @@
       "PenFamily": "",
       "ReleaseYear": "",
       "PenTech": "ACTIVE_EMR",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Shape": "STANDARD",
+      "Weight": "16.5",
+      "Length": "177.5",
+      "Diameter": "13.5",
       "BarrelRotation": "NO",
       "Hover": "YES",
-      "ButtonCount": "2",
-      "Wheel": "NO",
-      "Shape": "STANDARD",
       "_id": "b390a69b-1bef-4e1b-be29-9511d592cecc",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://m.media-amazon.com/images/I/A1orVC3GOJL.pdf#page=19",
+          "ContentType": "PDF"
+        },
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://manualsnet.com/huion/gt-156hd",
+          "ContentType": "HTML"
+        }
+      ],
+      "Notes": "Pressure levels depend on the paired tablet: 2,048 on the original GT-156HD and 8,192 on GT-156HD V2."
     },
     {
       "EntityId": "huion.pen.pen68",
@@ -107,17 +162,25 @@
       "PenFamily": "",
       "ReleaseYear": "",
       "PenTech": "ACTIVE_EMR",
+      "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "2048",
-      "BarrelRotation": "NO",
-      "Hover": "YES",
-      "ButtonCount": "2",
       "Wheel": "NO",
       "Eraser": "NO",
       "Shape": "STANDARD",
+      "Tilt": "NO",
+      "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "87c611b7-bf1f-4de1-869b-8d629699e8e6",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.huion.com/products/420",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "huion.pen.pen68d",
@@ -127,15 +190,24 @@
       "PenFamily": "",
       "ReleaseYear": "2015",
       "PenTech": "ACTIVE_EMR",
+      "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "2048",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Shape": "STANDARD",
       "BarrelRotation": "NO",
       "Hover": "YES",
-      "ButtonCount": "2",
-      "Wheel": "NO",
       "_id": "919cb748-1d52-4895-9747-fb28fd779672",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://support.huion.com/en/support/solutions/articles/44001905769-tips-for-fixing-the-digital-pen-pen68-and-pen68d-",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "huion.pen.pen80",
@@ -165,17 +237,34 @@
       "PenFamily": "",
       "ReleaseYear": "",
       "PenTech": "ACTIVE_EMR",
+      "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "8192",
-      "BarrelRotation": "NO",
-      "Hover": "YES",
-      "ButtonCount": "2",
       "Wheel": "NO",
       "Eraser": "NO",
       "Shape": "STANDARD",
+      "Weight": "16.5",
+      "Length": "176",
+      "Diameter": "13.5",
+      "Tilt": "NO",
+      "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "dca7cf30-a423-4f88-9e1d-dcdb00706bbe",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://images-eu.ssl-images-amazon.com/images/I/B1MSSfkrL2S.pdf#page=17",
+          "ContentType": "PDF"
+        },
+        {
+          "Type": "REVIEW",
+          "URL": "https://www.creativebloq.com/reviews/huion-q11k",
+          "ContentType": "HTML"
+        }
+      ],
+      "Notes": "Operating angle in the manual is not brush-tilt reporting."
     },
     {
       "EntityId": "huion.pen.pw100",
@@ -270,18 +359,33 @@
       "PenFamily": "",
       "ReleaseYear": "2021",
       "PenTech": "PASSIVE_EMR",
+      "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "8192",
-      "Tilt": "YES",
-      "BarrelRotation": "NO",
-      "Hover": "YES",
-      "ButtonCount": "2",
       "Wheel": "NO",
       "Eraser": "NO",
       "Shape": "STANDARD",
+      "Weight": "12",
+      "Length": "163.7",
+      "Diameter": "14.3",
+      "Tilt": "YES",
+      "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "9afe9979-b1b7-489f-9e88-4a4190a38120",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-11-01T11:38:17.613Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "STORE",
+          "URL": "https://tw.huion.store/products/pw400",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "STORE",
+          "URL": "https://huionjp.base.shop/items/89025760",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "huion.pen.pw500",
@@ -386,6 +490,22 @@
       "EntityId": "huion.pen.pw550",
       "Brand": "HUION",
       "PenId": "PW550",
+      "PenName": "PW550",
+      "PenFamily": "huion.penfamily.huion_pw550",
+      "ReleaseYear": "2023",
+      "PenTech": "PASSIVE_EMR",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Shape": "STANDARD",
+      "Weight": "15.5",
+      "Length": "157.5",
+      "Diameter": "12",
+      "Tilt": "YES",
+      "BarrelRotation": "NO",
+      "Hover": "YES",
       "Links": [
         {
           "Type": "STORE",
@@ -407,27 +527,16 @@
           "Author": "Huion",
           "ContentType": "HTML",
           "PublishDate": "2023-02-14"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.huion.com/products/kamvas-studio-24",
+          "ContentType": "HTML"
         }
       ],
-      "PenName": "PW550",
-      "PenFamily": "huion.penfamily.huion_pw550",
-      "ReleaseYear": "2023",
-      "PenTech": "PASSIVE_EMR",
-      "PressureSensitive": "YES",
-      "PressureLevels": "8192",
-      "Tilt": "YES",
-      "BarrelRotation": "NO",
-      "Hover": "NO",
-      "ButtonCount": "2",
-      "Wheel": "NO",
-      "Eraser": "NO",
-      "Shape": "STANDARD",
-      "Weight": "15.5",
-      "Length": "157.5",
-      "Diameter": "12",
       "_id": "725013ee-bd80-4b68-91ee-6c66a56245cf",
       "_CreateDate": "2026-04-04T00:00:00.000Z",
-      "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z"
     },
     {
       "EntityId": "huion.pen.pw550s",
@@ -437,22 +546,22 @@
       "PenFamily": "huion.penfamily.huion_pw550",
       "ReleaseYear": "2023",
       "PenTech": "PASSIVE_EMR",
+      "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "8192",
-      "Tilt": "YES",
-      "BarrelRotation": "NO",
-      "Hover": "YES",
-      "IAF": "2",
-      "ButtonCount": "2",
       "Wheel": "NO",
-      "Eraser": "YES",
+      "Eraser": "NO",
       "Shape": "THIN",
       "Weight": "13",
       "Length": "157.5",
       "Diameter": "9.5",
+      "Tilt": "YES",
+      "BarrelRotation": "NO",
+      "Hover": "YES",
+      "IAF": "2",
       "_id": "7eff5e99-e9c8-497a-be0c-c5c148fa0530",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-11-26T04:54:35.198Z",
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
       "Links": [
         {
           "Type": "PRODUCTINFO",
@@ -461,6 +570,11 @@
           "Author": "Huion",
           "ContentType": "HTML",
           "PublishDate": "2023-02-14"
+        },
+        {
+          "Type": "REVIEW",
+          "URL": "https://www.parkablogs.com/comment/30429",
+          "ContentType": "HTML"
         }
       ]
     },
@@ -497,13 +611,33 @@
       "PenFamily": "huion.penfamily.huion_pw600",
       "ReleaseYear": "2025",
       "PenTech": "PASSIVE_EMR",
+      "ButtonCount": "3",
       "PressureSensitive": "YES",
       "PressureLevels": "16384",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Shape": "STANDARD",
+      "Weight": "14.8",
+      "Length": "157.5",
+      "Diameter": "11.8",
       "Tilt": "YES",
+      "Hover": "YES",
       "IAF": "2",
       "_id": "422ad39f-d06f-48a9-9a03-6d1df344ef20",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.huion.com/products/kamvas-pro-16-v2",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "huion.pen.pw600c",
@@ -512,19 +646,27 @@
       "PenName": "PW600C",
       "PenFamily": "huion.penfamily.huion_pw600",
       "ReleaseYear": "2026",
-      "_id": "55ca7d8b-3da9-4866-8347-053f3d934cb9",
-      "_CreateDate": "2026-09-30T20:08:38.493Z",
-      "_ModifiedDate": "2026-09-30T20:08:57.456Z",
       "PenTech": "PASSIVE_EMR",
+      "ButtonCount": "1",
       "PressureSensitive": "YES",
       "PressureLevels": "16384",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Shape": "THIN",
+      "Weight": "12",
       "Tilt": "YES",
       "BarrelRotation": "NO",
       "Hover": "YES",
-      "ButtonCount": "1",
-      "Wheel": "NO",
-      "Eraser": "NO",
-      "Shape": "THIN"
+      "_id": "55ca7d8b-3da9-4866-8347-053f3d934cb9",
+      "_CreateDate": "2026-09-30T20:08:38.493Z",
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.huion.com/products/kamvas-pad-12",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "huion.pen.pw600l",
@@ -533,22 +675,34 @@
       "PenName": "PW600L",
       "PenFamily": "huion.penfamily.huion_pw600",
       "ReleaseYear": "2024",
+      "ButtonCount": "3",
       "PressureSensitive": "YES",
       "PressureLevels": "16384",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Shape": "STANDARD",
+      "Weight": "14.8",
+      "Length": "157.5",
+      "Diameter": "11.8",
       "Tilt": "YES",
       "BarrelRotation": "NO",
       "Hover": "YES",
       "IAF": "2",
-      "ButtonCount": "2",
-      "Wheel": "NO",
-      "Eraser": "NO",
-      "Shape": "STANDARD",
-      "Weight": "13",
-      "Length": "157.5",
-      "Diameter": "9.5",
       "_id": "fa7158c1-7bb7-4c55-bd35-3ff7db9725e2",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "STORE",
+          "URL": "https://store.huion.com/eu/products/battery-free-pen-pw600l",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "huion.pen.pw600s",
@@ -558,19 +712,34 @@
       "PenFamily": "huion.penfamily.huion_pw600",
       "ReleaseYear": "2024",
       "PenTech": "PASSIVE_EMR",
+      "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "16384",
+      "Wheel": "NO",
+      "Eraser": "YES",
+      "Shape": "THIN",
+      "Weight": "13",
+      "Length": "157.5",
+      "Diameter": "9.5",
       "Tilt": "YES",
       "BarrelRotation": "NO",
       "Hover": "YES",
       "IAF": "2",
-      "ButtonCount": "2",
-      "Wheel": "NO",
-      "Eraser": "NO",
-      "Shape": "THIN",
       "_id": "2a716635-7769-47cf-96b0-5f910fa72698",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "STORE",
+          "URL": "https://store.huion.com/eu/products/battery-free-slim-pen-pw600s",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a",
+          "ContentType": "HTML"
+        }
+      ]
     }
   ]
 }

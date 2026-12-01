@@ -5,6 +5,7 @@
   "PenName": "Intuos2 Airbrush Pen",
   "PenFamily": "wacom.penfamily.wacom_xp",
   "ReleaseYear": "2001",
+  "PenTech": "PASSIVE_EMR",
   "ButtonCount": "1",
   "PressureSensitive": "YES",
   "PressureLevels": "1024",
@@ -13,9 +14,17 @@
   "Weight": "24",
   "Length": "162.5",
   "Diameter": "32.6",
+  "Tilt": "YES",
   "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "4eebed84-5f33-4ca0-9399-b0b7c5893471",
   "_CreateDate": "2026-04-01T09:11:12.000Z",
-  "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://cdn-media.wacom.com/en-us/events/-/media/graveyard/wacomdotcom/files/store-manuals/legacy-models/intuos2-users-manual-win.pdf",
+      "ContentType": "PDF"
+    }
+  ]
 }

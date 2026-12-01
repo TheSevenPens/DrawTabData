@@ -5,6 +5,7 @@
   "PenName": "Intuos4 Airbrush Pen",
   "PenFamily": "wacom.penfamily.wacom_kpgen1",
   "ReleaseYear": "2005",
+  "PenTech": "PASSIVE_EMR",
   "ButtonCount": "1",
   "PressureSensitive": "YES",
   "PressureLevels": "2048",
@@ -13,9 +14,17 @@
   "Weight": "23",
   "Length": "162.5",
   "Diameter": "17.5",
+  "Tilt": "YES",
   "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "97a8bbb7-5677-4490-a229-b2535d3aef9f",
   "_CreateDate": "2026-04-01T09:11:12.000Z",
-  "_ModifiedDate": "2026-05-11T19:19:45.128Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://cdn.wacom.com/f/manual/0x00b9/UM-EN.pdf#page=82",
+      "ContentType": "PDF"
+    }
+  ]
 }

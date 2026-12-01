@@ -5,17 +5,25 @@
   "PenName": "PW600C",
   "PenFamily": "huion.penfamily.huion_pw600",
   "ReleaseYear": "2026",
-  "_id": "55ca7d8b-3da9-4866-8347-053f3d934cb9",
-  "_CreateDate": "2026-09-30T20:08:38.493Z",
-  "_ModifiedDate": "2026-09-30T20:08:57.456Z",
   "PenTech": "PASSIVE_EMR",
+  "ButtonCount": "1",
   "PressureSensitive": "YES",
   "PressureLevels": "16384",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Shape": "THIN",
+  "Weight": "12",
   "Tilt": "YES",
   "BarrelRotation": "NO",
   "Hover": "YES",
-  "ButtonCount": "1",
-  "Wheel": "NO",
-  "Eraser": "NO",
-  "Shape": "THIN"
+  "_id": "55ca7d8b-3da9-4866-8347-053f3d934cb9",
+  "_CreateDate": "2026-09-30T20:08:38.493Z",
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.huion.com/products/kamvas-pad-12",
+      "ContentType": "HTML"
+    }
+  ]
 }

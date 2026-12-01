@@ -5,7 +5,23 @@
   "PenName": "Apple Pencil (1st Generation)",
   "PenFamily": "apple.penfamily.applepencil",
   "ReleaseYear": "2015",
+  "ButtonCount": "0",
+  "PressureSensitive": "YES",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Weight": "20.7",
+  "Length": "175.7",
+  "Diameter": "8.9",
+  "Tilt": "YES",
+  "BarrelRotation": "NO",
   "_id": "e96346ae-da64-4b07-a389-fbb50a057856",
   "_CreateDate": "2026-04-24T00:00:00.000Z",
-  "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.apple.com/shop/product/myqw3am/a/apple-pencil-1st-generation",
+      "ContentType": "HTML"
+    }
+  ]
 }

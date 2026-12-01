@@ -6,12 +6,30 @@
   "PenFamily": "",
   "ReleaseYear": "",
   "PenTech": "ACTIVE_EMR",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Shape": "STANDARD",
+  "Weight": "16.5",
+  "Length": "177.5",
+  "Diameter": "13.5",
   "BarrelRotation": "NO",
   "Hover": "YES",
-  "ButtonCount": "2",
-  "Wheel": "NO",
-  "Shape": "STANDARD",
   "_id": "b390a69b-1bef-4e1b-be29-9511d592cecc",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://m.media-amazon.com/images/I/A1orVC3GOJL.pdf#page=19",
+      "ContentType": "PDF"
+    },
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://manualsnet.com/huion/gt-156hd",
+      "ContentType": "HTML"
+    }
+  ],
+  "Notes": "Pressure levels depend on the paired tablet: 2,048 on the original GT-156HD and 8,192 on GT-156HD V2."
 }

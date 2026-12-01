@@ -5,7 +5,28 @@
   "PenName": "Thin Pen V1",
   "PenFamily": "xencelabs.penfamily.xencelabs_penv1",
   "ReleaseYear": "2020",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Eraser": "YES",
+  "Shape": "THIN",
+  "Weight": "11.97",
+  "Length": "157.54",
+  "Diameter": "9.5",
+  "Tilt": "YES",
   "_id": "d4e5f6a7-b8c9-0d1e-2f3a-4b5c6d7e8f9a",
   "_CreateDate": "2026-04-17T00:00:00Z",
-  "_ModifiedDate": "2026-04-17T00:00:00Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://download01.xencelabs.com/manual/file/20220422/FINAL-SalesSheet_PenTablet-Combined-S-M_2022_Feb16-Ltr.pdf",
+      "ContentType": "PDF"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://solutions.xencelabs.com/en/support/solutions/articles/67000713995-what-are-the-features-of-my-pen-tablet-",
+      "ContentType": "HTML"
+    }
+  ]
 }

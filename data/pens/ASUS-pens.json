@@ -7,12 +7,26 @@
       "PenName": "ProArt Pen MPA01",
       "PenFamily": "asus.penfamily.udemr",
       "ReleaseYear": "2023",
+      "ButtonCount": "1",
+      "PressureSensitive": "YES",
+      "PressureLevels": "4096",
+      "Eraser": "YES",
+      "Weight": "10",
+      "Length": "156",
       "Tags": [
         "UDEMR"
       ],
       "_id": "b677c307-5a74-4536-89f0-2367e62436fd",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-28T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.asus.com/displays-desktops/accessories/proart-accessories/proart-pen-mpa01/techspec/",
+          "ContentType": "HTML"
+        }
+      ],
+      "Notes": "Hexagonal cross-section; ASUS gives a 10 × 10 mm bounding box, not a circular diameter."
     }
   ]
 }

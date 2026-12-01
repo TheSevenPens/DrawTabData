@@ -5,10 +5,23 @@
   "PenName": "Noris Digital Jumbo",
   "PenFamily": "staedtler.penfamily.udemr",
   "ReleaseYear": "",
+  "ButtonCount": "0",
+  "PressureSensitive": "YES",
+  "PressureLevels": "4096",
+  "Eraser": "YES",
+  "Weight": "10",
+  "Length": "140",
   "Tags": [
     "UDEMR"
   ],
   "_id": "55f04ad6-036c-4ee4-b879-7534812e16be",
   "_CreateDate": "2026-04-19T00:00:00.000Z",
-  "_ModifiedDate": "2026-04-28T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.staedtler.com/us/en/discover/noris-digital/",
+      "ContentType": "HTML"
+    }
+  ]
 }

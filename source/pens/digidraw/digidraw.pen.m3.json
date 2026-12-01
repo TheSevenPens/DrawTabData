@@ -5,7 +5,19 @@
   "PenName": "M3 Pen",
   "PenFamily": "digidraw.penfamily.digidraw_magicpen3",
   "ReleaseYear": "",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "16384",
+  "Weight": "13",
+  "Tilt": "YES",
   "_id": "2af5daca-68c1-42d4-9a1c-f9e7dbf47c78",
   "_CreateDate": "2026-04-20T00:00:00.000Z",
-  "_ModifiedDate": "2026-04-20T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "STORE",
+      "URL": "https://shop.digidraw.com/products/digidraw-magic-pen-3-0",
+      "ContentType": "HTML"
+    }
+  ]
 }

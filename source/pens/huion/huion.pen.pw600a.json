@@ -6,11 +6,31 @@
   "PenFamily": "huion.penfamily.huion_pw600",
   "ReleaseYear": "2025",
   "PenTech": "PASSIVE_EMR",
+  "ButtonCount": "3",
   "PressureSensitive": "YES",
   "PressureLevels": "16384",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Shape": "STANDARD",
+  "Weight": "14.8",
+  "Length": "157.5",
+  "Diameter": "11.8",
   "Tilt": "YES",
+  "Hover": "YES",
   "IAF": "2",
   "_id": "422ad39f-d06f-48a9-9a03-6d1df344ef20",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.huion.com/products/kamvas-pro-16-v2",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a",
+      "ContentType": "HTML"
+    }
+  ]
 }

@@ -7,16 +7,32 @@
       "PenName": "AL-star EMR",
       "PenFamily": "",
       "ReleaseYear": "",
+      "ButtonCount": "1",
+      "PressureSensitive": "YES",
+      "Wheel": "NO",
+      "Eraser": "NO",
       "Weight": "31",
       "Length": "140",
       "Diameter": "20",
       "Tags": [
         "UDEMR"
       ],
-      "Notes": "Non-circular cross-section (20 x 15 mm bounding box); Diameter stores the wider dimension.",
+      "Notes": "Non-circular cross-section (20 x 15 mm bounding box); Diameter stores the wider dimension. LAMY describes more than 4,000 pressure levels without giving an exact count.",
       "_id": "bb4d859c-c1fa-4182-b596-3322a6312708",
       "_CreateDate": "2026-05-25T00:00:00.000Z",
-      "_ModifiedDate": "2026-05-25T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.lamy.com/en-gb/p/lamy-al-star-emr-digital-writing",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.lamy.com.my/products/lamy-al-star-black-emr",
+          "ContentType": "HTML"
+        }
+      ]
     }
   ]
 }

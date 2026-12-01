@@ -6,15 +6,32 @@
   "PenFamily": "",
   "ReleaseYear": "",
   "PenTech": "ACTIVE_EMR",
+  "ButtonCount": "2",
   "PressureSensitive": "YES",
   "PressureLevels": "8192",
-  "BarrelRotation": "NO",
-  "Hover": "YES",
-  "ButtonCount": "2",
   "Wheel": "NO",
   "Eraser": "NO",
   "Shape": "STANDARD",
+  "Weight": "16.5",
+  "Length": "176",
+  "Diameter": "13.5",
+  "Tilt": "NO",
+  "BarrelRotation": "NO",
+  "Hover": "YES",
   "_id": "dca7cf30-a423-4f88-9e1d-dcdb00706bbe",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://images-eu.ssl-images-amazon.com/images/I/B1MSSfkrL2S.pdf#page=17",
+      "ContentType": "PDF"
+    },
+    {
+      "Type": "REVIEW",
+      "URL": "https://www.creativebloq.com/reviews/huion-q11k",
+      "ContentType": "HTML"
+    }
+  ],
+  "Notes": "Operating angle in the manual is not brush-tilt reporting."
 }

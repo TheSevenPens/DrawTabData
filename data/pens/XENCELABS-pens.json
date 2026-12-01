@@ -7,9 +7,25 @@
       "PenName": "3-Button Pen V1",
       "PenFamily": "xencelabs.penfamily.xencelabs_penv1",
       "ReleaseYear": "2020",
+      "ButtonCount": "3",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Eraser": "YES",
+      "Shape": "STANDARD",
+      "Weight": "17.38",
+      "Length": "157.56",
+      "Diameter": "14.73",
+      "Tilt": "YES",
       "_id": "f7772103-7556-4de3-ab6b-7d4a9f0ca2b7",
       "_CreateDate": "2026-04-04T00:00:00Z",
-      "_ModifiedDate": "2026-04-04T00:00:00Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://download01.xencelabs.com/manual/file/20220422/FINAL-SalesSheet_PenTablet-Combined-S-M_2022_Feb16-Ltr.pdf#page=2",
+          "ContentType": "PDF"
+        }
+      ]
     },
     {
       "EntityId": "xencelabs.pen.3buttonv2",
@@ -18,9 +34,27 @@
       "PenName": "3-Button Pen V2",
       "PenFamily": "xencelabs.penfamily.xencelabs_penv2",
       "ReleaseYear": "2023",
+      "ButtonCount": "3",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Eraser": "YES",
+      "Shape": "STANDARD",
+      "Tilt": "YES",
       "_id": "10298b3f-6547-48c3-87a6-70cccafcbeb8",
       "_CreateDate": "2026-04-01T20:29:11Z",
-      "_ModifiedDate": "2026-04-01T20:29:11Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://download01.xencelabs.com/manual/file/20251106/Pen-Display-16-Comparison-Chart-en.pdf#page=2",
+          "ContentType": "PDF"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xencelabs.pen.thinv1",
@@ -29,9 +63,30 @@
       "PenName": "Thin Pen V1",
       "PenFamily": "xencelabs.penfamily.xencelabs_penv1",
       "ReleaseYear": "2020",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Eraser": "YES",
+      "Shape": "THIN",
+      "Weight": "11.97",
+      "Length": "157.54",
+      "Diameter": "9.5",
+      "Tilt": "YES",
       "_id": "d4e5f6a7-b8c9-0d1e-2f3a-4b5c6d7e8f9a",
       "_CreateDate": "2026-04-17T00:00:00Z",
-      "_ModifiedDate": "2026-04-17T00:00:00Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://download01.xencelabs.com/manual/file/20220422/FINAL-SalesSheet_PenTablet-Combined-S-M_2022_Feb16-Ltr.pdf",
+          "ContentType": "PDF"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://solutions.xencelabs.com/en/support/solutions/articles/67000713995-what-are-the-features-of-my-pen-tablet-",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xencelabs.pen.thinv2",
@@ -40,9 +95,26 @@
       "PenName": "Thin Pen V2",
       "PenFamily": "xencelabs.penfamily.xencelabs_penv2",
       "ReleaseYear": "2023",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Eraser": "YES",
+      "Shape": "THIN",
+      "Tilt": "YES",
       "_id": "c3d4e5f6-a7b8-9c0d-1e2f-3a4b5c6d7e8f",
       "_CreateDate": "2026-04-17T00:00:00Z",
-      "_ModifiedDate": "2026-04-17T00:00:00Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERUSERMANUAL",
+          "URL": "https://download01.xencelabs.com/manual/file/20251106/Pen-Display-16-Comparison-Chart-en.pdf#page=2",
+          "ContentType": "PDF"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://solutions.xencelabs.com/en/support/solutions/articles/67000744126-what-is-the-correct-pen-for-my-xencelabs-device-",
+          "ContentType": "HTML"
+        }
+      ]
     }
   ]
 }

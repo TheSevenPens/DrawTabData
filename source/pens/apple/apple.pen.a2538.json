@@ -5,8 +5,29 @@
   "PenName": "Apple Pencil Pro",
   "PenFamily": "apple.penfamily.applepencil",
   "ReleaseYear": "2024",
+  "ButtonCount": "0",
+  "PressureSensitive": "YES",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Weight": "19.15",
+  "Length": "166",
+  "Diameter": "8.9",
+  "Tilt": "YES",
   "BarrelRotation": "YES",
+  "Hover": "YES",
   "_id": "ef3d41f6-a7c4-4017-af6e-86e9ac292191",
   "_CreateDate": "2026-04-24T00:00:00.000Z",
-  "_ModifiedDate": "2026-04-28T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.apple.com/apple-pencil/",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.apple.com/shop/product/mx2d3am/a/apple-pencil-pro",
+      "ContentType": "HTML"
+    }
+  ]
 }

@@ -131,7 +131,7 @@
       "xppen.pen.pd04b": 2
     }
   },
-  "sourceDigest": "cfbd25a9e8083e3b58adfda5e2fea63f39d67b29f9ac37d53997da01131da923",
+  "sourceDigest": "ae28c4e21588eb4f7f92e4e0af11749358cbd05c9233175e11cebb77466d734e",
   "bundles": [
     {
       "path": "tablets/APPLE-tablets.json",
@@ -190,62 +190,62 @@
     },
     {
       "path": "pens/APPLE-pens.json",
-      "sha256": "9e48390abce7f669e515176b5aed8c731ffe9238fd667c973b14e79e138ce0ef",
+      "sha256": "415954aa9b609edf2dfc5a5606198be78776a100afcda61668051a94ae601fc7",
       "count": 4
     },
     {
       "path": "pens/ASUS-pens.json",
-      "sha256": "8860f511c336a185f1c9d208add0b3091a8e93417174cf9d74fb16c5e9c2d465",
+      "sha256": "4359023e5adb32cb99844b61da64610e94130de2c5bc6989c468d9f7316a4568",
       "count": 1
     },
     {
       "path": "pens/DIGIDRAW-pens.json",
-      "sha256": "d9afd70d5239e391d6f5fd2e2cadaadd25ab231e386466597fa59c46a25751d0",
+      "sha256": "ecf7d7c1f8e5f7b6d6ce1e419d978a0cb5f0ddc83844698c656d5b98563aa945",
       "count": 2
     },
     {
       "path": "pens/GAOMON-pens.json",
-      "sha256": "07e461ee3cf58cb59e19316faa8e23578971b92091aa502f6e0782934bed263d",
+      "sha256": "46de1c5e0874b9e0ca70bc869234c52b6e2016e0f6489412d8b999365d850938",
       "count": 1
     },
     {
       "path": "pens/HUION-pens.json",
-      "sha256": "0fa6e8b401a105503fdc784a19bc6667835e140806cfd795a0294d2736ee3a43",
+      "sha256": "694f66aac9eb4e41522599326f2dd62c2c6d64365e3ec80684402806b907d621",
       "count": 22
     },
     {
       "path": "pens/LAMY-pens.json",
-      "sha256": "14d8a6189de809f8a77b68d6f16c3b76ab5757143cc577407598e7b9749d87ab",
+      "sha256": "5db1dee19a80f22b93197f6ce339741bc89e13294758280a2eeff076ac5a401a",
       "count": 1
     },
     {
       "path": "pens/SAMSUNG-pens.json",
-      "sha256": "375fa8d3e24bd50148a6a3ac37f25a9e7a27062608f960261d8abb56590214bf",
+      "sha256": "e50075e3ec7e4f586bfb49ec11ae33330c3ceb9a33621b5fd0ca67bff93f3d06",
       "count": 2
     },
     {
       "path": "pens/STAEDTLER-pens.json",
-      "sha256": "2adffa6d15da2d022d8b9fd88305facb7546e02a9063c0ce154db266089cac3d",
+      "sha256": "ec3b17563ff7ec454f9916ea2cefef26d4c411f6f3ad93a245fd4c97d733a5b9",
       "count": 3
     },
     {
       "path": "pens/UGEE-pens.json",
-      "sha256": "edfafa3173bfdb7aaf2739512bd323a20590ec8c773c01fdb74d9cd6d7a199cf",
+      "sha256": "94e87427649a553c5dacf2055f34698558bf308c75222e716a4e2fab198db7b5",
       "count": 6
     },
     {
       "path": "pens/WACOM-pens.json",
-      "sha256": "e55724efad5073d873cf1cfee9dbd56d88fae574ef7c82d1ae9834bff901fe0f",
+      "sha256": "18dbdf9a057a567f6e99e9028c389e897be2f4624b40c83d9be32bfd1721f93e",
       "count": 80
     },
     {
       "path": "pens/XENCELABS-pens.json",
-      "sha256": "f3eb6259d40cd6541a4e6275774da7699618559a73b44afe24b4382e028f246d",
+      "sha256": "b00254c6d998f791c959992a0e190d7d1a95aef02bc5ee99844064776bd0c1de",
       "count": 4
     },
     {
       "path": "pens/XPPEN-pens.json",
-      "sha256": "ea6035905eeddb5ad6f038a5cdde74136751f1e72a6df09f46090b88be98adda",
+      "sha256": "41585c4bd707f5ceba1d300eb12752b51e74a268c6316370117142bc566ed40a",
       "count": 21
     },
     {

@@ -5,8 +5,12 @@
   "PenName": "H-Pencil (HS230)",
   "PenFamily": "",
   "ReleaseYear": "2025",
+  "ButtonCount": "1",
   "PressureSensitive": "YES",
   "PressureLevels": "4096",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Shape": "THIN",
   "Tilt": "YES",
   "Hover": "YES",
   "Notes": "Rechargeable active-capacitive stylus, not EMR.",
@@ -24,9 +28,14 @@
       "Title": "Kamvas Slate 11 user manual",
       "Author": "Huion",
       "ContentType": "PDF"
+    },
+    {
+      "Type": "MANUFACTURERUSERMANUAL",
+      "URL": "https://driverdl.huion.com/instruction/Kamvas-Slate-11/User_Manual_Kamvas_Slate_11_EN.pdf#page=5",
+      "ContentType": "PDF"
     }
   ],
   "_id": "1b5f4777-0c6c-4e85-974b-f3e443cd6955",
   "_CreateDate": "2026-11-26T04:54:35.198Z",
-  "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+  "_ModifiedDate": "2026-12-01T20:28:00.000Z"
 }

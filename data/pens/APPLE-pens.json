@@ -7,9 +7,25 @@
       "PenName": "Apple Pencil (1st Generation)",
       "PenFamily": "apple.penfamily.applepencil",
       "ReleaseYear": "2015",
+      "ButtonCount": "0",
+      "PressureSensitive": "YES",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Weight": "20.7",
+      "Length": "175.7",
+      "Diameter": "8.9",
+      "Tilt": "YES",
+      "BarrelRotation": "NO",
       "_id": "e96346ae-da64-4b07-a389-fbb50a057856",
       "_CreateDate": "2026-04-24T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.apple.com/shop/product/myqw3am/a/apple-pencil-1st-generation",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "apple.pen.a2051",
@@ -18,9 +34,31 @@
       "PenName": "Apple Pencil (2nd Generation)",
       "PenFamily": "apple.penfamily.applepencil",
       "ReleaseYear": "2018",
+      "ButtonCount": "0",
+      "PressureSensitive": "YES",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Weight": "18.2",
+      "Length": "166",
+      "Diameter": "8.9",
+      "Tilt": "YES",
+      "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "16d1e00b-e857-4970-ab60-fde3054555fa",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://support.apple.com/en-us/111889",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.apple.com/ipad/compare/?modelList=ipad-pro-12-9-2nd-gen%2Cipad-pro-12-9-6th-gen%2Cipad-pro-11-4th-gen",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "apple.pen.a2538",
@@ -29,10 +67,31 @@
       "PenName": "Apple Pencil Pro",
       "PenFamily": "apple.penfamily.applepencil",
       "ReleaseYear": "2024",
+      "ButtonCount": "0",
+      "PressureSensitive": "YES",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Weight": "19.15",
+      "Length": "166",
+      "Diameter": "8.9",
+      "Tilt": "YES",
       "BarrelRotation": "YES",
+      "Hover": "YES",
       "_id": "ef3d41f6-a7c4-4017-af6e-86e9ac292191",
       "_CreateDate": "2026-04-24T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-28T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.apple.com/apple-pencil/",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.apple.com/shop/product/mx2d3am/a/apple-pencil-pro",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "apple.pen.a3085",
@@ -41,9 +100,31 @@
       "PenName": "Apple Pencil (USB-C)",
       "PenFamily": "apple.penfamily.applepencil",
       "ReleaseYear": "2023",
+      "ButtonCount": "0",
+      "PressureSensitive": "NO",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Weight": "20.5",
+      "Length": "155",
+      "Diameter": "8.9",
+      "Tilt": "YES",
+      "BarrelRotation": "NO",
+      "Hover": "YES",
       "_id": "893d55e9-3697-45c8-999b-eb566097c6df",
       "_CreateDate": "2026-04-24T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:28:00.000Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.apple.com/apple-pencil/",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.apple.com/shop/product/muwa3am/a/apple-pencil-usb-c",
+          "ContentType": "HTML"
+        }
+      ]
     }
   ]
 }
