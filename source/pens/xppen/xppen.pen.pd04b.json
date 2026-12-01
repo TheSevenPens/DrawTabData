@@ -5,8 +5,35 @@
   "PenName": "X3 Note Pad Pen",
   "PenFamily": "",
   "ReleaseYear": "",
+  "ButtonCount": "1",
+  "PressureSensitive": "YES",
+  "PressureLevels": "16384",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Tilt": "NO",
+  "Hover": "YES",
   "Notes": "Marketed as \"X3 Pro Pencil 2\" on the Magic Note Pad (MNP1095) product page; XP-Pen support confirmed both names refer to the same physical pen.",
   "_id": "f0abc248-e5fb-4439-88a9-d42c02c2fa7e",
   "_CreateDate": "2026-04-19T00:00:00.000Z",
-  "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/magic-note-pad.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "STORE",
+      "URL": "https://www.xp-pen.com/store/buy/magic-note-pad-pencil.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "STORE",
+      "URL": "https://www.xp-pen.com/store/buy/magic-note-pad.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    }
+  ]
 }

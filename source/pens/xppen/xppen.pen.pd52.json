@@ -5,7 +5,38 @@
   "PenName": "X4 Smart Chip Stylus",
   "PenFamily": "",
   "ReleaseYear": "",
+  "PressureSensitive": "YES",
+  "PressureLevels": "16384",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Shape": "THIN",
+  "Weight": "12.4",
+  "Length": "157",
+  "Diameter": "9.5",
+  "Tilt": "YES",
+  "Hover": "YES",
   "_id": "fd20e341-7e10-401f-b674-5daf72458f79",
   "_CreateDate": "2026-04-03T00:00:00.000Z",
-  "_ModifiedDate": "2026-04-03T00:00:00.000Z"
+  "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/x4-smart-chip-stylus.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "STORE",
+      "URL": "https://www.xp-pen.com/store/buy/x4-smart-chip-stylus.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "STORE",
+      "URL": "https://www.xp-pen.com/store/buy/artist-12-3rd.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    }
+  ],
+  "Notes": "XPPen's US store lists the stylus as PD52 and gives PD52A in the specification table on the same page."
 }

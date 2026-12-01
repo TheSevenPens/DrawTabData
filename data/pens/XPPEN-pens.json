@@ -51,9 +51,31 @@
       "PenName": "P05",
       "PenFamily": "",
       "ReleaseYear": "2018",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Weight": "10",
+      "Hover": "YES",
       "_id": "165e93e5-0376-43b1-b936-1690808e1f7c",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/p05-battery-free-stylus.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/deco-03-wireless.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        }
+      ],
+      "Notes": "Side button eraser toggle, not a rear eraser. Tilt is left unset because the original P05 and later compatible replacements are not consistently described."
     },
     {
       "EntityId": "xppen.pen.p05d",
@@ -62,9 +84,31 @@
       "PenName": "P05D",
       "PenFamily": "",
       "ReleaseYear": "2020",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Weight": "14.5",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "18f417f5-af0d-47fc-a4a0-d762e926a099",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/p05d-battery-free-stylus.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/deco-mini7w-v2.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.p05r",
@@ -73,9 +117,31 @@
       "PenName": "P05R",
       "PenFamily": "",
       "ReleaseYear": "2023",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Weight": "14",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "7505b368-1c9a-4617-824b-26d64cb3ec9b",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/p05r-battery-free-stylus.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/artist-24-drawing-display-fhd.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.p06",
@@ -150,10 +216,37 @@
       "PenName": "X3 Note Pad Pen",
       "PenFamily": "",
       "ReleaseYear": "",
+      "ButtonCount": "1",
+      "PressureSensitive": "YES",
+      "PressureLevels": "16384",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Tilt": "NO",
+      "Hover": "YES",
       "Notes": "Marketed as \"X3 Pro Pencil 2\" on the Magic Note Pad (MNP1095) product page; XP-Pen support confirmed both names refer to the same physical pen.",
       "_id": "f0abc248-e5fb-4439-88a9-d42c02c2fa7e",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/magic-note-pad.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "STORE",
+          "URL": "https://www.xp-pen.com/store/buy/magic-note-pad-pencil.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "STORE",
+          "URL": "https://www.xp-pen.com/store/buy/magic-note-pad.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.pd21",
@@ -162,9 +255,37 @@
       "PenName": "X3 Pro",
       "PenFamily": "xppen.penfamily.xppen_x3pro",
       "ReleaseYear": "2023",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "16384",
+      "Wheel": "NO",
+      "Eraser": "YES",
+      "Weight": "16",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "2653ae31-1d7f-4633-9a53-3771c9aff9c5",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/x3-pro-smart-chip-stylus.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/artist-pro-16-gen-2.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "STORE",
+          "URL": "https://www.xp-pen.com/store/buy/x3-pro-stylus.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.pd22",
@@ -173,9 +294,33 @@
       "PenName": "X3 Pro Roller",
       "PenFamily": "xppen.penfamily.xppen_x3pro",
       "ReleaseYear": "2023",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "16384",
+      "Wheel": "YES",
+      "Eraser": "NO",
+      "Weight": "16",
+      "Length": "147.17",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "c8f41e3a-7d52-4b1e-9a06-3e5f2d8b7c49",
       "_CreateDate": "2026-04-03T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-03T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/x3-pro-roller-stylus",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/artist-pro-19-gen-2.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        }
+      ],
+      "Notes": "The wheel is a physical scroll control, not a barrel rotation sensor."
     },
     {
       "EntityId": "xppen.pen.pd51",
@@ -184,9 +329,34 @@
       "PenName": "X3 Pro Slim",
       "PenFamily": "xppen.penfamily.xppen_x3pro",
       "ReleaseYear": "2024",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "16384",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Shape": "THIN",
+      "Weight": "10",
+      "Length": "157",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "60b36392-89be-44e2-a5cf-571d46482dae",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/x3-pro-slim-stylus.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/artist-pro-19-gen-2.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        }
+      ],
+      "Notes": "Weight is approximately 10 g in XPPen's Slim Stylus product description. The two shortcut keys can be disabled using the keyless cover plate."
     },
     {
       "EntityId": "xppen.pen.pd52",
@@ -195,9 +365,40 @@
       "PenName": "X4 Smart Chip Stylus",
       "PenFamily": "",
       "ReleaseYear": "",
+      "PressureSensitive": "YES",
+      "PressureLevels": "16384",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Shape": "THIN",
+      "Weight": "12.4",
+      "Length": "157",
+      "Diameter": "9.5",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "fd20e341-7e10-401f-b674-5daf72458f79",
       "_CreateDate": "2026-04-03T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-03T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/x4-smart-chip-stylus.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "STORE",
+          "URL": "https://www.xp-pen.com/store/buy/x4-smart-chip-stylus.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "STORE",
+          "URL": "https://www.xp-pen.com/store/buy/artist-12-3rd.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        }
+      ],
+      "Notes": "XPPen's US store lists the stylus as PD52 and gives PD52A in the specification table on the same page."
     },
     {
       "EntityId": "xppen.pen.ph02",
@@ -217,9 +418,32 @@
       "PenName": "X3 Elite",
       "PenFamily": "xppen.penfamily.xppen_x3elite",
       "ReleaseYear": "2021",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Wheel": "NO",
+      "Eraser": "NO",
+      "Weight": "11.5",
+      "Length": "150",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "962eac1a-fb7c-47c5-9336-55a364a1e3c9",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-10T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/x3-elite-x3-elite-plus-stylus.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/artist-16-2nd-gen.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        }
+      ]
     },
     {
       "EntityId": "xppen.pen.ph20b",
@@ -228,9 +452,32 @@
       "PenName": "X3 Elite Plus",
       "PenFamily": "xppen.penfamily.xppen_x3elite",
       "ReleaseYear": "2021",
+      "ButtonCount": "2",
+      "PressureSensitive": "YES",
+      "PressureLevels": "8192",
+      "Wheel": "NO",
+      "Eraser": "YES",
+      "Weight": "12.7",
+      "Length": "154.58",
+      "Tilt": "YES",
+      "Hover": "YES",
       "_id": "072f0a79-498c-4674-a597-6094e0e37d79",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-10T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "Links": [
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/x3-elite-x3-elite-plus-stylus.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/product/artist-16-2nd-gen.html",
+          "Author": "XP-Pen",
+          "ContentType": "HTML"
+        }
+      ]
     }
   ]
 }

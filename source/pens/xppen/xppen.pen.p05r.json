@@ -5,7 +5,29 @@
   "PenName": "P05R",
   "PenFamily": "",
   "ReleaseYear": "2023",
+  "ButtonCount": "2",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Wheel": "NO",
+  "Eraser": "NO",
+  "Weight": "14",
+  "Tilt": "YES",
+  "Hover": "YES",
   "_id": "7505b368-1c9a-4617-824b-26d64cb3ec9b",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+  "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/p05r-battery-free-stylus.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    },
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/artist-24-drawing-display-fhd.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    }
+  ]
 }
