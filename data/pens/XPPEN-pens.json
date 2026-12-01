@@ -364,7 +364,8 @@
       "PenId": "PD52",
       "PenName": "X4 Smart Chip Stylus",
       "PenFamily": "",
-      "ReleaseYear": "",
+      "ReleaseYear": "2025",
+      "ButtonCount": "2",
       "PressureSensitive": "YES",
       "PressureLevels": "16384",
       "Wheel": "NO",
@@ -377,7 +378,7 @@
       "Hover": "YES",
       "_id": "fd20e341-7e10-401f-b674-5daf72458f79",
       "_CreateDate": "2026-04-03T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "_ModifiedDate": "2026-12-01T20:43:06.225Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -396,9 +397,17 @@
           "URL": "https://www.xp-pen.com/store/buy/artist-12-3rd.html",
           "Author": "XP-Pen",
           "ContentType": "HTML"
+        },
+        {
+          "Type": "MANUFACTURERPRODUCTINFO",
+          "URL": "https://www.xp-pen.com/news/artist-12-3rd-launched.html",
+          "Title": "XPPen Artist 12 3rd launch announcement",
+          "Author": "XP-Pen",
+          "PublishDate": "2025-10-20",
+          "ContentType": "HTML"
         }
       ],
-      "Notes": "XPPen's US store lists the stylus as PD52 and gives PD52A in the specification table on the same page."
+      "Notes": "XPPen's US store lists the stylus as PD52 and gives PD52A in the specification table on the same page. The earliest documented bundled retail launch was with the Artist 12 3rd (CD121FH) on October 20, 2025, according to XPPen's launch announcement; this is not a standalone stylus sale date. Seven Pens confirmed two physical side buttons and no rear eraser by inspecting the pen."
     },
     {
       "EntityId": "xppen.pen.ph02",
