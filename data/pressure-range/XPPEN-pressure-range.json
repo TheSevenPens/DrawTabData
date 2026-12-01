@@ -1227,6 +1227,22 @@
       "_id": "8ff92050-8b90-45b5-bf5a-d3a829eeca67",
       "_CreateDate": "2026-12-01T00:00:00.000Z",
       "_ModifiedDate": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "Brand": "XPPEN",
+      "PenEntityId": "xppen.pen.p05",
+      "PenInventoryId": "XPP.0004",
+      "Metric": "IAF",
+      "Value": "6.9",
+      "Date": "2026-11-30",
+      "TabletEntityId": "xppen.tablet.deco01v3",
+      "TabletInventoryId": "XPT.0014",
+      "Driver": "XPPEN",
+      "OS": "WINDOWS",
+      "Method": "",
+      "_id": "bcfac6c5-e15a-48bb-b00a-c1e7d38b8a54",
+      "_CreateDate": "2026-12-01T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-01T00:00:00.000Z"
     }
   ]
 }
