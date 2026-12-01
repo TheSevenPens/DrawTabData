@@ -1179,6 +1179,54 @@
       "_id": "4f9bf702-824e-4bc8-b509-1e9e6d139940",
       "_CreateDate": "2026-11-27T00:00:00.000Z",
       "_ModifiedDate": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "Brand": "XPPEN",
+      "PenEntityId": "xppen.pen.p05",
+      "PenInventoryId": "XPP.0006",
+      "Metric": "IAF",
+      "Value": "6.0",
+      "Date": "2026-11-30",
+      "TabletEntityId": "xppen.tablet.deco01v3",
+      "TabletInventoryId": "XPT.0014",
+      "Driver": "XPPEN",
+      "OS": "WINDOWS",
+      "Method": "",
+      "_id": "581e07b2-289a-4a45-80b7-a81f8b1c6e15",
+      "_CreateDate": "2026-12-01T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "Brand": "XPPEN",
+      "PenEntityId": "xppen.pen.p05",
+      "PenInventoryId": "XPP.0020",
+      "Metric": "IAF",
+      "Value": "6.3",
+      "Date": "2026-11-30",
+      "TabletEntityId": "xppen.tablet.deco01v3",
+      "TabletInventoryId": "XPT.0014",
+      "Driver": "XPPEN",
+      "OS": "WINDOWS",
+      "Method": "",
+      "_id": "c98f1c0d-0bf4-483e-bf0b-ae6ea0e41848",
+      "_CreateDate": "2026-12-01T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "Brand": "XPPEN",
+      "PenEntityId": "xppen.pen.p05",
+      "PenInventoryId": "XPP.0005",
+      "Metric": "IAF",
+      "Value": "8.0",
+      "Date": "2026-11-30",
+      "TabletEntityId": "xppen.tablet.deco01v3",
+      "TabletInventoryId": "XPT.0014",
+      "Driver": "XPPEN",
+      "OS": "WINDOWS",
+      "Method": "",
+      "_id": "8ff92050-8b90-45b5-bf5a-d3a829eeca67",
+      "_CreateDate": "2026-12-01T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-01T00:00:00.000Z"
     }
   ]
 }
