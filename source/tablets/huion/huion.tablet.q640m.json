@@ -3,7 +3,7 @@
     "EntityId": "huion.tablet.q640m",
     "_id": "df69b1c3-4477-466c-b42a-c70e68006e7c",
     "_CreateDate": "2026-09-24T21:21:56.807Z",
-    "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+    "_ModifiedDate": "2026-12-03T19:53:57.251Z"
   },
   "Model": {
     "Brand": "HUION",
@@ -53,7 +53,8 @@
           "HttpStatus": 200
         }
       }
-    ]
+    ],
+    "Audience": "Professional"
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",
