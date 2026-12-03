@@ -9,9 +9,8 @@ Projects that consume DrawTabData as a git submodule.
 | Project | Repo | Description |
 |---|---|---|
 | DrawTabDataExplorer | [TheSevenPens/DrawTabDataExplorer](https://github.com/TheSevenPens/DrawTabDataExplorer) | Interactive explorer UI with filtering, comparison, histograms |
-| PenPressureData | [TheSevenPens/PenPressureData](https://github.com/TheSevenPens/PenPressureData) | Pressure response curve viewer and comparison tool |
 | Wacom-Driver-List | [TheSevenPens/Wacom-Driver-List](https://github.com/TheSevenPens/Wacom-Driver-List) | Wacom driver version listing |
-| DrawTabInventory | [TheSevenPens/DrawTabInventory](https://github.com/TheSevenPens/DrawTabInventory) | Personal pen/tablet inventory viewer |
+| drawtab-recs-demo (preview) | [TheSevenPens/drawtab-recs-demo](https://github.com/TheSevenPens/drawtab-recs-demo) | Drawing tablet recommendations site ([live](https://thesevenpens.github.io/drawtab-recs-demo/)); builds its catalog from a DrawTabData checkout rather than a submodule |
 
 Read current consumer pins from their Git trees (`git ls-tree HEAD data-repo`),
 not a manually maintained table.
@@ -31,31 +30,28 @@ git push
 
 ## What each consumer uses
 
-| Feature | Explorer | PressureData | DriverList | Inventory |
-|---|---|---|---|---|
-| Tablets | Yes | Yes | — | — |
-| Pens | Yes | Yes | — | — |
-| Pen Compat | Yes | — | — | — |
-| Drivers | Yes | — | Yes | — |
-| Tablet Families | Yes | — | — | — |
-| Pen Families | Yes | Yes | — | — |
-| Pressure Response | Yes | Yes | — | — |
-| Inventory | Yes | — | — | Yes |
-| Brands | Yes | — | — | — |
-| Defect Kinds | — | — | — | Yes |
-| ISO Paper Sizes | Yes | — | — | — |
-| Schemas (valibot) | Yes | — | — | — |
-| Pipeline engine | Yes | — | — | — |
-| Entity field defs | Yes | Yes | Yes | — |
+| Feature | Explorer | DriverList |
+|---|---|---|
+| Tablets | Yes | — |
+| Pens | Yes | — |
+| Pen Compat | Yes | — |
+| Drivers | Yes | Yes |
+| Tablet Families | Yes | — |
+| Pen Families | Yes | — |
+| Pressure Response | Yes | — |
+| Inventory | Yes | — |
+| Brands | Yes | — |
+| ISO Paper Sizes | Yes | — |
+| Schemas (valibot) | Yes | — |
+| Pipeline engine | Yes | — |
+| Entity field defs | Yes | Yes |
 
 ## Notes
 
-- DrawTabInventory was converted from a standalone JSON file
-  (`db/7p_drawtab_inventory.json`) to the submodule on 2026-04-13.
-  It uses field remapping in `index.html` to bridge the schema
-  difference.
-- All consumers should be on the same DrawTabData commit to avoid
-  data drift. When bumping, update all four in one pass.
+- PenPressureData, DrawTabInventory and DrawTabPenCompat used to consume
+  this data. They have been retired; the Explorer covers what they did.
+- All submodule consumers should be on the same DrawTabData commit to avoid
+  data drift. When bumping, update them all in one pass.
 
 ## Verifying a published snapshot
 
