@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.kt0405r",
     "_id": "2d59e782-b141-45f4-879e-3123dadf4768",
     "_CreateDate": "2026-04-01T18:30:12.000Z",
-    "_ModifiedDate": "2026-06-18T18:13:44.058Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -16,7 +16,19 @@
     "IncludedPen": [
       "wacom.pen.up801e"
     ],
-    "Family": "wacom.tabletfamily.wacom_artpad_legacy"
+    "Family": "wacom.tabletfamily.wacom_artpad_legacy",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.pl550",
     "_id": "7ad4460a-8600-4c14-9916-69d0a7bab344",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -18,7 +18,23 @@
     "IncludedPen": [
       "wacom.pen.up911e"
     ],
-    "Status": "DISCONTINUED"
+    "Status": "DISCONTINUED",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

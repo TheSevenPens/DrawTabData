@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ptz431w",
     "_id": "b87675fc-0b37-46aa-9db8-f12376de3980",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -32,7 +32,27 @@
       "wacom.pen.zp501e"
     ],
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_intuos3_2004"
+    "Family": "wacom.tabletfamily.wacom_intuos3_2004",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://support.wacom.com/hc/en-us/articles/1500006264541"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://support.wacom.com/hc/en-us/articles/1500006264541"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

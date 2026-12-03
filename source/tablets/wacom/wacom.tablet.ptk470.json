@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ptk470",
     "_id": "f710bda9-5117-4828-bf93-c6303182a107",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-10-03T21:22:40.121Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -158,7 +158,25 @@
         }
       }
     ],
-    "Family": "wacom.tabletfamily.wacom_intuospro_2025"
+    "Family": "wacom.tabletfamily.wacom_intuospro_2025",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "CURRENT",
+        "LatestVerifiedCompatibleDriver": "6.4.15-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+        ]
+      },
+      "MacOS": {
+        "Status": "CURRENT",
+        "LatestVerifiedCompatibleDriver": "6.4.15-2",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtu2231",
     "_id": "fd87fd41-a7bf-4d45-8b8b-2bf1c61d8526",
     "_CreateDate": "2026-11-20T01:16:28.554Z",
-    "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -20,7 +20,29 @@
         "Author": "Wacom",
         "ContentType": "PDF"
       }
-    ]
+    ],
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "LatestVerifiedCompatibleDriver": "6.3.30-6",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.30.html"
+        ],
+        "Notes": "The exact model is in this official release’s compatible-products list. It is omitted from the checked 6.3.31 notes, but omission is not an explicit drop. Wacom’s service table gives no final version; later third-party packages are not treated as official support."
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "LatestVerifiedCompatibleDriver": "6.3.30-2",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.30.html"
+        ],
+        "Notes": "The exact model is in this official release’s compatible-products list. It is omitted from the checked 6.3.31 notes, but omission is not an explicit drop. Wacom’s service table gives no final version; later third-party packages are not treated as official support."
+      }
+    }
   },
   "Power": {
     "InputVoltage": "12",

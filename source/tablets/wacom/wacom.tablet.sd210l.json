@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.sd210l",
     "_id": "3d2cd174-ed7d-4253-99b7-55a6491c5178",
     "_CreateDate": "2026-04-01T09:11:12.000Z",
-    "_ModifiedDate": "2026-06-18T18:13:44.058Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -14,7 +14,19 @@
     "ReleaseDate": "1988-07",
     "Family": "wacom.tabletfamily.wacom_sd_1988",
     "IncludedPen": [],
-    "Status": "DISCONTINUED"
+    "Status": "DISCONTINUED",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

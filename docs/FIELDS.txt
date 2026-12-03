@@ -80,6 +80,33 @@ The intended market segment.
 Values: Consumer, Enthusiast, Professional
 Required: no
 
+### Model.LastSupportedWindowsDriver / Model.LastSupportedMacOSDriver
+The final compatible desktop driver when known, as a bare version string.
+Resolve by brand, OS family and version using lib/driver-lookup.ts.
+Do not populate for current support, incomplete evidence or a dispute.
+Required: no
+
+### Model.DriverSupport
+Optional object keyed by Windows and MacOS (either or both). An absent OS
+entry is not assessed. Each assessment has:
+  Status (required): CURRENT, ENDED, UNVERIFIED, CONFLICTING_EVIDENCE,
+    NOT_APPLICABLE or SEPARATE_SOFTWARE. ENDED requires that OS's existing
+    LastSupported…Driver field. CURRENT means supported as of CheckedOn.
+  FirstExplicitDropDriver (optional): bare version of the earliest release
+    note found explicitly ending support, on the same OS. ENDED only.
+    Omission from a compatible-products list is not an explicit drop.
+  LatestVerifiedCompatibleDriver (optional): bare version, for CURRENT or
+    UNVERIFIED. Not a final version; an observation as of CheckedOn.
+  CheckedOn (required): research date, YYYY-MM-DD.
+  EvidenceUrls (required): links supporting the assessment; may be empty
+    for UNVERIFIED when no applicable source was found.
+  Notes (optional): scope, variant matching, or source conflicts.
+Driver release dates and release-note URLs live on Driver records. Never
+use CheckedOn or the drop date as the last-supported driver release date.
+Calculate lifespan from the tablet's launch to its final compatible driver
+release, preserving the precision of the input dates. Do not store years
+of support, or infer a final driver from a family's marketing name.
+
 ### Model.Family
 A grouping name for product lines or generations (e.g. "GEN3", "INTUOS4").
 Required: no

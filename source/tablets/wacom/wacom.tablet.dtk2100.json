@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtk2100",
     "_id": "b13e7ee2-a6ce-4f84-9648-8122fadfe38b",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -22,8 +22,8 @@
         }
       }
     ],
-    "LastSupportedWindowsDriver": "6.3.15-3",
-    "LastSupportedMacOSDriver": "6.3.15-3",
+    "LastSupportedWindowsDriver": "6.3.40-2",
+    "LastSupportedMacOSDriver": "6.3.40-2",
     "Name": "Cintiq 21UX 2010",
     "Type": "PENDISPLAY",
     "ReleaseYear": "2010",
@@ -32,7 +32,34 @@
     "IncludedPen": [
       "wacom.pen.kp501e"
     ],
-    "Status": "DISCONTINUED"
+    "Status": "DISCONTINUED",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.3.41-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://support.wacom.com/hc/en-us/articles/1500006264541",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.40.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.41.html"
+        ],
+        "Notes": "Wacom identifies -2 as final. The Windows 6.3.40 page also shows a -3 build with a shared compatibility header and the invalid date June 31. Its support for these exact models is not independently resolved; do not turn that date into a valid calendar day."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.3.41-2",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://support.wacom.com/hc/en-us/articles/1500006264541",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.40.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.41.html"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

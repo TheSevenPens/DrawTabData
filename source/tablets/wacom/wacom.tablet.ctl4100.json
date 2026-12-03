@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ctl4100",
     "_id": "c0b798db-e061-45fe-8ba5-b82bc6497936",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -81,7 +81,25 @@
       "wacom.pen.lp1100k"
     ],
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_intuos_2018"
+    "Family": "wacom.tabletfamily.wacom_intuos_2018",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "CURRENT",
+        "LatestVerifiedCompatibleDriver": "6.4.15-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+        ]
+      },
+      "MacOS": {
+        "Status": "CURRENT",
+        "LatestVerifiedCompatibleDriver": "6.4.15-2",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

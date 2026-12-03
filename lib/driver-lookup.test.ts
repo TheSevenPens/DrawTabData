@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { buildDriverIndex, driverVersionKey, resolveDriver, UNRECORDED_DRIVERS } from "./driver-lookup.js";
+import { buildDriverIndex, driverVersionKey, resolveDriver } from "./driver-lookup.js";
 
 const drivers = [
   { EntityId: "wacom.driver.6.3.46.2_windows", Brand: "WACOM", DriverVersion: "6.3.46.2", OSFamily: "WINDOWS" },
@@ -10,12 +10,11 @@ const drivers = [
 ];
 const index = buildDriverIndex(drivers);
 
-it("requires removing exemptions once the real dataset supplies that driver", () => {
+it("resolves the previously missing macOS builds in the published dataset", () => {
   const actual = JSON.parse(readFileSync(new URL("../data/drivers/WACOM-drivers.json", import.meta.url), "utf8"));
   const realIndex = buildDriverIndex(actual.Drivers);
-  for (const key of UNRECORDED_DRIVERS) {
-    const [platform, version] = key.split("|");
-    expect(resolveDriver(realIndex, "WACOM", platform as "MACOS", version), `Remove stale exemption ${key}`).toBeUndefined();
+  for (const version of ["6.1.6-4", "6.2.0w4", "6.3.46-2"]) {
+    expect(resolveDriver(realIndex, "WACOM", "MACOS", version)).toBe(`wacom.driver.${version}_macos`);
   }
 });
 
@@ -40,12 +39,5 @@ describe("resolveDriver", () => {
   it("respects platform and brand", () => {
     expect(resolveDriver(index, "WACOM", "MACOS", "6.3.46-2")).toBeUndefined();
     expect(resolveDriver(index, "HUION", "WINDOWS", "6.3.46-2")).toBeUndefined();
-  });
-
-  it("the unrecorded macOS builds really are unresolvable here", () => {
-    for (const key of UNRECORDED_DRIVERS) {
-      const [platform, version] = key.split("|");
-      expect(resolveDriver(index, "WACOM", platform as "MACOS", version)).toBeUndefined();
-    }
   });
 });

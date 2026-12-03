@@ -15,7 +15,33 @@
     ],
     "Status": "DISCONTINUED",
     "Family": "wacom.tabletfamily.wacom_cintiq",
-    "Notes": "Later SKU revision of the Cintiq 13HD (DTK-1300); same specs."
+    "Notes": "Later SKU revision of the Cintiq 13HD (DTK-1300); same specs.",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.11-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+        ],
+        "Notes": "Wacom’s regional End-of-Service table ties this variant to the same final build; the cutoff notes list the product family and base SKU."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.11-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+        ],
+        "Notes": "Wacom’s regional End-of-Service table ties this variant to the same final build; the cutoff notes list the product family and base SKU."
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",
@@ -47,7 +73,7 @@
     "EntityId": "wacom.tablet.dtk1301",
     "_id": "185bc0ec-1d1a-43f8-899e-86e51e4aba63",
     "_CreateDate": "2026-07-19T04:01:50.281Z",
-    "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "OtherInputs": {
     "Touch": "NO"

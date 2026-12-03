@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ctk4120",
     "_id": "2dc21f15-56f9-41ee-b349-64a6ff9e7060",
     "_CreateDate": "2026-09-29T12:27:10.486Z",
-    "_ModifiedDate": "2026-10-03T03:11:56.792Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -21,7 +21,25 @@
     "IncludedPen": [
       "wacom.pen.acp502"
     ],
-    "Notes": "Specs from Wacom China's spec sheet for the small (announced and opened for pre-order 2026-09-29) and Kuuube's Wacom Tablet Mastersheet. Ships with the Wacom Lite Pen (ACP-502). Also works with Pro Pen 3 nibs and pens, the Wacom One pen, and Wacom-EMR stationery pens. Requires Windows 11, macOS 14, Android 14 or HarmonyOS 7 or later."
+    "Notes": "Specs from Wacom China's spec sheet for the small (announced and opened for pre-order 2026-09-29) and Kuuube's Wacom Tablet Mastersheet. Ships with the Wacom Lite Pen (ACP-502). Also works with Pro Pen 3 nibs and pens, the Wacom One pen, and Wacom-EMR stationery pens. Requires Windows 11, macOS 14, Android 14 or HarmonyOS 7 or later.",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "CURRENT",
+        "LatestVerifiedCompatibleDriver": "6.4.15-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+        ]
+      },
+      "MacOS": {
+        "Status": "CURRENT",
+        "LatestVerifiedCompatibleDriver": "6.4.15-2",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

@@ -24,7 +24,7 @@ import { BRANDS } from "./loader-shared.js";
 import { deriveSessionEntityId, sessionEntityId } from "./pressure/session-id.js";
 import { findEncodingDamage, describeEncodingDamage } from "./encoding-damage.js";
 import { releaseOrigin } from "./entities/age-format.js";
-import { buildDriverIndex, LAST_SUPPORTED_DRIVER_FIELDS, resolveDriver, UNRECORDED_DRIVERS } from "./driver-lookup.js";
+import { buildDriverIndex, driverVersionKey, LAST_SUPPORTED_DRIVER_FIELDS, resolveDriver, UNRECORDED_DRIVERS } from "./driver-lookup.js";
 
 // --- Types ---
 
@@ -771,6 +771,28 @@ function runCrossEntityChecks(dataDir: string): Issue[] {
           entityId: getEntityId(record),
           field: `Model.${field}`,
           issue: "references unknown Driver",
+          value: `${platform} ${version}`,
+        });
+      }
+    }
+    for (const [os, platform, lastField] of [
+      ["Windows", "WINDOWS", "LastSupportedWindowsDriver"],
+      ["MacOS", "MACOS", "LastSupportedMacOSDriver"],
+    ] as const) {
+      const last = getNestedString(record, "Model", lastField);
+      for (const field of ["FirstExplicitDropDriver", "LatestVerifiedCompatibleDriver"] as const) {
+        const version = getNestedString(record, "Model", "DriverSupport", os, field);
+        if (!version) continue;
+        const issue = !resolveDriver(driverIndex, brand, platform, version)
+          ? "references unknown Driver"
+          : field === "FirstExplicitDropDriver" && last && driverVersionKey(last) === driverVersionKey(version)
+            ? "drop driver is the same as the last-supported driver"
+            : undefined;
+        if (issue) issues.push({
+          file,
+          entityId: getEntityId(record),
+          field: `Model.DriverSupport.${os}.${field}`,
+          issue,
           value: `${platform} ${version}`,
         });
       }

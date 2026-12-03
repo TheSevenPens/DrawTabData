@@ -15,17 +15,10 @@ export const LAST_SUPPORTED_DRIVER_FIELDS = [
 ] as const satisfies readonly { field: string; platform: DriverPlatform }[];
 
 /**
- * Last-supported builds with no Driver record, left unlinked on purpose
- * (maintainer's call on #307): Wacom shipped a different macOS build than
- * the Windows one and our Driver data only carries the latter. Keyed
- * `PLATFORM|version`. Data-quality exempts these; add a Driver record and
- * remove the entry to link it.
+ * Compatibility export for older consumers. All previously exempt builds now
+ * have Driver records; new support assessments should resolve to a real build.
  */
-export const UNRECORDED_DRIVERS: ReadonlySet<string> = new Set([
-  "MACOS|6.1.6-4",
-  "MACOS|6.2.0w4",
-  "MACOS|6.3.46-2",
-]);
+export const UNRECORDED_DRIVERS: ReadonlySet<string> = new Set();
 
 /** "6.3.46.2" and "6.3.46-2" -> the same key: the separator before the last segment is normalised. */
 export function driverVersionKey(version: string): string {

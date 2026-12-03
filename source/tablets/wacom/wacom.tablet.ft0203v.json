@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ft0203v",
     "_id": "1ebaa480-87c3-4db3-80da-268ea74f41b0",
     "_CreateDate": "2026-09-04T00:00:00.000Z",
-    "_ModifiedDate": "2026-09-04T00:00:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -13,6 +13,24 @@
     "Type": "PENTABLET",
     "ReleaseYear": "2004",
     "Notes": "Listed on machollywood.com's Wacom tablet-and-pen compatibility page (\"PenPartner, 2004\"), with the FP-100V as its pen. No manufacturer specifications sourced yet.",
-    "Family": "wacom.tabletfamily.wacom_misc_preintuos"
+    "Family": "wacom.tabletfamily.wacom_misc_preintuos",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ],
+        "Notes": "Wacom’s service table lists the model or unsuffixed family but does not supply an endpoint for that entry."
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ],
+        "Notes": "Wacom’s service table lists the model or unsuffixed family but does not supply an endpoint for that entry."
+      }
+    }
   }
 }

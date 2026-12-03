@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtz2100d",
     "_id": "5067122f-01f1-4721-aa24-022acaa68d4c",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -13,7 +13,31 @@
     "ReleaseYear": "2007",
     "ReleaseDate": "2007-11",
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_cintiq"
+    "Family": "wacom.tabletfamily.wacom_cintiq",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://link.wacom.com/wdc/update.xml",
+          "https://support.wacom.com/hc/en-us/articles/1500006264541",
+          "https://101.wacom.com/productsupport/cintiq_manual/Cintiq21UX.pdf#page=2",
+          "https://github.com/TheSevenPens/DrawTabData/blob/3456860caaa9ae980d622bb9ca9bd44123fef3e3/data/tablets/WACOM-tablets.json"
+        ],
+        "Notes": "The 2007 manual identifies this as DTZ-2100D; DrawTabData links that suffix to DTZ-2100. The first-generation family’s endpoint is -3, but the exact suffix is not named in the endpoint source. Catalog identity may overlap another row; no deduplication of the per-model report. The related family’s published endpoint is 6.3.15-3; compatibility was not verified for this exact suffix."
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://link.wacom.com/wdc/update.xml",
+          "https://support.wacom.com/hc/en-us/articles/1500006264541",
+          "https://101.wacom.com/productsupport/cintiq_manual/Cintiq21UX.pdf#page=2",
+          "https://github.com/TheSevenPens/DrawTabData/blob/3456860caaa9ae980d622bb9ca9bd44123fef3e3/data/tablets/WACOM-tablets.json"
+        ],
+        "Notes": "The 2007 manual identifies this as DTZ-2100D; DrawTabData links that suffix to DTZ-2100. The first-generation family’s endpoint is -3, but the exact suffix is not named in the endpoint source. Catalog identity may overlap another row; no deduplication of the per-model report. The related family’s published endpoint is 6.3.15-3; compatibility was not verified for this exact suffix."
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

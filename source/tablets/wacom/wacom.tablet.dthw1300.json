@@ -7,7 +7,29 @@
     "Type": "STANDALONE",
     "ReleaseYear": "2013",
     "Status": "DISCONTINUED",
-    "Notes": "Standalone Windows 8 pen computer. Physical/Standalone SKU specs pending."
+    "Notes": "Standalone Windows 8 pen computer. Physical/Standalone SKU specs pending.",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.0-8",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.46.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.0.html"
+        ],
+        "Notes": "Original Windows-only Cintiq Companion. Do not copy the desktop macOS release note’s generic mention into a claim of Mac-host operation."
+      },
+      "MacOS": {
+        "Status": "NOT_APPLICABLE",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ],
+        "Notes": "Wacom’s product-specific service table lists Windows only for original Companion; not the Companion Hybrid. Original Windows-only Cintiq Companion. Do not copy the desktop macOS release note’s generic mention into a claim of Mac-host operation."
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",
@@ -23,7 +45,7 @@
     "EntityId": "wacom.tablet.dthw1300",
     "_id": "5e0db01f-3e84-474b-b0a1-a8b3cb9e7e11",
     "_CreateDate": "2026-07-19T04:17:15.777Z",
-    "_ModifiedDate": "2026-07-19T04:17:15.777Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "OtherInputs": {
     "Touch": "YES"

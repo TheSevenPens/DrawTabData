@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.pl521",
     "_id": "5b6e3f51-abfc-44fb-9048-fcd40eef90b1",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -13,7 +13,19 @@
     "ReleaseYear": "2007",
     "ReleaseDate": "2007-08",
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_cintiqpl"
+    "Family": "wacom.tabletfamily.wacom_cintiqpl",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR"

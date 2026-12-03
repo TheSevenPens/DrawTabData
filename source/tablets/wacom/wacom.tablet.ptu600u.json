@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ptu600u",
     "_id": "55e9b443-d52f-4f4c-8d46-5816ab9f191b",
     "_CreateDate": "2026-04-01T18:30:12.000Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -13,7 +13,19 @@
     "Type": "PENTABLET",
     "ReleaseYear": "2001",
     "ReleaseDate": "2001-09-01",
-    "Family": "wacom.tabletfamily.wacom_misc_preintuos"
+    "Family": "wacom.tabletfamily.wacom_misc_preintuos",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

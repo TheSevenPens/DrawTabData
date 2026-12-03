@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtf720",
     "_id": "1b899bfa-f9bd-454c-bddd-c5a8b98d3f26",
     "_CreateDate": "2026-09-04T00:00:00.000Z",
-    "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -25,7 +25,27 @@
       "wacom.pen.fp320"
     ],
     "Notes": "Specifications sourced from the Wacom DTF-720 Installation Guide & User's Manual, Version 2.1, Rev L2208 (copyright 2008). ReleaseYear is that manual's copyright year; because it is a version 2.1 revision the product may predate 2008. MacHollywood lists DTF-720 alongside PL-720 as SKUs of the Cintiq 17SX, mirroring how DTF-521 sits beside PL-521 and DTU-710 beside PL-710.",
-    "Family": "wacom.tabletfamily.wacom_cintiqlegacy"
+    "Family": "wacom.tabletfamily.wacom_cintiqlegacy",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://www.wacom.com/en-us/enterprise/signature-solutions/products/discontinued-products"
+        ],
+        "Notes": "Wacom’s service table lists the model or unsuffixed family but does not supply an endpoint for that entry."
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://www.wacom.com/en-us/enterprise/signature-solutions/products/discontinued-products"
+        ],
+        "Notes": "Wacom’s service table lists the model or unsuffixed family but does not supply an endpoint for that entry."
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

@@ -155,11 +155,14 @@ describe("last-supported-driver references (#307)", () => {
       DrawingTablets: [{ Meta: { EntityId: "wacom.tablet.pth660" }, Model: { Brand: "WACOM", Id: "PTH-660", ...model } }],
     });
     put("drivers/WACOM-drivers.json", {
-      Drivers: [{ EntityId: "wacom.driver.6.3.46.2_windows", Brand: "WACOM", DriverVersion: "6.3.46.2", OSFamily: "WINDOWS" }],
+      Drivers: [
+        { EntityId: "wacom.driver.6.3.46.2_windows", Brand: "WACOM", DriverVersion: "6.3.46.2", OSFamily: "WINDOWS" },
+        { EntityId: "wacom.driver.6.3.46-2_macos", Brand: "WACOM", DriverVersion: "6.3.46-2", OSFamily: "MACOS" },
+      ],
     });
   }
 
-  it("resolves across the build-number separator and exempts the unrecorded macOS builds", () => {
+  it("resolves across the build-number separator on the appropriate OS", () => {
     withLastDrivers({ LastSupportedWindowsDriver: "6.3.46-2", LastSupportedMacOSDriver: "6.3.46-2" });
     expect(issues(unknownDriver)).toEqual([]);
   });
@@ -168,6 +171,21 @@ describe("last-supported-driver references (#307)", () => {
     withLastDrivers({ LastSupportedWindowsDriver: "6.3.47-1" });
     expect(issues(unknownDriver)).toEqual([
       "wacom.tablet.pth660 Model.LastSupportedWindowsDriver: references unknown Driver (WINDOWS 6.3.47-1)",
+    ]);
+  });
+});
+
+describe("driver support references", () => {
+  it("does not resolve a drop build across operating systems", () => {
+    put("drivers/WACOM-drivers.json", { Drivers: [
+      { EntityId: "wacom.driver.6.4.15-2_macos", Brand: "WACOM", DriverVersion: "6.4.15-2", OSFamily: "MACOS" },
+    ] });
+    put("tablets/WACOM-tablets.json", { DrawingTablets: [{
+      Meta: { EntityId: "wacom.tablet.dth1320" },
+      Model: { Brand: "WACOM", Id: "DTH-1320", DriverSupport: { Windows: { FirstExplicitDropDriver: "6.4.15-2" } } },
+    }] });
+    expect(issues(/references unknown Driver/)).toEqual([
+      "wacom.tablet.dth1320 Model.DriverSupport.Windows.FirstExplicitDropDriver: references unknown Driver (WINDOWS 6.4.15-2)",
     ]);
   });
 });

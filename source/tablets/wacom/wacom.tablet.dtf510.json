@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtf510",
     "_id": "b746098e-7824-4ea4-a4a1-a6de465889f2",
     "_CreateDate": "2026-11-20T01:16:25.689Z",
-    "_ModifiedDate": "2026-11-20T01:16:25.689Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -23,7 +23,25 @@
         "Author": "Wacom",
         "ContentType": "HTML"
       }
-    ]
+    ],
+    "LastSupportedWindowsDriver": "5.3.5-3",
+    "LastSupportedMacOSDriver": "5.3.7-6",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Power": {
     "InputVoltage": "12",

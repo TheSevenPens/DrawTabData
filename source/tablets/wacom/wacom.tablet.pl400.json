@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.pl400",
     "_id": "0dfe9a77-e190-4d30-a8aa-407cc77d7186",
     "_CreateDate": "2026-04-19T00:00:00.000Z",
-    "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -15,7 +15,23 @@
     "ReleaseYear": "1999",
     "ReleaseDate": "1999-11",
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_cintiqpl"
+    "Family": "wacom.tabletfamily.wacom_cintiqpl",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

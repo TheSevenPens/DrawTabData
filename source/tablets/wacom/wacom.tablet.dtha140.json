@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtha140",
     "_id": "26effca9-b80a-4a60-acba-73e88d635bf0",
     "_CreateDate": "2026-04-01T09:11:12.000Z",
-    "_ModifiedDate": "2026-10-02T20:21:11.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -192,7 +192,25 @@
       "Pro Pen 3 (no grip)",
       "USB-C charging cable",
       "3 nibs stored in the pen: Carbon Shaft POM x1, Felt x1, POM x1"
-    ]
+    ],
+    "DriverSupport": {
+      "Windows": {
+        "Status": "SEPARATE_SOFTWARE",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/en-us/articles/35307611485463"
+        ],
+        "Notes": "Android standalone hardware; desktop display mode uses Wacom’s separate Instant Pen Display app."
+      },
+      "MacOS": {
+        "Status": "SEPARATE_SOFTWARE",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/en-us/articles/35307611485463"
+        ],
+        "Notes": "Android standalone hardware; desktop display mode uses Wacom’s separate Instant Pen Display app."
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

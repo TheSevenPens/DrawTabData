@@ -16,7 +16,33 @@
     ],
     "Status": "DISCONTINUED",
     "Family": "wacom.tabletfamily.wacom_intuospro_2013",
-    "Notes": "Special Edition of PTH-651 (Intuos Pro 2013 Medium); identical hardware, cosmetic finish."
+    "Notes": "Special Edition of PTH-651 (Intuos Pro 2013 Medium); identical hardware, cosmetic finish.",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.11-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+        ],
+        "Notes": "Wacom’s regional End-of-Service table ties this variant to the same final build; the cutoff notes list the product family and base SKU."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.11-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+        ],
+        "Notes": "Wacom’s regional End-of-Service table ties this variant to the same final build; the cutoff notes list the product family and base SKU."
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",
@@ -44,7 +70,7 @@
     "EntityId": "wacom.tablet.pth651se",
     "_id": "465cf7e1-4bd3-42b4-a947-986ef7282b22",
     "_CreateDate": "2026-07-19T04:12:16.715Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Connectivity": {
     "Ports": [

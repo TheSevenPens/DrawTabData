@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.gd1218r",
     "_id": "f00aad3f-2aef-4975-8952-7e0994183cdd",
     "_CreateDate": "2026-04-01T09:11:12.000Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -22,7 +22,6 @@
         }
       }
     ],
-    "LastSupportedWindowsDriver": "6.1.7-3",
     "LastSupportedMacOSDriver": "6.1.6-4",
     "Name": "Intuos 12x18 SERIAL",
     "Type": "PENTABLET",
@@ -32,7 +31,26 @@
     "IncludedPen": [
       "wacom.pen.gp300e"
     ],
-    "Status": "DISCONTINUED"
+    "Status": "DISCONTINUED",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "CONFLICTING_EVIDENCE",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://device.report/m/2b00c8cee830e0347a54327941d2939ca93c0d8a9149604198c569d94656f4e2"
+        ],
+        "Notes": "Wacom Taiwan lists -3. Wacom’s 2011 Windows release-candidate bulletin expressly excludes serial tablets and points to 6.05-7 on supported 32-bit Windows versions. Exact cutoff unverified. The Wacom table explicitly lists these serial/USB models. The same conclusion is not assigned to ADB variants."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ],
+        "Notes": "The Wacom table explicitly lists these serial/USB models. The same conclusion is not assigned to ADB variants."
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

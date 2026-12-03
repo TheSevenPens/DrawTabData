@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtf521",
     "_id": "a7c3e1d2-5f84-4b9a-8e12-6d3a2c7f9b01",
     "_CreateDate": "2026-04-03T00:00:00.000Z",
-    "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -29,7 +29,23 @@
     "ReleaseYear": "2005",
     "ReleaseDate": "2005-03",
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_cintiqlegacy"
+    "Family": "wacom.tabletfamily.wacom_cintiqlegacy",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtu710",
     "_id": "b4d2f7a1-3e96-4c8b-a5f0-9e1b8d6c4a23",
     "_CreateDate": "2026-04-03T00:00:00.000Z",
-    "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -29,7 +29,23 @@
     "ReleaseYear": "2004",
     "ReleaseDate": "2004-10-18",
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_cintiqlegacy"
+    "Family": "wacom.tabletfamily.wacom_cintiqlegacy",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

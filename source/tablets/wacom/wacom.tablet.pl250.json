@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.pl250",
     "_id": "3475cf00-440d-4006-bc7a-c3d98a82cd06",
     "_CreateDate": "2026-04-19T00:00:00.000Z",
-    "_ModifiedDate": "2026-11-01T11:38:26.942Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -13,7 +13,19 @@
     "ReleaseYear": "1996",
     "ReleaseDate": "1996-09",
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_cintiqpl"
+    "Family": "wacom.tabletfamily.wacom_cintiqpl",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

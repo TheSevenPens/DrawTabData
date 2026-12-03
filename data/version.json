@@ -5,7 +5,7 @@
     "pens": 147,
     "penFamilies": 24,
     "tabletFamilies": 60,
-    "drivers": 256,
+    "drivers": 271,
     "brands": 13,
     "pressureResponse": 156
   },
@@ -131,7 +131,7 @@
       "xppen.pen.pd04b": 2
     }
   },
-  "sourceDigest": "897e60a2ce49da93b8034e11534a9e8f7ae50507ad7b9ef2d80ec7c9121b1625",
+  "sourceDigest": "fcdaf07194dfdeb1428ff3aa018f91af52363ee0e7c728101f2f01c7a2047089",
   "bundles": [
     {
       "path": "tablets/APPLE-tablets.json",
@@ -175,7 +175,7 @@
     },
     {
       "path": "tablets/WACOM-tablets.json",
-      "sha256": "171b0993e99b3e3dac9dff5d63f990f5392d1199fd7caea429a8c90b65a6a842",
+      "sha256": "39c2f5120ede09aa710cfab1e5d3d2b006fe454e639c2e1e3d779d42e1f0d744",
       "count": 202
     },
     {
