@@ -100,13 +100,13 @@
   "indexes": {
     "pressureSessionsByPen": {
       "huion.pen.pw517": 13,
-      "huion.pen.pw550": 7,
-      "huion.pen.pw550s": 1,
+      "huion.pen.pw550": 6,
+      "huion.pen.pw550s": 2,
       "huion.pen.pw600s": 2,
       "huion.pen.pw110": 2,
       "huion.pen.pw500": 1,
-      "huion.pen.pw600": 7,
-      "huion.pen.pw600l": 3,
+      "huion.pen.pw600": 6,
+      "huion.pen.pw600l": 4,
       "huion.pen.pw100": 2,
       "samsung.pen.spen": 8,
       "samsung.pen.spencreator": 2,
@@ -131,7 +131,7 @@
       "xppen.pen.pd04b": 2
     }
   },
-  "sourceDigest": "fcdaf07194dfdeb1428ff3aa018f91af52363ee0e7c728101f2f01c7a2047089",
+  "sourceDigest": "d3986401b835ffb3224876f940fff47fc1bc79d4b0d33ad40a5f6a14a09fa5df",
   "bundles": [
     {
       "path": "tablets/APPLE-tablets.json",
@@ -250,7 +250,7 @@
     },
     {
       "path": "pressure-response/HUION-pressure-response.json",
-      "sha256": "0857798851ae8312a64487728488d6fc6383d64bb28a7cac0c054b736a0cfdf6",
+      "sha256": "bb3a6e078cc7fb4c220ee42da76555ca28d31d7e3c8047ab549e2d63b7a65d0d",
       "count": 38
     },
     {
