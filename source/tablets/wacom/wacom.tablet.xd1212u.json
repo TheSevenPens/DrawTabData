@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.xd1212u",
     "_id": "422f0225-5495-47d8-9e14-2625502092de",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -32,7 +32,23 @@
       "wacom.pen.xp501e"
     ],
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_intuos2_2001"
+    "Family": "wacom.tabletfamily.wacom_intuos2_2001",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

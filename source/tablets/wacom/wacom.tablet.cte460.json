@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.cte460",
     "_id": "481647b6-66f0-4b41-8313-ef3166220a84",
     "_CreateDate": "2026-04-01T18:30:12.000Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -18,7 +18,23 @@
     "IncludedPen": [
       "wacom.pen.ep150"
     ],
-    "Family": "wacom.tabletfamily.wacom_graphire_legacy"
+    "Family": "wacom.tabletfamily.wacom_graphire_legacy",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

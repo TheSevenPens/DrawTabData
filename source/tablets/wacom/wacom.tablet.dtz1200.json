@@ -8,7 +8,35 @@
     "Type": "PENDISPLAY",
     "ReleaseYear": "2007",
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_cintiq"
+    "Family": "wacom.tabletfamily.wacom_cintiq",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.3.41-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.40.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.41.html"
+        ],
+        "Notes": "Windows notes share their hardware list with -3; Wacom’s official EOS and manifest select -2. Wacom Taiwan uses DTZ-1200 for Cintiq 12WX; Wacom China uses DTZ-1200W. Both catalog rows are preserved, but this may be one device, so exclude this duplicate candidate from aggregate lifespan statistics. Catalog identity may overlap another row; no deduplication of the per-model report."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.3.41-2",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.40.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.41.html"
+        ],
+        "Notes": "Wacom Taiwan uses DTZ-1200 for Cintiq 12WX; Wacom China uses DTZ-1200W. Both catalog rows are preserved, but this may be one device, so exclude this duplicate candidate from aggregate lifespan statistics. Catalog identity may overlap another row; no deduplication of the per-model report."
+      }
+    }
   },
   "Display": {
     "PixelDimensions": {
@@ -21,7 +49,7 @@
     "EntityId": "wacom.tablet.dtz1200",
     "_id": "dbb822bd-88eb-467e-823f-9dfb08b6cdd4",
     "_CreateDate": "2026-07-19T04:01:48.501Z",
-    "_ModifiedDate": "2026-11-23T20:27:43.029Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Power": {
     "InputSource": "ADAPTER",

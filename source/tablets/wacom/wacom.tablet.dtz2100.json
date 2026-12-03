@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtz2100",
     "_id": "59d61fb8-2078-434a-809b-4c05f3537e1c",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -48,7 +48,29 @@
     "IncludedPen": [
       "wacom.pen.zp501e"
     ],
-    "Status": "DISCONTINUED"
+    "Status": "DISCONTINUED",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://support.wacom.com/hc/en-us/articles/1500006264541"
+        ],
+        "Notes": "First generation 21UX, distinct from 2010 DTK-2100. Taiwan’s table groups both under -3; Wacom’s explicit second-generation sources control DTK-2100. Catalog identity may overlap another row; no deduplication of the per-model report."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://support.wacom.com/hc/en-us/articles/1500006264541"
+        ],
+        "Notes": "First generation 21UX, distinct from 2010 DTK-2100. Taiwan’s table groups both under -3; Wacom’s explicit second-generation sources control DTK-2100. Catalog identity may overlap another row; no deduplication of the per-model report."
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

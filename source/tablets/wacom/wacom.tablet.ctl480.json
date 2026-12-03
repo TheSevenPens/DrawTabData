@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ctl480",
     "_id": "dbb3fc45-aae1-4cfc-ab11-2925964676cd",
     "_CreateDate": "2026-04-01T09:11:12.000Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -32,7 +32,33 @@
       "wacom.pen.lp180"
     ],
     "Status": "DISCONTINUED",
-    "Notes": "Report rate is Kuuube's measurement (Pen/Mouse Report Rate column of Kuuube's Wacom Tablet Mastersheet), not a manufacturer spec."
+    "Notes": "Report rate is Kuuube's measurement (Pen/Mouse Report Rate column of Kuuube's Wacom Tablet Mastersheet), not a manufacturer spec.",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.0-8",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.46.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.0.html"
+        ],
+        "Notes": "The desktop updater XML can cap this group at 6.3.46-1. Wacom’s 6.4.0 notes expressly recommend 6.3.46-2, which was released on both operating systems."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.0-5",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.46.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.0.html"
+        ],
+        "Notes": "The desktop updater XML can cap this group at 6.3.46-1. Wacom’s 6.4.0 notes expressly recommend 6.3.46-2, which was released on both operating systems."
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

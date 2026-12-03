@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.fw300",
     "_id": "6f75a7a6-eee6-4fe8-aa28-aa0bf8b4ff8a",
     "_CreateDate": "2026-04-01T18:26:13.000Z",
-    "_ModifiedDate": "2026-11-01T11:38:25.762Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -16,7 +16,19 @@
     "IncludedPen": [
       "wacom.pen.up812e"
     ],
-    "Family": "wacom.tabletfamily.wacom_misc_legacy"
+    "Family": "wacom.tabletfamily.wacom_misc_legacy",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

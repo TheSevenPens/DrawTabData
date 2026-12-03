@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dti520",
     "_id": "888ecb08-d981-4fd2-b7ce-b1fc2b9fe3da",
     "_CreateDate": "2026-11-20T01:16:24.471Z",
-    "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -26,7 +26,25 @@
         "Author": "Wacom",
         "ContentType": "PDF"
       }
-    ]
+    ],
+    "LastSupportedWindowsDriver": "5.3.5-3",
+    "LastSupportedMacOSDriver": "5.3.7-6",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Power": {
     "InputVoltage": "12",

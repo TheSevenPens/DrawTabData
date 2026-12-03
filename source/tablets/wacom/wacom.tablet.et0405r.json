@@ -3,12 +3,11 @@
     "EntityId": "wacom.tablet.et0405r",
     "_id": "6a5119e0-3993-4e4a-940c-0e98bcec7cf2",
     "_CreateDate": "2026-04-01T18:30:12.000Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
     "Id": "ET-0405-R",
-    "LastSupportedWindowsDriver": "6.1.7-3",
     "LastSupportedMacOSDriver": "6.1.6-4",
     "Name": "Graphire1 SERIAL",
     "Status": "DISCONTINUED",
@@ -18,7 +17,26 @@
     "IncludedPen": [
       "wacom.pen.ep100e"
     ],
-    "Family": "wacom.tabletfamily.wacom_graphire_legacy"
+    "Family": "wacom.tabletfamily.wacom_graphire_legacy",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "CONFLICTING_EVIDENCE",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://device.report/m/2b00c8cee830e0347a54327941d2939ca93c0d8a9149604198c569d94656f4e2"
+        ],
+        "Notes": "Wacom Taiwan lists -3. Wacom’s 2011 Windows release-candidate bulletin expressly excludes serial tablets and points to 6.05-7 on supported 32-bit Windows versions. Exact cutoff unverified. The Wacom table explicitly lists these serial/USB models. The same conclusion is not assigned to ADB variants."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ],
+        "Notes": "The Wacom table explicitly lists these serial/USB models. The same conclusion is not assigned to ADB variants."
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

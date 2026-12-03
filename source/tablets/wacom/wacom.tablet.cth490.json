@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.cth490",
     "_id": "eefb4b7e-5061-4a89-8b9a-de7515d462e5",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -43,7 +43,31 @@
       "wacom.pen.lp190"
     ],
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_intuos_2015"
+    "Family": "wacom.tabletfamily.wacom_intuos_2015",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.11-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.11-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "PressureLevels": "1024",

@@ -39,6 +39,8 @@ const NumericString = v.pipe(
 const UuidString = v.pipe(TrimmedString, v.uuid("invalid UUID format"));
 const IsoDateString = v.pipe(TrimmedString, v.isoTimestamp("invalid ISO 8601 date"));
 
+const DayString = v.pipe(TrimmedString, v.isoDate("expected YYYY-MM-DD"));
+
 const BrandEnum = v.picklist(["APPLE", "ASUS", "DIGIDRAW", "GAOMON", "HUION", "LAMY", "SAMSUNG", "STAEDTLER", "UGEE", "VEIKK", "WACOM", "XENCELABS", "XPPEN"]);
 const YesNo = v.picklist(["YES", "NO"]);
 
@@ -140,6 +142,23 @@ export const LinkSchema = v.strictObject({
   Check: v.optional(LinkCheckSchema),
 });
 
+/** A dated assessment of support for one tablet model on one desktop OS. */
+export const DriverSupportAssessmentSchema = v.strictObject({
+  Status: v.picklist([
+    "CURRENT", "ENDED", "UNVERIFIED", "CONFLICTING_EVIDENCE", "NOT_APPLICABLE", "SEPARATE_SOFTWARE",
+  ]),
+  FirstExplicitDropDriver: v.optional(v.pipe(TrimmedString, v.nonEmpty())),
+  LatestVerifiedCompatibleDriver: v.optional(v.pipe(TrimmedString, v.nonEmpty())),
+  CheckedOn: DayString,
+  EvidenceUrls: v.array(v.pipe(TrimmedString, v.url())),
+  Notes: v.optional(TrimmedString),
+});
+
+export const TabletDriverSupportSchema = v.strictObject({
+  Windows: v.optional(DriverSupportAssessmentSchema),
+  MacOS: v.optional(DriverSupportAssessmentSchema),
+});
+
 const ModelSchema = v.strictObject({
   Brand: BrandEnum,
   Id: TrimmedString,
@@ -170,11 +189,12 @@ const ModelSchema = v.strictObject({
   // and lets the Explorer surface the supported driver-version range.
   SensorId: v.optional(TrimmedString),
   // Last driver version that still supports this model, per platform (bare
-  // version string, e.g. "6.3.46-2"). Sourced from Wacom's EOSL page;
+  // version string, e.g. "6.3.46-2"). Source details live in DriverSupport;
   // absent while the model is still on the current driver. Windows and
   // macOS can differ — e.g. Intuos 4 is Win 6.3.41-1 vs macOS 6.3.41-2.
   LastSupportedWindowsDriver: v.optional(TrimmedString),
   LastSupportedMacOSDriver: v.optional(TrimmedString),
+  DriverSupport: v.optional(TabletDriverSupportSchema),
   // External reference links (reviews, product pages, manuals, …), curated
   // from DrawingTabletDocs via /links-review. See LinkSchema.
   Links: v.optional(v.array(LinkSchema)),
@@ -403,6 +423,29 @@ export const TabletSchema = v.pipe(
   v.rawCheck(({ dataset, addIssue }) => {
     if (!dataset.typed) return;
     const val = dataset.value;
+    const { DriverSupport: support, LastSupportedWindowsDriver, LastSupportedMacOSDriver } = val.Model;
+    if (support && !support.Windows && !support.MacOS) {
+      addIssue({ message: "Model.DriverSupport must contain an OS assessment" });
+    }
+    for (const [os, assessment, last] of [
+      ["Windows", support?.Windows, LastSupportedWindowsDriver],
+      ["MacOS", support?.MacOS, LastSupportedMacOSDriver],
+    ] as const) {
+      if (!assessment) continue;
+      if ((assessment.Status === "ENDED") !== Boolean(last)) {
+        addIssue({ message: `Model.DriverSupport.${os}: a last-supported driver is required for ENDED and only allowed for ENDED` });
+      }
+      if (assessment.FirstExplicitDropDriver && assessment.Status !== "ENDED") {
+        addIssue({ message: `Model.DriverSupport.${os}: a drop driver requires ENDED` });
+      }
+      if (assessment.LatestVerifiedCompatibleDriver &&
+        assessment.Status !== "CURRENT" && assessment.Status !== "UNVERIFIED") {
+        addIssue({ message: `Model.DriverSupport.${os}: a latest verified build requires CURRENT or UNVERIFIED` });
+      }
+      if (assessment.Status !== "UNVERIFIED" && assessment.EvidenceUrls.length === 0) {
+        addIssue({ message: `Model.DriverSupport.${os}: evidence is required for an assessed status other than UNVERIFIED` });
+      }
+    }
     if (val.Model.Type === "PENTABLET" && val.Display !== undefined) {
       addIssue({ message: "Display group present on a PENTABLET" });
     }
@@ -588,7 +631,6 @@ const RecordMeta = {
   _CreateDate: IsoDateString,
   _ModifiedDate: IsoDateString,
 };
-const DayString = v.pipe(TrimmedString, v.isoDate("expected YYYY-MM-DD"));
 
 export const RatingSchema = v.strictObject({
   // Tablet or pen EntityId.
@@ -874,6 +916,8 @@ export const VersionInfoSchema = v.strictObject({
 
 // --- Inferred types ---
 
+export type DriverSupportAssessment = v.InferOutput<typeof DriverSupportAssessmentSchema>;
+export type TabletDriverSupport = v.InferOutput<typeof TabletDriverSupportSchema>;
 export type Tablet = v.InferOutput<typeof TabletSchema>;
 export type Link = v.InferOutput<typeof LinkSchema>;
 export type LinkCheck = v.InferOutput<typeof LinkCheckSchema>;

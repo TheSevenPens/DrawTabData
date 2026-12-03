@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtc121",
     "_id": "488f6512-a695-49d9-83fe-92d90b70a5d3",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-10-02T20:40:54.185Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -81,7 +81,25 @@
     "IncludedPen": [
       "wacom.pen.cp923"
     ],
-    "Family": "wacom.tabletfamily.wacom_ondpendisplaygen2"
+    "Family": "wacom.tabletfamily.wacom_ondpendisplaygen2",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "CURRENT",
+        "LatestVerifiedCompatibleDriver": "6.4.15-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+        ]
+      },
+      "MacOS": {
+        "Status": "CURRENT",
+        "LatestVerifiedCompatibleDriver": "6.4.15-2",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

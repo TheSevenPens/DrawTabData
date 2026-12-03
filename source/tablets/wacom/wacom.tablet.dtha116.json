@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtha116",
     "_id": "32f29f75-b050-4e0c-bc11-8cb519fae278",
     "_CreateDate": "2026-04-01T09:11:12.000Z",
-    "_ModifiedDate": "2026-10-02T20:21:11.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -202,7 +202,25 @@
       "USB-C to C charging cable",
       "Wacom Pro Pen 3 (slim barrel) with nib holder",
       "3 felt nibs"
-    ]
+    ],
+    "DriverSupport": {
+      "Windows": {
+        "Status": "SEPARATE_SOFTWARE",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/en-us/articles/35307611485463"
+        ],
+        "Notes": "Android standalone hardware; desktop display mode uses Wacom’s separate Instant Pen Display app."
+      },
+      "MacOS": {
+        "Status": "SEPARATE_SOFTWARE",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/en-us/articles/35307611485463"
+        ],
+        "Notes": "Android standalone hardware; desktop display mode uses Wacom’s separate Instant Pen Display app."
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

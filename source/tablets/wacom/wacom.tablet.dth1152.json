@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dth1152",
     "_id": "4298e139-ddbb-4f23-9411-5ceff251a0e5",
     "_CreateDate": "2026-11-20T01:16:29.845Z",
-    "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -20,7 +20,29 @@
         "Author": "Wacom",
         "ContentType": "PDF"
       }
-    ]
+    ],
+    "DriverSupport": {
+      "Windows": {
+        "Status": "CURRENT",
+        "LatestVerifiedCompatibleDriver": "6.4.15-1",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://link.wacom.com/wdc/update.xml",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+        ],
+        "Notes": "Matched by Wacom’s current updater XML (DTH-1152). The current release notes call the device DTU-1152; this is a naming discrepancy, not a separate confirmed SKU."
+      },
+      "MacOS": {
+        "Status": "CURRENT",
+        "LatestVerifiedCompatibleDriver": "6.4.15-2",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://link.wacom.com/wdc/update.xml",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+        ],
+        "Notes": "Matched by Wacom’s current updater XML (DTH-1152). The current release notes call the device DTU-1152; this is a naming discrepancy, not a separate confirmed SKU."
+      }
+    }
   },
   "Power": {
     "InputSource": "ADAPTER",

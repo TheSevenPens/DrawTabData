@@ -8,7 +8,35 @@
     "Type": "STANDALONE",
     "ReleaseYear": "2015",
     "Status": "DISCONTINUED",
-    "Notes": "Standalone Windows pen computer. Physical/Standalone SKU specs pending."
+    "Notes": "Standalone Windows pen computer. Physical/Standalone SKU specs pending.",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.8-2",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.7-3.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.8-2.html"
+        ],
+        "Notes": "6.4.7-3 explicitly lists the Companion 2 under Compatible products; Wacom’s manifest and regional pages corroborate it. Windows 6.4.8-2 points to rollback 6.4.6-2, but does not negate the later 6.4.7-3 compatibility listing; the Windows -3 is retained as the last documented compatible build."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.8-3",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.7-2.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.8-3.html"
+        ],
+        "Notes": "Windows 6.4.8-2 points to rollback 6.4.6-2, but does not negate the later 6.4.7-3 compatibility listing; the Windows -3 is retained as the last documented compatible build."
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",
@@ -24,7 +52,7 @@
     "EntityId": "wacom.tablet.dthw1310",
     "_id": "beddd516-fceb-41cd-a2c4-5359eda92a72",
     "_CreateDate": "2026-07-19T04:17:19.215Z",
-    "_ModifiedDate": "2026-07-19T04:17:19.215Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "OtherInputs": {
     "Touch": "YES"

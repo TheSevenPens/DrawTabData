@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.cth300",
     "_id": "700f785f-aca8-403d-a347-4c9c7b342a2c",
     "_CreateDate": "2026-04-01T18:30:12.000Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -15,7 +15,23 @@
     "Type": "PENTABLET",
     "ReleaseYear": "2013",
     "ReleaseDate": "2013",
-    "Family": "wacom.tabletfamily.wacom_bamboo_legacy"
+    "Family": "wacom.tabletfamily.wacom_bamboo_legacy",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

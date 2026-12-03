@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.sd510c",
     "_id": "fdf42d74-d311-420e-830e-a098a2972799",
     "_CreateDate": "2026-04-01T09:11:12.000Z",
-    "_ModifiedDate": "2026-10-02T16:41:18.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -15,7 +15,19 @@
     "ReleaseDate": "1988-07",
     "Family": "wacom.tabletfamily.wacom_sd_1988",
     "IncludedPen": [],
-    "Status": "DISCONTINUED"
+    "Status": "DISCONTINUED",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ct0405r",
     "_id": "62a21f41-f8de-4641-abc9-f0a071911f9a",
     "_CreateDate": "2026-04-01T18:30:12.000Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -16,7 +16,19 @@
     "IncludedPen": [
       "wacom.pen.up703e"
     ],
-    "Family": "wacom.tabletfamily.wacom_penpartner_legacy"
+    "Family": "wacom.tabletfamily.wacom_penpartner_legacy",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

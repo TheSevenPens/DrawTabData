@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.gd1212u",
     "_id": "ca0039b4-86c7-4683-bc32-104ffa430808",
     "_CreateDate": "2026-04-01T09:11:12.000Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -45,7 +45,26 @@
     "IncludedPen": [
       "wacom.pen.gp300e"
     ],
-    "Status": "DISCONTINUED"
+    "Status": "DISCONTINUED",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://device.report/m/2b00c8cee830e0347a54327941d2939ca93c0d8a9149604198c569d94656f4e2"
+        ],
+        "Notes": "Wacom Taiwan’s final driver recommendation. The release-candidate bulletin does not list this exact model; the public posting is not proof of when its particular support began. The Wacom table explicitly lists these serial/USB models. The same conclusion is not assigned to ADB variants."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ],
+        "Notes": "The Wacom table explicitly lists these serial/USB models. The same conclusion is not assigned to ADB variants."
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

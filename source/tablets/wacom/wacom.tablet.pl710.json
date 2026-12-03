@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.pl710",
     "_id": "407a05eb-e2f8-43bd-b069-9d6932684264",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-06-18T18:13:44.058Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -16,7 +16,19 @@
       "wacom.pen.up911e"
     ],
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_cintiqpl"
+    "Family": "wacom.tabletfamily.wacom_cintiqpl",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      },
+      "MacOS": {
+        "Status": "UNVERIFIED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": []
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR"

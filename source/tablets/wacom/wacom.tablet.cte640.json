@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.cte640",
     "_id": "819a2d36-c970-4b7b-a0e5-17b96aebe911",
     "_CreateDate": "2026-04-01T18:26:13.000Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -18,7 +18,23 @@
     "IncludedPen": [
       "wacom.pen.ep140e"
     ],
-    "Family": "wacom.tabletfamily.wacom_graphire_legacy"
+    "Family": "wacom.tabletfamily.wacom_graphire_legacy",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {

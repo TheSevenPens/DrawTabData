@@ -13,7 +13,23 @@
     ],
     "Status": "DISCONTINUED",
     "Family": "wacom.tabletfamily.wacom_bamboopen_2009",
-    "Notes": "Medium sibling of CTH-460; active area/enclosure mirrored from the medium Bamboo (CTH-661)."
+    "Notes": "Medium sibling of CTH-460; active area/enclosure mirrored from the medium Bamboo (CTH-661).",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
+        ]
+      }
+    }
   },
   "Digitizer": {
     "Dimensions": {
@@ -37,6 +53,6 @@
     "EntityId": "wacom.tablet.cth660",
     "_id": "f2390f3b-b34b-44aa-8298-72ac4d8cfa6a",
     "_CreateDate": "2026-07-19T04:12:14.950Z",
-    "_ModifiedDate": "2026-07-19T04:12:14.950Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   }
 }

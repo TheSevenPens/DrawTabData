@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ptk650",
     "_id": "2ca2ae10-5e55-44ec-9356-0f81683cd9b2",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -45,7 +45,33 @@
       "wacom.pen.kp501e"
     ],
     "Status": "DISCONTINUED",
-    "Family": "wacom.tabletfamily.wacom_intuos5_2012"
+    "Family": "wacom.tabletfamily.wacom_intuos5_2012",
+    "DriverSupport": {
+      "Windows": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.0-8",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.3.46.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.0.html"
+        ],
+        "Notes": "The desktop updater XML can cap this group at 6.3.46-1. Wacom’s 6.4.0 notes expressly recommend 6.3.46-2, which was released on both operating systems."
+      },
+      "MacOS": {
+        "Status": "ENDED",
+        "FirstExplicitDropDriver": "6.4.0-5",
+        "CheckedOn": "2026-12-03",
+        "EvidenceUrls": [
+          "https://community.wacom.com.cn/driver_detail_1698.html",
+          "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.3.46.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.0.html"
+        ],
+        "Notes": "The desktop updater XML can cap this group at 6.3.46-1. Wacom’s 6.4.0 notes expressly recommend 6.3.46-2, which was released on both operating systems."
+      }
+    }
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",
