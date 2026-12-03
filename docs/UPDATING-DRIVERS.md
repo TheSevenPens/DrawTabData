@@ -125,3 +125,37 @@ Each entry needs these fields:
 **Script says "duplicate entry"**: The driver is already in the data. Run `Check-WacomDriverUpdates.ps1` to verify.
 
 **Push rejected**: The remote may have newer commits. Run `git pull --rebase` before pushing.
+
+## Huion and XPPen
+
+These vendors have separate brand bundles under `data/drivers/`. Use one
+record for each manufacturer, full vendor version and OS family (Windows,
+macOS or Linux). The same version on two OSes is two records. Package formats
+such as DEB, RPM and tar.gz are not separate releases.
+Linux rows do not imply support for every distribution or CPU architecture.
+
+- **Huion:** Start with the [official update log](https://www.huion.com/download/driver-update-log)
+  for its separate OS histories. Check the [model download center](https://www.huion.com/download)
+  for newer or product-specific builds absent from the log. Keep explicitly
+  Prefer the OS changelog date over a conflicting model-page posting date.
+  labeled beta suffixes and strip only the decorative version prefix.
+- **XPPen:** Start with the [official download center](https://www.xp-pen.com/download).
+  Pick the exact model, then check each OS tab and the older versions list.
+  Preserve the full published build version, including a date-like suffix.
+  Use the displayed posting date, not an inferred date from that suffix.
+  If listings differ, use the earliest confirmed posting for the selected
+  build and record other dates in `Notes`. Preserve explicit special builds
+  such as the Star G640S OSU driver; exclude unversioned downloads and
+  separate peripheral utility software.
+
+`SourceURL` links to the official evidence for the catalog row.
+`ReleaseNotesURL` is for an actual change log or release notes where present.
+`DriverURLVendor` holds an official download link when verified;
+`DriverURLWacom` stays populated as before for Wacom and blank
+for these vendors. A model-page download can be product-specific; presence in a
+brand bundle does not imply compatibility with every device from that brand.
+Use `Notes` for scoped builds, conflicting dates and alternative packages.
+
+Use blank dates or omit unverifiable builds rather than guessing. The bundles
+reflect available evidence, not a complete historical record or a list of
+last-supported versions for individual tablets.

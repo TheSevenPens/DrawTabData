@@ -5,13 +5,15 @@
     "pens": 147,
     "penFamilies": 24,
     "tabletFamilies": 60,
-    "drivers": 271,
+    "drivers": 424,
     "brands": 13,
     "pressureResponse": 156
   },
   "files": [
     "brands/brands.json",
+    "drivers/HUION-drivers.json",
     "drivers/WACOM-drivers.json",
+    "drivers/XPPEN-drivers.json",
     "inventory/sevenpens-pens.json",
     "inventory/sevenpens-tablets.json",
     "links/doc-links.json",

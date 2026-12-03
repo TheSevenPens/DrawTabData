@@ -6,7 +6,7 @@ import { ageInDays, formatAge } from "./age-format.js";
 
 export type { Driver } from "../drawtab-loader.js";
 
-const OS_LABELS: Record<string, string> = { MACOS: "macOS", WINDOWS: "Windows" };
+const OS_LABELS: Record<string, string> = { MACOS: "macOS", WINDOWS: "Windows", LINUX: "Linux" };
 
 export const DRIVER_FIELD_GROUPS = ["Driver", "Links"];
 
@@ -19,7 +19,7 @@ export const DRIVER_FIELDS: FieldDisplayDef<Driver>[] = [
     key: "DriverName", label: "Name", computed: true, type: "string", group: "Driver",
     getValue: (d) => `${brandName(d.Brand)} Driver ${d.DriverVersion} for ${OS_LABELS[d.OSFamily] ?? d.OSFamily}`,
   },
-  { key: "OSFamily", label: "OS", getValue: (d) => d.OSFamily, type: "enum", enumValues: ["MACOS", "WINDOWS"], group: "Driver" },
+  { key: "OSFamily", label: "OS", getValue: (d) => d.OSFamily, type: "enum", enumValues: ["MACOS", "WINDOWS", "LINUX"], group: "Driver" },
   { key: "ReleaseDate", label: "Release Date", getValue: (d) => d.ReleaseDate, type: "string", group: "Driver" },
   {
     // Sorts/filters by the underlying age in days (numeric); displays a
@@ -41,8 +41,11 @@ export const DRIVER_FIELDS: FieldDisplayDef<Driver>[] = [
       return days === null ? "" : String(days);
     },
   },
+  { key: "Notes", label: "Notes", getValue: (d) => d.Notes ?? "", type: "string", group: "Driver" },
   // Links
   { key: "DriverURLWacom", label: "Wacom URL", getValue: (d) => d.DriverURLWacom, type: "string", group: "Links" },
+  { key: "DriverURLVendor", label: "Vendor Download URL", getValue: (d) => d.DriverURLVendor ?? "", type: "string", group: "Links" },
+  { key: "SourceURL", label: "Source URL", getValue: (d) => d.SourceURL ?? "", type: "string", group: "Links" },
   { key: "DriverURLArchiveDotOrg", label: "Archive.org URL", getValue: (d) => d.DriverURLArchiveDotOrg, type: "string", group: "Links" },
   { key: "ReleaseNotesURL", label: "Release Notes URL", getValue: (d) => d.ReleaseNotesURL, type: "string", group: "Links" },
 ];
