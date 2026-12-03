@@ -2633,6 +2633,20 @@
       "_ModifiedDate": "2026-12-03T01:24:15.837Z"
     },
     {
+      "DriverVersion": "6.4.15-1",
+      "OSFamily": "MACOS",
+      "ReleaseDate": "",
+      "DriverURLWacom": "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/WacomTablet_6.4.15-1.dmg",
+      "DriverURLArchiveDotOrg": "",
+      "ReleaseNotesURL": "",
+      "DriverUID": "6.4.15-1_MACOS",
+      "Brand": "WACOM",
+      "EntityId": "wacom.driver.6.4.15-1_macos",
+      "_id": "9be1f178-73b8-4300-9733-eb24389b7d97",
+      "_CreateDate": "2026-12-03T01:26:03.325Z",
+      "_ModifiedDate": "2026-12-03T01:26:03.325Z"
+    },
+    {
       "DriverVersion": "6.4.15-2",
       "OSFamily": "MACOS",
       "ReleaseDate": "2026-11-10",
