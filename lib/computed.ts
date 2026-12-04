@@ -32,6 +32,12 @@ export interface ComputedValues {
   ModelIds?: string;
   // Pressure-response session
   IsDefective?: boolean;
+  // Inventory tablet unit: copied from its tablet model, so the inventory
+  // list can filter by the same size category and release window as the
+  // tablets list. ModelReleaseOrigin is the model's release date (or Jan 1
+  // of its ReleaseYear); the age is measured from it when read.
+  SizeCategory?: string;
+  ModelReleaseOrigin?: string;
   // Tablet and pen: Seven Pens' current rating and the newest U.S. store
   // price (data/recommendations, data/prices).
   Rating?: string;

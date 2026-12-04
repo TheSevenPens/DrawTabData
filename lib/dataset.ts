@@ -50,7 +50,7 @@ import { RATING_FIELDS, RECOMMENDATION_NOTE_FIELDS, RECOMMENDATION_LIST_FIELDS }
 import { PRICE_FIELDS } from "./entities/price-fields.js";
 import type { Rating, RecommendationNote, RecommendationList, Price } from "./schemas.js";
 import { INVENTORY_PEN_FIELDS, type InventoryPen } from "./entities/inventory-pen-fields.js";
-import { INVENTORY_TABLET_FIELDS, type InventoryTablet } from "./entities/inventory-tablet-fields.js";
+import { INVENTORY_TABLET_FIELDS, inventoryModelValues, type InventoryTablet } from "./entities/inventory-tablet-fields.js";
 import { sessionEntityId } from "./pressure/session-id.js";
 import { buildInventoryDefects } from "./pressure/defects.js";
 import { attachComputed } from "./computed.js";
@@ -317,6 +317,7 @@ export class DrawTabDataSet extends DataSet {
         filePath: (s) => `inventory/${s}-${kind}.json`,
         rootKey,
       });
+    const rawTablets = () => this.cachedFile("raw:Tablets", () => tabletsLoader.load());
     const rawPens = () => this.cachedFile("raw:Pens", () => pensLoader.load());
     const rawPenFamilies = () => this.cachedFile("raw:PenFamilies", () => penFamiliesLoader.load());
     const rawPressureResponse = () =>
@@ -347,7 +348,7 @@ export class DrawTabDataSet extends DataSet {
     this.registerCollection<TabletWithRels>(
       "Tablets",
       async () => {
-        const [tablets, units, recs] = await Promise.all([tabletsLoader.load(), optionalInventoryTablets(), recsByEntity()]);
+        const [tablets, units, recs] = await Promise.all([rawTablets(), optionalInventoryTablets(), recsByEntity()]);
         const unitsByTablet = countBy(units, (u) => u.TabletEntityId);
         return tablets.map((t) =>
           attachComputed(this.wrapTablet(t), {
@@ -459,7 +460,13 @@ export class DrawTabDataSet extends DataSet {
     );
     this.registerCollection<InventoryTabletWithRels>(
       "InventoryTablets",
-      async () => (await rawInventoryTablets()).map((t) => this.wrapInventoryTablet(t)),
+      async () => {
+        const [units, tablets] = await Promise.all([rawInventoryTablets(), rawTablets()]);
+        const modelValues = new Map(tablets.map((t) => [t.Meta.EntityId, inventoryModelValues(t)]));
+        return units.map((u) =>
+          attachComputed(this.wrapInventoryTablet(u), modelValues.get(u.TabletEntityId) ?? {}),
+        );
+      },
       INVENTORY_TABLET_FIELDS as AnyFieldDef[],
     );
   }

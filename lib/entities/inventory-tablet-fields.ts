@@ -1,4 +1,8 @@
 import type { FieldDisplayDef, Step } from "@thesevenpens/queriton";
+import type { Tablet } from "../drawtab-loader.js";
+import { computedOf, type ComputedValues } from "../computed.js";
+import { ageInDays, releaseOrigin } from "./age-format.js";
+import { TABLET_FIELDS } from "./tablet-fields.js";
 
 export interface InventoryTablet {
   TabletEntityId: string;
@@ -19,6 +23,20 @@ export interface InventoryTablet {
   _ModifiedDate: string;
 }
 
+const tabletSizeCategory = TABLET_FIELDS.find((f) => f.key === "DigitizerSizeCategory")!.getValue;
+
+/**
+ * What a unit borrows from its tablet model (attached by DrawTabDataSet when
+ * InventoryTablets load): the model's size category, computed exactly as the
+ * tablets list computes it, and its release origin for AgeInDays.
+ */
+export function inventoryModelValues(t: Tablet): ComputedValues {
+  return {
+    SizeCategory: String(tabletSizeCategory(t) ?? ""),
+    ModelReleaseOrigin: releaseOrigin(t.Model.ReleaseDate, t.Model.ReleaseYear),
+  };
+}
+
 export const INVENTORY_TABLET_FIELD_GROUPS = ["Tablet", "Acquisition"];
 
 export const INVENTORY_TABLET_FIELDS: FieldDisplayDef<InventoryTablet>[] = [
@@ -29,6 +47,16 @@ export const INVENTORY_TABLET_FIELDS: FieldDisplayDef<InventoryTablet>[] = [
   { key: "ModelId", label: "Model ID", getValue: (t) => t.ModelId, type: "string", group: "Tablet" },
   { key: "ModelName", label: "Name", getValue: (t) => t.ModelName, type: "string", group: "Tablet" },
   { key: "TabletType", label: "Type", getValue: (t) => t.TabletType, type: "enum", enumValues: ["PENTABLET", "PENDISPLAY", "STANDALONE"], group: "Tablet" },
+  // Same keys as the tablet fields they mirror, so a filter reads the same on
+  // both lists. Empty for a unit whose model isn't in the tablet data.
+  { key: "DigitizerSizeCategory", label: "Size Category", computed: true, getValue: (t) => computedOf(t).SizeCategory ?? "", type: "string", group: "Tablet" },
+  {
+    key: "AgeInDays", label: "Model Age (days)", computed: true, type: "number", group: "Tablet",
+    getValue: (t) => {
+      const days = ageInDays(computedOf(t).ModelReleaseOrigin);
+      return days === null || days < 0 ? "" : String(days);
+    },
+  },
   { key: "Notes", label: "Notes", getValue: (t) => t.Notes, type: "string", group: "Tablet" },
   { key: "IsDefective", label: "Defective", getValue: (t) => (t.Defects?.length ?? 0) > 0 ? "YES" : "NO", type: "enum", enumValues: ["YES", "NO"], group: "Tablet" },
   { key: "DefectKinds", label: "Defect Kinds", getValue: (t) => (t.Defects ?? []).map(d => d.Kind).join(", "), type: "string", group: "Tablet" },
