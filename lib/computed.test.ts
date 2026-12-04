@@ -10,6 +10,7 @@ import type { DrawTabDataSet } from "./dataset.js";
 import { attachComputed, computedOf } from "./computed.js";
 import { PEN_FIELDS } from "./entities/pen-fields.js";
 import { TABLET_FIELDS } from "./entities/tablet-fields.js";
+import { INVENTORY_TABLET_FIELDS } from "./entities/inventory-tablet-fields.js";
 import { PEN_FAMILY_FIELDS } from "./entities/pen-family-fields.js";
 import { PRESSURE_RESPONSE_FIELDS } from "./entities/pressure-response-fields.js";
 
@@ -41,6 +42,22 @@ describe("computed values match their source collections", () => {
     expect(field(PEN_FIELDS, "Rating").getValue(ratedPen)).toBe(
       currentRating(ratings.filter((r) => r.EntityId === ratedPen.EntityId))?.rating ?? "",
     );
+  });
+  it("InventoryTablet size category and model age match the unit's tablet", async () => {
+    const [tablets, units] = await Promise.all([ds.Tablets.toArray(), ds.InventoryTablets.toArray()]);
+    const byId = new Map(tablets.map((t) => [t.Meta.EntityId, t]));
+    let checked = 0;
+    for (const u of units) {
+      const t = byId.get(u.TabletEntityId);
+      if (!t) continue;
+      for (const key of ["DigitizerSizeCategory", "AgeInDays"]) {
+        expect(field(INVENTORY_TABLET_FIELDS, key).getValue(u), `${u.InventoryId} ${key}`).toBe(
+          field(TABLET_FIELDS, key).getValue(t),
+        );
+      }
+      checked++;
+    }
+    expect(checked).toBeGreaterThan(100);
   });
   it("Pen.UnitsInInventory and Pen.PressureSessionCount", async () => {
     const [pens, units, sessions] = await Promise.all([
