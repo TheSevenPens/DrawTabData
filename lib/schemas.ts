@@ -513,13 +513,18 @@ export const TabletFamilySchema = v.strictObject({
 
 // --- Driver ---
 
-export const DriverSchema = v.strictObject({
+// A tagged date is a documented posting, a best estimate, or a latest-possible
+// release date supported by a dated observation of the exact build.
+export const DriverReleaseDateEvidenceEnum = v.picklist(["DOCUMENTED", "ESTIMATED", "KNOWN_BY"]);
+
+export const DriverSchema = v.pipe(v.strictObject({
   EntityId: TrimmedString,
   Brand: BrandEnum,
   DriverVersion: TrimmedString,
   DriverUID: TrimmedString,
   OSFamily: TrimmedString,
   ReleaseDate: TrimmedString,
+  ReleaseDateEvidence: v.optional(DriverReleaseDateEvidenceEnum),
   DriverURLWacom: TrimmedString,
   DriverURLVendor: v.optional(TrimmedString),
   SourceURL: v.optional(TrimmedString),
@@ -529,7 +534,11 @@ export const DriverSchema = v.strictObject({
   _id: UuidString,
   _CreateDate: IsoDateString,
   _ModifiedDate: IsoDateString,
-});
+}), v.check(
+  (driver) => !driver.ReleaseDateEvidence ||
+    (v.safeParse(DayString, driver.ReleaseDate).success && !!driver.SourceURL),
+  "a driver release date evidence label requires a YYYY-MM-DD date and source URL",
+));
 
 // --- Brand ---
 

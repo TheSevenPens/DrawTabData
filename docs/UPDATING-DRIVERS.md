@@ -49,6 +49,18 @@ You can also check manually at: https://www.wacom.com/en-us/support/product-supp
 
 Replace `{VERSION}` with the version string (e.g., `6.4.12-3`). The date is at the top of the page.
 
+#### Historical date evidence
+
+For newly researched historical dates, record `ReleaseDate` as `YYYY-MM-DD`, the supporting `SourceURL`, and one optional `ReleaseDateEvidence` value:
+
+| Evidence | Meaning |
+|-----------|---------|
+| `DOCUMENTED` | A release or posting is explicitly dated in a vendor source, including a contemporaneous copy of vendor notes. If it is a release candidate, say so in `Notes`. |
+| `ESTIMATED` | The date is plausible from secondary evidence, but not verified in original vendor notes. |
+| `KNOWN_BY` | The exact build was available by this day. The day is an upper bound on release, not an exact release date. |
+
+Existing untagged release dates remain valid. Consumers should keep the ISO value for sorting but label estimates and display `KNOWN_BY` as “By YYYY-MM-DD.” Do not treat a `KNOWN_BY` date as an exact endpoint when calculating historical support lifetimes. Keep the source and relevant conflicts in the record. Leave a date blank if there is neither a defensible estimate nor a dated observation. A website release date alone does not date the corresponding `_WDC` package.
+
 ### Step 3: Add the Driver Entries
 
 ```powershell
