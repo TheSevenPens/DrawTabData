@@ -5,9 +5,12 @@
   "PenName": "UP-818E",
   "PenFamily": "wacom.penfamily.wacom_up",
   "ReleaseYear": "",
-  "Notes": "Listed on machollywood.com's Wacom tablet-and-pen compatibility page; no specifications sourced yet.",
+  "Notes": "Wacom’s DTU-1631 manual lists UP-818E as an included variant and specifies 512 levels, a rocker side switch, and eraser tip travel.",
   "_id": "1104862e-d48f-4f67-962e-22824460069b",
   "_CreateDate": "2026-09-04T00:00:00.000Z",
-  "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-  "PenTech": "PASSIVE_EMR"
+  "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+  "PenTech": "PASSIVE_EMR",
+  "PressureLevels": "512",
+  "ButtonCount": "2",
+  "Eraser": "YES"
 }

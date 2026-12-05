@@ -81,7 +81,8 @@
       "Notes": "Ships with the Intuos 2026 (CTK-4120 / CTK-6120), announced 2026-09-29; first recorded under the placeholder PenId LITE-PEN until its model code was published. Specs from Wacom China's spec sheet: tapers from 10.4 mm to 9 mm in diameter, 160 mm long excluding the lanyard loop, comes with 5 standard POM nibs, and also takes Pro Pen 3 POM, carbon-shaft POM, felt and carbon-shaft rubber nibs.",
       "_id": "ccbb88d1-add0-49f7-98b9-a04ebb48f595",
       "_CreateDate": "2026-09-29T12:29:31.886Z",
-      "_ModifiedDate": "2026-10-03T03:11:56.792Z"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "Eraser": "NO"
     },
     {
       "EntityId": "wacom.pen.acp700",
@@ -406,11 +407,13 @@
       "ReleaseYear": "",
       "PressureSensitive": "YES",
       "PressureLevels": "512",
-      "Notes": "The pen shipped with the DTF-720; its manual lists \"Pen with replacement nibs (FP-320)\" and specifies 512 pressure levels and a rocker side switch. Button count not recorded: a rocker is ambiguous between one control and two.",
+      "Notes": "The DTF-720 manual identifies FP-320. Wacom Japan specifies two side switches; the English manual calls the control a rocker. The legacy compatibility chart distinguishes this pen (no tail eraser) from FP-320E.",
       "_id": "30ff1fb6-f069-49cd-8af1-9b9a0869e663",
       "_CreateDate": "2026-09-04T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PenTech": "PASSIVE_EMR",
+      "ButtonCount": "2",
+      "Eraser": "NO"
     },
     {
       "EntityId": "wacom.pen.fp410",
@@ -1469,11 +1472,14 @@
       "PenName": "UP-818E",
       "PenFamily": "wacom.penfamily.wacom_up",
       "ReleaseYear": "",
-      "Notes": "Listed on machollywood.com's Wacom tablet-and-pen compatibility page; no specifications sourced yet.",
+      "Notes": "Wacom’s DTU-1631 manual lists UP-818E as an included variant and specifies 512 levels, a rocker side switch, and eraser tip travel.",
       "_id": "1104862e-d48f-4f67-962e-22824460069b",
       "_CreateDate": "2026-09-04T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PenTech": "PASSIVE_EMR",
+      "PressureLevels": "512",
+      "ButtonCount": "2",
+      "Eraser": "YES"
     },
     {
       "EntityId": "wacom.pen.up911e",

@@ -30,9 +30,10 @@
       ],
       "_id": "a66f4312-8f04-423f-9bc3-ceab71c27b03",
       "_CreateDate": "2026-11-26T04:54:35.198Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
       "ButtonCount": "2",
-      "PenTech": "ACTIVE_CAPACITIVE"
+      "PenTech": "ACTIVE_CAPACITIVE",
+      "Eraser": "NO"
     },
     {
       "EntityId": "huion.pen.hs230",
@@ -64,8 +65,9 @@
       ],
       "_id": "1b5f4777-0c6c-4e85-974b-f3e443cd6955",
       "_CreateDate": "2026-11-26T04:54:35.198Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "ACTIVE_CAPACITIVE"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PenTech": "ACTIVE_CAPACITIVE",
+      "Eraser": "NO"
     },
     {
       "EntityId": "huion.pen.pe150",
@@ -82,7 +84,8 @@
       "Shape": "STANDARD",
       "_id": "c31e4f08-4a9f-4d27-9a7f-28aec9325f5c",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PressureLevels": "8192"
     },
     {
       "EntityId": "huion.pen.pe330",
@@ -99,7 +102,9 @@
       "Shape": "STANDARD",
       "_id": "b390a69b-1bef-4e1b-be29-9511d592cecc",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "Eraser": "NO",
+      "Notes": "Pressure levels depend on the paired display: the original GT-156HD manual lists 2,048 and the GT-156HD V2 manual lists 8,192. The rear port charges the pen; it is not an eraser."
     },
     {
       "EntityId": "huion.pen.pen68",
@@ -137,7 +142,8 @@
       "Wheel": "NO",
       "_id": "919cb748-1d52-4895-9747-fb28fd779672",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "Eraser": "NO"
     },
     {
       "EntityId": "huion.pen.pen80",
@@ -505,7 +511,9 @@
       "IAF": "2",
       "_id": "422ad39f-d06f-48a9-9a03-6d1df344ef20",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "ButtonCount": "3",
+      "Eraser": "NO"
     },
     {
       "EntityId": "huion.pen.pw600c",
