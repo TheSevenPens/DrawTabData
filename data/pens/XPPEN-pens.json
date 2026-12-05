@@ -9,7 +9,8 @@
       "ReleaseYear": "2018",
       "_id": "ccc9f328-948a-4a80-ab7d-88c20fb1db94",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-09-25T00:56:56.027Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.p0116k",
@@ -20,7 +21,8 @@
       "ReleaseYear": "2024",
       "_id": "544a0e13-b1ce-4277-9f32-7cc86d85f223",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.p02s",
@@ -31,7 +33,8 @@
       "ReleaseYear": "2018",
       "_id": "a8e48cb0-4180-4d39-89c0-4d14382cee31",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "ACTIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.p03",
@@ -42,7 +45,8 @@
       "ReleaseYear": "2018",
       "_id": "ef761813-d601-49ce-958c-f966493e079b",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.p05",
@@ -60,7 +64,7 @@
       "Hover": "YES",
       "_id": "165e93e5-0376-43b1-b936-1690808e1f7c",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -75,7 +79,8 @@
           "ContentType": "HTML"
         }
       ],
-      "Notes": "Side button eraser toggle, not a rear eraser. Tilt is left unset because the original P05 and later compatible replacements are not consistently described."
+      "Notes": "Side button eraser toggle, not a rear eraser. Tilt is left unset because the original P05 and later compatible replacements are not consistently described.",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.p05d",
@@ -94,7 +99,7 @@
       "Hover": "YES",
       "_id": "18f417f5-af0d-47fc-a4a0-d762e926a099",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -108,7 +113,8 @@
           "Author": "XP-Pen",
           "ContentType": "HTML"
         }
-      ]
+      ],
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.p05r",
@@ -127,7 +133,7 @@
       "Hover": "YES",
       "_id": "7505b368-1c9a-4617-824b-26d64cb3ec9b",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -141,7 +147,8 @@
           "Author": "XP-Pen",
           "ContentType": "HTML"
         }
-      ]
+      ],
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.p06",
@@ -152,7 +159,8 @@
       "ReleaseYear": "",
       "_id": "a44e5179-4796-4749-818d-82f2da1d25ed",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.p55c",
@@ -163,7 +171,8 @@
       "ReleaseYear": "2017",
       "_id": "238e17b0-b600-414c-ba78-f24769115388",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "ACTIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.pa1",
@@ -174,7 +183,8 @@
       "ReleaseYear": "2019",
       "_id": "ae3d3a7b-0bb1-4623-8778-979b44c72ddf",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.pa2",
@@ -185,7 +195,8 @@
       "ReleaseYear": "2019",
       "_id": "af190815-d858-4a75-bd46-379a9a9386fe",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.pa5",
@@ -196,7 +207,8 @@
       "ReleaseYear": "2020",
       "_id": "d2df048b-865b-4707-941f-5b201e5ce2e2",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.pa6",
@@ -207,7 +219,8 @@
       "ReleaseYear": "2020",
       "_id": "7ce2cd3a-142f-439e-ab30-c0aaf0ff6b4e",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.pd04b",
@@ -226,7 +239,7 @@
       "Notes": "Marketed as \"X3 Pro Pencil 2\" on the Magic Note Pad (MNP1095) product page; XP-Pen support confirmed both names refer to the same physical pen.",
       "_id": "f0abc248-e5fb-4439-88a9-d42c02c2fa7e",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -246,7 +259,8 @@
           "Author": "XP-Pen",
           "ContentType": "HTML"
         }
-      ]
+      ],
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.pd21",
@@ -265,7 +279,7 @@
       "Hover": "YES",
       "_id": "2653ae31-1d7f-4633-9a53-3771c9aff9c5",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -285,7 +299,8 @@
           "Author": "XP-Pen",
           "ContentType": "HTML"
         }
-      ]
+      ],
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.pd22",
@@ -305,7 +320,7 @@
       "Hover": "YES",
       "_id": "c8f41e3a-7d52-4b1e-9a06-3e5f2d8b7c49",
       "_CreateDate": "2026-04-03T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -320,7 +335,8 @@
           "ContentType": "HTML"
         }
       ],
-      "Notes": "The wheel is a physical scroll control, not a barrel rotation sensor."
+      "Notes": "The wheel is a physical scroll control, not a barrel rotation sensor.",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.pd51",
@@ -341,7 +357,7 @@
       "Hover": "YES",
       "_id": "60b36392-89be-44e2-a5cf-571d46482dae",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -356,7 +372,8 @@
           "ContentType": "HTML"
         }
       ],
-      "Notes": "Weight is approximately 10 g in XPPen's Slim Stylus product description. The two shortcut keys can be disabled using the keyless cover plate."
+      "Notes": "Weight is approximately 10 g in XPPen's Slim Stylus product description. The two shortcut keys can be disabled using the keyless cover plate.",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.pd52",
@@ -378,7 +395,7 @@
       "Hover": "YES",
       "_id": "fd20e341-7e10-401f-b674-5daf72458f79",
       "_CreateDate": "2026-04-03T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-01T20:43:06.225Z",
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -407,7 +424,8 @@
           "ContentType": "HTML"
         }
       ],
-      "Notes": "XPPen's US store lists the stylus as PD52 and gives PD52A in the specification table on the same page. The earliest documented bundled retail launch was with the Artist 12 3rd (CD121FH) on October 20, 2025, according to XPPen's launch announcement; this is not a standalone stylus sale date. Seven Pens confirmed two physical side buttons and no rear eraser by inspecting the pen."
+      "Notes": "XPPen's US store lists the stylus as PD52 and gives PD52A in the specification table on the same page. The earliest documented bundled retail launch was with the Artist 12 3rd (CD121FH) on October 20, 2025, according to XPPen's launch announcement; this is not a standalone stylus sale date. Seven Pens confirmed two physical side buttons and no rear eraser by inspecting the pen.",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.ph02",
@@ -418,7 +436,8 @@
       "ReleaseYear": "2021",
       "_id": "652f6a0f-8f2b-44bf-9fd2-f0a46b84f170",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-04-01T20:29:11.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.ph10b",
@@ -438,7 +457,7 @@
       "Hover": "YES",
       "_id": "962eac1a-fb7c-47c5-9336-55a364a1e3c9",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -452,7 +471,8 @@
           "Author": "XP-Pen",
           "ContentType": "HTML"
         }
-      ]
+      ],
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "xppen.pen.ph20b",
@@ -472,7 +492,7 @@
       "Hover": "YES",
       "_id": "072f0a79-498c-4674-a597-6094e0e37d79",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -486,7 +506,8 @@
           "Author": "XP-Pen",
           "ContentType": "HTML"
         }
-      ]
+      ],
+      "PenTech": "PASSIVE_EMR"
     }
   ]
 }

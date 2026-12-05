@@ -9,7 +9,8 @@
       "ReleaseYear": "2015",
       "_id": "e96346ae-da64-4b07-a389-fbb50a057856",
       "_CreateDate": "2026-04-24T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "APPLE_PENCIL"
     },
     {
       "EntityId": "apple.pen.a2051",
@@ -20,7 +21,8 @@
       "ReleaseYear": "2018",
       "_id": "16d1e00b-e857-4970-ab60-fde3054555fa",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "APPLE_PENCIL"
     },
     {
       "EntityId": "apple.pen.a2538",
@@ -32,7 +34,8 @@
       "BarrelRotation": "YES",
       "_id": "ef3d41f6-a7c4-4017-af6e-86e9ac292191",
       "_CreateDate": "2026-04-24T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-28T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "APPLE_PENCIL"
     },
     {
       "EntityId": "apple.pen.a3085",
@@ -43,7 +46,8 @@
       "ReleaseYear": "2023",
       "_id": "893d55e9-3697-45c8-999b-eb566097c6df",
       "_CreateDate": "2026-04-24T00:00:00.000Z",
-      "_ModifiedDate": "2026-04-26T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "APPLE_PENCIL"
     }
   ]
 }

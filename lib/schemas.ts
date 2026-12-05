@@ -461,6 +461,8 @@ export const TabletFileSchema = v.strictObject({
 
 // --- Pen ---
 
+export const PenTechEnum = v.picklist(["PASSIVE_EMR", "ACTIVE_EMR", "APPLE_PENCIL", "ACTIVE_CAPACITIVE"]);
+
 export const PenSchema = v.strictObject({
   EntityId: TrimmedString,
   Brand: BrandEnum,
@@ -468,7 +470,7 @@ export const PenSchema = v.strictObject({
   PenName: TrimmedString,
   PenFamily: TrimmedString,
   ReleaseYear: TrimmedString,
-  PenTech: v.optional(v.picklist(["PASSIVE_EMR", "ACTIVE_EMR"])),
+  PenTech: v.optional(PenTechEnum),
   ButtonCount: v.optional(NumericString),
   PressureSensitive: v.optional(YesNo),
   PressureLevels: v.optional(NumericString),

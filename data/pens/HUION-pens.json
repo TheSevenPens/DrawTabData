@@ -30,8 +30,9 @@
       ],
       "_id": "a66f4312-8f04-423f-9bc3-ceab71c27b03",
       "_CreateDate": "2026-11-26T04:54:35.198Z",
-      "_ModifiedDate": "2026-11-26T04:54:35.198Z",
-      "ButtonCount": "2"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "ButtonCount": "2",
+      "PenTech": "ACTIVE_CAPACITIVE"
     },
     {
       "EntityId": "huion.pen.hs230",
@@ -63,7 +64,8 @@
       ],
       "_id": "1b5f4777-0c6c-4e85-974b-f3e443cd6955",
       "_CreateDate": "2026-11-26T04:54:35.198Z",
-      "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "ACTIVE_CAPACITIVE"
     },
     {
       "EntityId": "huion.pen.pe150",
@@ -548,7 +550,8 @@
       "Diameter": "9.5",
       "_id": "fa7158c1-7bb7-4c55-bd35-3ff7db9725e2",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "huion.pen.pw600s",

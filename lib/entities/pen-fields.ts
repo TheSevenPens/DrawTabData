@@ -4,8 +4,16 @@ import type { FieldDisplayDef, Step } from "@thesevenpens/queriton";
 import { BRANDS } from "../loader-shared.js";
 import { brandPrefixesName, tokenAppearsInName } from "./name-formatting.js";
 import { computedOf } from "../computed.js";
+import { PenTechEnum } from "../schemas.js";
 
 export type { Pen } from "../drawtab-loader.js";
+
+const PEN_TECH_LABELS: Record<NonNullable<Pen["PenTech"]>, string> = {
+  PASSIVE_EMR: "Passive EMR",
+  ACTIVE_EMR: "Active EMR",
+  APPLE_PENCIL: "Apple Pencil",
+  ACTIVE_CAPACITIVE: "Active capacitive",
+};
 
 // Family name, inventory count and session count come from other
 // collections; the DrawTabDataSet computes them while loading Pens and
@@ -71,7 +79,11 @@ export const PEN_FIELDS: FieldDisplayDef<Pen>[] = [
   // getValue returned the name, a query meant different things depending on
   // whether the name lookup had been set up (#332).
   { key: "PenFamily", label: "Family", getValue: (p) => p.PenFamily ?? "", getDisplayValue: (p) => penFamilyName(p), type: "string", group: "Model" },
-  { key: "PenTech", label: "Tech", getValue: (p) => p.PenTech ?? '', type: "enum", enumValues: ["PASSIVE_EMR", "ACTIVE_EMR"], group: "Model" },
+  {
+    key: "PenTech", label: "Tech", type: "enum", enumValues: [...PenTechEnum.options], group: "Model",
+    getValue: (p) => p.PenTech ?? "",
+    getDisplayValue: (p) => p.PenTech ? PEN_TECH_LABELS[p.PenTech] : "",
+  },
   { key: "ReleaseYear", label: "Year", getValue: (p) => p.ReleaseYear, type: "number", group: "Model" },
   // Free-form prose (often markdown) — see the ModelNotes note in tablet-fields.
   { key: "Notes", label: "Notes", getValue: (p) => p.Notes ?? '', type: "string", group: "Model", multiline: true },

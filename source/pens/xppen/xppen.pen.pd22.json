@@ -16,7 +16,7 @@
   "Hover": "YES",
   "_id": "c8f41e3a-7d52-4b1e-9a06-3e5f2d8b7c49",
   "_CreateDate": "2026-04-03T00:00:00.000Z",
-  "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+  "_ModifiedDate": "2026-12-05T07:01:54.123Z",
   "Links": [
     {
       "Type": "MANUFACTURERPRODUCTINFO",
@@ -31,5 +31,6 @@
       "ContentType": "HTML"
     }
   ],
-  "Notes": "The wheel is a physical scroll control, not a barrel rotation sensor."
+  "Notes": "The wheel is a physical scroll control, not a barrel rotation sensor.",
+  "PenTech": "PASSIVE_EMR"
 }
