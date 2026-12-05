@@ -14,7 +14,7 @@
   "Hover": "YES",
   "_id": "165e93e5-0376-43b1-b936-1690808e1f7c",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+  "_ModifiedDate": "2026-12-05T07:01:54.123Z",
   "Links": [
     {
       "Type": "MANUFACTURERPRODUCTINFO",
@@ -29,5 +29,6 @@
       "ContentType": "HTML"
     }
   ],
-  "Notes": "Side button eraser toggle, not a rear eraser. Tilt is left unset because the original P05 and later compatible replacements are not consistently described."
+  "Notes": "Side button eraser toggle, not a rear eraser. Tilt is left unset because the original P05 and later compatible replacements are not consistently described.",
+  "PenTech": "PASSIVE_EMR"
 }

@@ -155,7 +155,8 @@
       ],
       "_id": "1b387c8c-8fcf-4d0e-aeff-98a7e43a12fa",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.cp923",
@@ -186,7 +187,8 @@
       ],
       "_id": "c20e6dda-1f36-4616-89de-5245ab2436d4",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.ep100e",
@@ -374,7 +376,8 @@
       "BarrelRotation": "NO",
       "_id": "c122a605-87ba-4b4b-ba81-35ace5ccc6d1",
       "_CreateDate": "2026-04-01T18:30:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.fp110",
@@ -391,7 +394,8 @@
       "BarrelRotation": "NO",
       "_id": "6bc262a3-9688-4d85-93ce-21a7c866fa64",
       "_CreateDate": "2026-04-01T18:30:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:03:23.724Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.fp320",
@@ -405,7 +409,8 @@
       "Notes": "The pen shipped with the DTF-720; its manual lists \"Pen with replacement nibs (FP-320)\" and specifies 512 pressure levels and a rocker side switch. Button count not recorded: a rocker is ambiguous between one control and two.",
       "_id": "30ff1fb6-f069-49cd-8af1-9b9a0869e663",
       "_CreateDate": "2026-09-04T00:00:00.000Z",
-      "_ModifiedDate": "2026-09-04T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.fp410",
@@ -425,7 +430,8 @@
       "BarrelRotation": "NO",
       "_id": "510e355c-771a-4513-b5a3-d9865f3f3c72",
       "_CreateDate": "2026-04-01T18:30:12.000Z",
-      "_ModifiedDate": "2026-09-25T00:56:56.027Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.fp500",
@@ -445,7 +451,8 @@
       "BarrelRotation": "NO",
       "_id": "547de05b-4c81-4566-a472-b2d723f8e3c7",
       "_CreateDate": "2026-04-01T18:30:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.gp110",
@@ -1056,7 +1063,8 @@
       "Notes": "Tip switch reports only on/off (2 states), not graded pressure.",
       "_id": "3f2fad22-42e0-4d7d-ab6e-a70f76575bd3",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.sp200a",
@@ -1076,7 +1084,8 @@
       "Notes": "Tip switch reports only on/off (2 states), not graded pressure.",
       "_id": "4430b84e-c5c8-448b-b897-88c59b1a38de",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.sp210",
@@ -1096,7 +1105,8 @@
       "Notes": "Tip switch reports only on/off (2 states), not graded pressure.",
       "_id": "2f259ad8-353b-4836-ada7-d6144bd5d056",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.sp210a",
@@ -1116,7 +1126,8 @@
       "Notes": "Tip switch reports only on/off (2 states), not graded pressure.",
       "_id": "cf5a191b-3440-45b1-a8bb-d1e04f1e541f",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.sp300",
@@ -1136,7 +1147,8 @@
       "BarrelRotation": "NO",
       "_id": "c82488c3-b6e4-4cbd-8536-c4922422befc",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.sp310",
@@ -1156,7 +1168,8 @@
       "BarrelRotation": "NO",
       "_id": "cd9d5298-027f-4227-becd-3052dd32e62e",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-05-01T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.up201",
@@ -1459,7 +1472,8 @@
       "Notes": "Listed on machollywood.com's Wacom tablet-and-pen compatibility page; no specifications sourced yet.",
       "_id": "1104862e-d48f-4f67-962e-22824460069b",
       "_CreateDate": "2026-09-04T00:00:00.000Z",
-      "_ModifiedDate": "2026-09-04T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "PenTech": "PASSIVE_EMR"
     },
     {
       "EntityId": "wacom.pen.up911e",

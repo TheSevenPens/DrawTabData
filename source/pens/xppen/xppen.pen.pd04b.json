@@ -15,7 +15,7 @@
   "Notes": "Marketed as \"X3 Pro Pencil 2\" on the Magic Note Pad (MNP1095) product page; XP-Pen support confirmed both names refer to the same physical pen.",
   "_id": "f0abc248-e5fb-4439-88a9-d42c02c2fa7e",
   "_CreateDate": "2026-04-19T00:00:00.000Z",
-  "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+  "_ModifiedDate": "2026-12-05T07:01:54.123Z",
   "Links": [
     {
       "Type": "MANUFACTURERPRODUCTINFO",
@@ -35,5 +35,6 @@
       "Author": "XP-Pen",
       "ContentType": "HTML"
     }
-  ]
+  ],
+  "PenTech": "PASSIVE_EMR"
 }

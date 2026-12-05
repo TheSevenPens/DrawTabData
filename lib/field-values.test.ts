@@ -73,6 +73,23 @@ describe("pen fields: queries don't depend on display lookups", () => {
     expect(await ds.Pens.filter("Brand", "==", "Wacom").count()).toBe(0);
   });
 
+  it("Tech filters by code and displays the technology name", async () => {
+    const field = PEN_FIELDS.find((f) => f.key === "PenTech")!;
+    const apple = await ds.Pens.filter("PenTech", "==", "APPLE_PENCIL").toArray();
+    expect(apple.map((pen) => pen.PenId)).toEqual(expect.arrayContaining(["A1603", "A2051", "A2538", "A3085"]));
+    expect(field.getDisplayValue?.(apple[0])).toBe("Apple Pencil");
+    expect(await ds.Pens.filter("PenTech", "==", "Apple Pencil").count()).toBe(0);
+
+    const huion = await ds.Pens.filter("PenTech", "==", "ACTIVE_CAPACITIVE").toArray();
+    expect(huion.map((pen) => pen.PenId)).toEqual(expect.arrayContaining(["HS200", "HS230"]));
+    expect(field.getDisplayValue?.(huion[0])).toBe("Active capacitive");
+
+    const passive = await ds.Pens.filter("PenTech", "==", "PASSIVE_EMR").toArray();
+    expect(passive.map((pen) => pen.EntityId)).toEqual(expect.arrayContaining([
+      "samsung.pen.spen", "samsung.pen.spencreator", "wacom.pen.cp913", "wacom.pen.cp923",
+    ]));
+  });
+
   it("PenFamily filters by EntityId; the name is display-only", async () => {
     const id = "apple.penfamily.applepencil";
     const pens = await ds.Pens.filter("PenFamily", "==", id).toArray();

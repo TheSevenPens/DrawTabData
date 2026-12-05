@@ -15,7 +15,7 @@
   "Hover": "YES",
   "_id": "2653ae31-1d7f-4633-9a53-3771c9aff9c5",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+  "_ModifiedDate": "2026-12-05T07:01:54.123Z",
   "Links": [
     {
       "Type": "MANUFACTURERPRODUCTINFO",
@@ -35,5 +35,6 @@
       "Author": "XP-Pen",
       "ContentType": "HTML"
     }
-  ]
+  ],
+  "PenTech": "PASSIVE_EMR"
 }

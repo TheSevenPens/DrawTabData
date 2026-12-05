@@ -47,8 +47,15 @@ Format: "<brand>.penfamily.<id>" (e.g. "wacom.penfamily.wacom_kpgen2")
 Required: yes (string, can be empty)
 
 ### PenTech
-The sensing technology family used by the pen.
-Format: free text (e.g. "EMR", "AES", "MPP")
+The pen-input technology used for writing and drawing.
+Values: PASSIVE_EMR, ACTIVE_EMR, APPLE_PENCIL, ACTIVE_CAPACITIVE
+- PASSIVE_EMR: electromagnetic resonance powered by the tablet digitizer.
+  A battery used only for Bluetooth or remote controls does not change this.
+- ACTIVE_EMR: electromagnetic resonance that requires a pen battery for input.
+- APPLE_PENCIL: Apple's proprietary Apple Pencil input technology.
+- ACTIVE_CAPACITIVE: powered capacitive pen input, not EMR. The category
+  does not by itself establish a specific protocol or compatibility.
+See PEN-TECH-EVIDENCE.md for the evidence behind the catalog backfill.
 Required: no
 
 ### PenYear

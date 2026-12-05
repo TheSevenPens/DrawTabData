@@ -17,7 +17,7 @@
   "Hover": "YES",
   "_id": "60b36392-89be-44e2-a5cf-571d46482dae",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-12-01T20:23:26.326Z",
+  "_ModifiedDate": "2026-12-05T07:01:54.123Z",
   "Links": [
     {
       "Type": "MANUFACTURERPRODUCTINFO",
@@ -32,5 +32,6 @@
       "ContentType": "HTML"
     }
   ],
-  "Notes": "Weight is approximately 10 g in XPPen's Slim Stylus product description. The two shortcut keys can be disabled using the keyless cover plate."
+  "Notes": "Weight is approximately 10 g in XPPen's Slim Stylus product description. The two shortcut keys can be disabled using the keyless cover plate.",
+  "PenTech": "PASSIVE_EMR"
 }
