@@ -16,8 +16,11 @@
       "Notes": "Non-circular cross-section (20 x 15 mm bounding box); Diameter stores the wider dimension.",
       "_id": "bb4d859c-c1fa-4182-b596-3322a6312708",
       "_CreateDate": "2026-05-25T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PenTech": "PASSIVE_EMR",
+      "PressureLevels": "4096",
+      "ButtonCount": "1",
+      "Eraser": "NO"
     }
   ]
 }

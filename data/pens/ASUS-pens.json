@@ -12,8 +12,11 @@
       ],
       "_id": "b677c307-5a74-4536-89f0-2367e62436fd",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PenTech": "PASSIVE_EMR",
+      "PressureLevels": "4096",
+      "ButtonCount": "1",
+      "Eraser": "YES"
     }
   ]
 }

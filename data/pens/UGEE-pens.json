@@ -9,8 +9,10 @@
       "ReleaseYear": "",
       "_id": "a33cdf9e-b49d-45f1-b793-a2aa81cbfcdc",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PenTech": "PASSIVE_EMR",
+      "ButtonCount": "2",
+      "Eraser": "NO"
     },
     {
       "EntityId": "ugee.pen.p01",
@@ -22,8 +24,11 @@
       "Notes": "Also compatible with XP-Pen Star 01, Star 02, Star 03, Star 06, G430, G430S, G540 (not yet in the dataset).",
       "_id": "cafb0401-ba46-4fff-b9f3-a1b3c5977409",
       "_CreateDate": "2026-04-03T06:01:40.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PenTech": "PASSIVE_EMR",
+      "PressureLevels": "8192",
+      "ButtonCount": "2",
+      "Eraser": "NO"
     },
     {
       "EntityId": "ugee.pen.p06",
@@ -46,8 +51,11 @@
       "ReleaseYear": "",
       "_id": "af0517bf-180e-4466-8340-5d9c488fc81f",
       "_CreateDate": "2026-04-03T06:01:40.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PenTech": "PASSIVE_EMR",
+      "Eraser": "YES",
+      "PressureLevels": "8192",
+      "ButtonCount": "1"
     },
     {
       "EntityId": "ugee.pen.ph12",
@@ -58,8 +66,11 @@
       "ReleaseYear": "",
       "_id": "8c1d758c-db7d-4634-96b0-0fb69d93e3ba",
       "_CreateDate": "2026-04-03T06:01:40.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PenTech": "PASSIVE_EMR",
+      "PressureLevels": "8192",
+      "ButtonCount": "2",
+      "Eraser": "YES"
     },
     {
       "EntityId": "ugee.pen.upencil",
@@ -70,8 +81,11 @@
       "ReleaseYear": "",
       "_id": "a3498b9f-38f2-430b-a2f2-fbe78d5a0187",
       "_CreateDate": "2026-04-03T05:56:10.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "PenTech": "PASSIVE_EMR",
+      "PressureLevels": "16384",
+      "ButtonCount": "2",
+      "Eraser": "YES"
     }
   ]
 }
