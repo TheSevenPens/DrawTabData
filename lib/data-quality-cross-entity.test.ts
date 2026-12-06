@@ -96,6 +96,16 @@ describe("runCrossEntityChecks orphan references", () => {
     ]);
   });
 
+  it("rejects a compatibility row when the pen ID exists under a different brand only", () => {
+    world();
+    put("pen-compat/UGEE-pen-compat.json", {
+      PenCompat: [{ Brand: "UGEE", PenId: "KP-504E", TabletIds: ["PTH-660"] }],
+    });
+    expect(issues(/pen-compat references unknown pen/)).toEqual([
+      "KP-504E PenId: pen-compat references unknown pen (KP-504E)",
+    ]);
+  });
+
   it("pen-compat must name a real PenId and real tablet Model.Ids", () => {
     world();
     put("pen-compat/WACOM-pen-compat.json", {

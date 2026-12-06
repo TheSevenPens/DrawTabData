@@ -3,7 +3,7 @@
     "EntityId": "xppen.tablet.g960s",
     "_id": "2b4990fd-2a1f-4dc5-8f8d-8a39462ca43b",
     "_CreateDate": "2026-09-25T01:31:13.012Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-06T07:34:13Z"
   },
   "Model": {
     "Brand": "XPPEN",
@@ -25,7 +25,9 @@
     "Name": "Star G960S",
     "Type": "PENTABLET",
     "ReleaseYear": "",
-    "IncludedPen": [],
+    "IncludedPen": [
+      "xppen.pen.ph03"
+    ],
     "Notes": "9 x 6 in, 4 express keys, PH3 pen (no pen record yet); specs from XP-Pen's product page. ReleaseYear left empty: no dated source found (#42)."
   },
   "Digitizer": {

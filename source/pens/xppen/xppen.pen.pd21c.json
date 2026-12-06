@@ -1,0 +1,22 @@
+{
+  "EntityId": "xppen.pen.pd21c",
+  "Brand": "XPPEN",
+  "PenId": "PD21C",
+  "PenName": "X3 Pro Smart Chip Stylus (PD21C)",
+  "PenFamily": "xppen.penfamily.xppen_x3pro",
+  "PenTech": "PASSIVE_EMR",
+  "PressureSensitive": "YES",
+  "PressureLevels": "16384",
+  "_id": "2dcf3b0f-0e74-46e2-8fec-4c08009d6f77",
+  "_CreateDate": "2026-12-06T07:34:13Z",
+  "_ModifiedDate": "2026-12-06T07:34:13Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/deco-pro-gen-2-series.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    }
+  ],
+  "ReleaseYear": ""
+}

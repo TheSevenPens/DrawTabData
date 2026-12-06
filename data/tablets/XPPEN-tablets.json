@@ -5,7 +5,7 @@
         "EntityId": "xppen.tablet.9494g",
         "_id": "b4c5d6e7-f8a9-4b0c-d1e2-f3a4b5c6d7e8",
         "_CreateDate": "2026-04-13T00:00:00.000Z",
-        "_ModifiedDate": "2026-10-02T21:41:21.053Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -132,7 +132,7 @@
         "ReleaseDate": "2024-01-22",
         "Audience": "Consumer",
         "IncludedPen": [
-          "xppen.pen.pd04b"
+          "xppen.pen.pd04a"
         ],
         "Status": "ACTIVE"
       },
@@ -593,7 +593,7 @@
         "EntityId": "xppen.tablet.artist156pro",
         "_id": "d33a5470-4a2e-4e05-aa5e-f2a9fc592bfa",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -617,7 +617,10 @@
         "Type": "PENDISPLAY",
         "ReleaseYear": "2019",
         "ReleaseDate": "2019",
-        "Audience": "Professional"
+        "Audience": "Professional",
+        "IncludedPen": [
+          "xppen.pen.pa2"
+        ]
       },
       "Digitizer": {
         "Type": "PASSIVE_EMR",
@@ -2048,7 +2051,7 @@
         "EntityId": "xppen.tablet.cd161qh",
         "_id": "715d8547-df0b-4a19-be93-a86516bfd48b",
         "_CreateDate": "2026-11-26T04:53:17.671Z",
-        "_ModifiedDate": "2026-11-26T04:53:17.671Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -2075,7 +2078,10 @@
         ],
         "ReleaseDate": "2026-11-16",
         "Notes": "Release date is the Japan launch. This is the QHD model, distinct from the FHD CD161FH. XPPen specifies an included X4 Smart Chip Stylus but does not list its pen model number in these specifications.",
-        "Family": "xppen.tabletfamily.xppen_artistgen3"
+        "Family": "xppen.tabletfamily.xppen_artistgen3",
+        "IncludedPen": [
+          "xppen.pen.pd52"
+        ]
       },
       "Digitizer": {
         "Type": "PASSIVE_EMR",
@@ -3916,7 +3922,7 @@
         "EntityId": "xppen.tablet.g960s",
         "_id": "2b4990fd-2a1f-4dc5-8f8d-8a39462ca43b",
         "_CreateDate": "2026-09-25T01:31:13.012Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -3938,7 +3944,9 @@
         "Name": "Star G960S",
         "Type": "PENTABLET",
         "ReleaseYear": "",
-        "IncludedPen": [],
+        "IncludedPen": [
+          "xppen.pen.ph03"
+        ],
         "Notes": "9 x 6 in, 4 express keys, PH3 pen (no pen record yet); specs from XP-Pen's product page. ReleaseYear left empty: no dated source found (#42)."
       },
       "Digitizer": {
@@ -3978,7 +3986,7 @@
         "EntityId": "xppen.tablet.g960splus",
         "_id": "832d1151-64e7-4574-bbce-76fc0d34d842",
         "_CreateDate": "2026-09-25T01:31:14.213Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -4000,7 +4008,9 @@
         "Name": "Star G960S Plus",
         "Type": "PENTABLET",
         "ReleaseYear": "",
-        "IncludedPen": [],
+        "IncludedPen": [
+          "xppen.pen.ph02"
+        ],
         "Notes": "9 x 6 in, 4 express keys, PH2 pen with digital eraser (no pen record yet); specs from XP-Pen's product page. ReleaseYear left empty: no dated source found (#42)."
       },
       "Digitizer": {
@@ -4747,7 +4757,7 @@
         "EntityId": "xppen.tablet.md140fh",
         "_id": "98de78f7-80de-4d08-8a88-742f84f113d3",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -4848,7 +4858,7 @@
         "Audience": "Professional",
         "Family": "xppen.tabletfamily.xppen_artistprogen2_2023",
         "IncludedPen": [
-          "xppen.pen.pd21"
+          "xppen.pen.pd21d"
         ]
       },
       "Digitizer": {
@@ -4923,7 +4933,7 @@
         "EntityId": "xppen.tablet.md140qh",
         "_id": "b28a32ce-e147-4463-9e8f-92a61c2415e5",
         "_CreateDate": "2026-08-16T00:00:00.000Z",
-        "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -4973,8 +4983,8 @@
         "Audience": "Professional",
         "Family": "xppen.tabletfamily.xppen_artistultra",
         "IncludedPen": [
-          "xppen.pen.pd21",
-          "xppen.pen.pd51"
+          "xppen.pen.pd21d",
+          "xppen.pen.pd51b"
         ],
         "Status": "AVAILABLE",
         "Notes": "Pre-order at time of entry (2026-08-16); XP-Pen store lists an expected ship date of Aug 31, 2026. Ships with the X3 Pro Smart Chip stylus (PD21D) and X3 Pro Slim stylus (PD51B); no on-device express keys - an ACK05 wireless shortcut remote is bundled."
@@ -5129,7 +5139,7 @@
         "EntityId": "xppen.tablet.md160qh",
         "_id": "0e548aa4-000f-4eeb-9a5d-6d42b4397b63",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -5288,7 +5298,7 @@
         "Audience": "Professional",
         "Family": "xppen.tabletfamily.xppen_artistprogen2_2023",
         "IncludedPen": [
-          "xppen.pen.pd21"
+          "xppen.pen.pd21d"
         ]
       },
       "Digitizer": {
@@ -5368,7 +5378,7 @@
         "EntityId": "xppen.tablet.md160u",
         "_id": "6a36faea-988a-4411-8f0b-6cea204c1207",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -5433,7 +5443,7 @@
         "ReleaseDate": "2021-10-27",
         "Audience": "Professional",
         "IncludedPen": [
-          "xppen.pen.ph02"
+          "xppen.pen.ph2d"
         ]
       },
       "Digitizer": {
@@ -5488,7 +5498,7 @@
         "EntityId": "xppen.tablet.md160uh",
         "_id": "f8a037ae-45ef-4392-8b61-d3b09f33166b",
         "_CreateDate": "2025-12-12T18:57:53.360Z",
-        "_ModifiedDate": "2026-11-23T07:01:25.043Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -5628,8 +5638,8 @@
         "Audience": "Professional",
         "Family": "xppen.tabletfamily.xppen_artistultra",
         "IncludedPen": [
-          "xppen.pen.pd21",
-          "xppen.pen.pd51"
+          "xppen.pen.pd21d",
+          "xppen.pen.pd51b"
         ],
         "Status": "AVAILABLE",
         "IncludedInBox": [
@@ -7158,7 +7168,7 @@
         "EntityId": "xppen.tablet.mt0962b",
         "_id": "2209f868-50c5-4720-8428-6b9197dbef57",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -7184,7 +7194,7 @@
         "Audience": "Professional",
         "Family": "xppen.tabletfamily.xppen_decoprogen2",
         "IncludedPen": [
-          "xppen.pen.pd21"
+          "xppen.pen.pd21c"
         ]
       },
       "Digitizer": {
@@ -7226,7 +7236,7 @@
         "EntityId": "xppen.tablet.mt1172b",
         "_id": "689b42c0-16a8-439e-8579-8a07b0c0f67f",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -7252,7 +7262,7 @@
         "Audience": "Professional",
         "Family": "xppen.tabletfamily.xppen_decoprogen2",
         "IncludedPen": [
-          "xppen.pen.pd21"
+          "xppen.pen.pd21c"
         ]
       },
       "Digitizer": {
@@ -7294,7 +7304,7 @@
         "EntityId": "xppen.tablet.mt1592b",
         "_id": "2c83e70a-40b7-481f-93cd-73d645d1eeb4",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "XPPEN",
@@ -7410,7 +7420,7 @@
         "Audience": "Professional",
         "Family": "xppen.tabletfamily.xppen_decoprogen2",
         "IncludedPen": [
-          "xppen.pen.pd21"
+          "xppen.pen.pd21c"
         ]
       },
       "Digitizer": {

@@ -82,11 +82,11 @@ export function buildTabletToPenCompatMap(
   penCompat: PenCompat[],
   pens: Pen[],
 ): Map<string, Pen[]> {
-  const penMap = new Map(pens.map((p) => [p.PenId, p]));
+  const penMap = new Map(pens.map((p) => [`${p.Brand}|${p.PenId}`, p]));
   const result = new Map<string, Pen[]>();
 
   for (const row of penCompat) {
-    const pen = penMap.get(row.PenId);
+    const pen = penMap.get(`${row.Brand}|${row.PenId}`);
     if (!pen) continue;
     const list = result.get(row.TabletId);
     if (list) {

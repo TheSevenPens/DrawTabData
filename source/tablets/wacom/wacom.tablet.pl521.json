@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.pl521",
     "_id": "5b6e3f51-abfc-44fb-9048-fcd40eef90b1",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-06T07:34:13Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -25,7 +25,10 @@
         "CheckedOn": "2026-12-03",
         "EvidenceUrls": []
       }
-    }
+    },
+    "IncludedPen": [
+      "wacom.pen.fp320"
+    ]
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR"

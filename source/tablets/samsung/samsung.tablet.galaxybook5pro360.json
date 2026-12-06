@@ -3,7 +3,7 @@
     "EntityId": "samsung.tablet.galaxybook5pro360",
     "_id": "d98ac606-74a8-4c17-81f5-c7609b7567cc",
     "_CreateDate": "2026-09-24T16:21:12.270Z",
-    "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+    "_ModifiedDate": "2026-12-06T07:34:13Z"
   },
   "Model": {
     "Brand": "SAMSUNG",
@@ -13,7 +13,10 @@
       "NP960QHA-KG1US"
     ],
     "Type": "STANDALONE",
-    "ReleaseYear": "2024"
+    "ReleaseYear": "2024",
+    "IncludedPen": [
+      "samsung.pen.spen"
+    ]
   },
   "Standalone": {
     "OS": "Windows"

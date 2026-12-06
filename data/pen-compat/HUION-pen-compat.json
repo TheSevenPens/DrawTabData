@@ -111,10 +111,11 @@
         "GT116",
         "GT133",
         "GT1901",
+        "Q630M",
+        "UNKKamvasPro16Premium",
         "UNK_Kamvas_16",
         "UNK_Kamvas_20",
-        "UNK_Kamvas_Pro_16",
-        "UNKKamvasPro16Premium"
+        "UNK_Kamvas_Pro_16"
       ]
     },
     {
@@ -137,6 +138,7 @@
         "GT2401",
         "H1061P",
         "KD200",
+        "L610",
         "Q630M",
         "RDS160",
         "RDS220"
@@ -174,20 +176,23 @@
       "Brand": "HUION",
       "PenId": "PW600",
       "TabletIds": [
+        "G940L",
         "GS1333",
+        "GS1563",
+        "GS2203",
         "GT1902",
-        "GT2701",
         "GT2402",
+        "GT2701",
         "GT2702",
-        "Q640M",
-        "G940L"
+        "Q640M"
       ]
     },
     {
       "Brand": "HUION",
       "PenId": "PW600A",
       "TabletIds": [
-        "GT156V2"
+        "GT156V2",
+        "RDS-130"
       ]
     },
     {
@@ -203,7 +208,10 @@
       "TabletIds": [
         "GS1333",
         "GS1563",
-        "GS2203"
+        "GS2203",
+        "GT156V2",
+        "Q640M",
+        "RDS-130"
       ]
     },
     {
@@ -211,9 +219,13 @@
       "PenId": "PW600S",
       "TabletIds": [
         "GS1333",
+        "GS1563",
+        "GS2203",
         "GT1902",
         "GT2402",
-        "GT2702"
+        "GT2701",
+        "GT2702",
+        "Q640M"
       ]
     },
     {
@@ -235,10 +247,12 @@
         "GT240",
         "GT2401",
         "H1061P",
+        "KS2401",
+        "L310",
+        "L610",
         "Q630M",
         "RDS160",
-        "RDS220",
-        "KS2401"
+        "RDS220"
       ]
     },
     {
