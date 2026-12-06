@@ -72,8 +72,8 @@ describe("buildVersionInfo().files", () => {
     expect(info.files?.every((f) => !f.includes("\\"))).toBe(true);
   });
 
-  it("omits brand files that don't exist (no LAMY pen-compat file)", () => {
-    expect(info.files).not.toContain("pen-compat/LAMY-pen-compat.json");
+  it("omits brand files that don't exist (no VEIKK pen-compat file)", () => {
+    expect(info.files).not.toContain("pen-compat/VEIKK-pen-compat.json");
   });
 });
 

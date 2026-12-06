@@ -4723,7 +4723,7 @@
         "EntityId": "wacom.tablet.dtf521",
         "_id": "a7c3e1d2-5f84-4b9a-8e12-6d3a2c7f9b01",
         "_CreateDate": "2026-04-03T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -4765,7 +4765,10 @@
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719"
             ]
           }
-        }
+        },
+        "IncludedPen": [
+          "wacom.pen.fp320"
+        ]
       },
       "Digitizer": {
         "Type": "PASSIVE_EMR",
@@ -4938,7 +4941,7 @@
         "EntityId": "wacom.tablet.dth1300",
         "_id": "34036930-e9ad-47c6-95de-d09dddda173a",
         "_CreateDate": "2026-04-21T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -4974,7 +4977,10 @@
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
             ]
           }
-        }
+        },
+        "IncludedPen": [
+          "wacom.pen.kp503e"
+        ]
       },
       "Display": {
         "PixelDimensions": {
@@ -8034,7 +8040,10 @@
             ],
             "Notes": "Windows 6.4.8-2 points to rollback 6.4.6-2, but does not negate the later 6.4.7-3 compatibility listing; the Windows -3 is retained as the last documented compatible build."
           }
-        }
+        },
+        "IncludedPen": [
+          "wacom.pen.kp503e"
+        ]
       },
       "Digitizer": {
         "Type": "PASSIVE_EMR",
@@ -8050,7 +8059,7 @@
         "EntityId": "wacom.tablet.dthw1310",
         "_id": "beddd516-fceb-41cd-a2c4-5359eda92a72",
         "_CreateDate": "2026-07-19T04:17:19.215Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "OtherInputs": {
         "Touch": "YES"
@@ -13039,7 +13048,7 @@
         "EntityId": "wacom.tablet.pl521",
         "_id": "5b6e3f51-abfc-44fb-9048-fcd40eef90b1",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -13061,7 +13070,10 @@
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": []
           }
-        }
+        },
+        "IncludedPen": [
+          "wacom.pen.fp320"
+        ]
       },
       "Digitizer": {
         "Type": "PASSIVE_EMR"

@@ -1,0 +1,23 @@
+{
+  "EntityId": "xppen.pen.pd04a",
+  "Brand": "XPPEN",
+  "PenId": "PD04A",
+  "PenName": "X3 Pro Pencil (original Magic Drawing Pad)",
+  "PenFamily": "",
+  "PenTech": "PASSIVE_EMR",
+  "PressureSensitive": "YES",
+  "PressureLevels": "16384",
+  "Notes": "Original Android 12 Magic Drawing Pad (9494G). Also marketed as PD04 without suffix. Do not confuse with PD04B for Magic Note Pad.",
+  "_id": "034cc277-02c2-4791-af48-bc5d89977b49",
+  "_CreateDate": "2026-12-06T07:34:13Z",
+  "_ModifiedDate": "2026-12-06T07:34:13Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/la-clstore/buy/magic-drawing-pad-stylus.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    }
+  ],
+  "ReleaseYear": ""
+}

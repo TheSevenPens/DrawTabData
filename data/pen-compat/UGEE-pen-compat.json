@@ -2,17 +2,6 @@
   "PenCompat": [
     {
       "Brand": "UGEE",
-      "PenId": "U-Pencil",
-      "TabletIds": [
-        "M808",
-        "M908",
-        "UE12",
-        "UE12-PLUS",
-        "UE16"
-      ]
-    },
-    {
-      "Brand": "UGEE",
       "PenId": "P01",
       "TabletIds": [
         "CT1060",
@@ -28,6 +17,35 @@
       "TabletIds": [
         "U1200",
         "U1600"
+      ]
+    },
+    {
+      "Brand": "UGEE",
+      "PenId": "PH23B",
+      "TabletIds": [
+        "M808",
+        "M908",
+        "UE12",
+        "UE12-PLUS"
+      ]
+    },
+    {
+      "Brand": "UGEE",
+      "PenId": "PH22B",
+      "TabletIds": [
+        "U1200",
+        "U1600",
+        "UE16"
+      ]
+    },
+    {
+      "Brand": "UGEE",
+      "PenId": "PH23",
+      "TabletIds": [
+        "M808",
+        "M908",
+        "UE12",
+        "UE12-PLUS"
       ]
     }
   ]

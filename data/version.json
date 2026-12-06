@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "counts": {
     "tablets": 422,
-    "pens": 147,
+    "pens": 156,
     "penFamilies": 24,
     "tabletFamilies": 60,
     "drivers": 424,
@@ -26,7 +26,9 @@
     "pen-compat/DIGIDRAW-pen-compat.json",
     "pen-compat/GAOMON-pen-compat.json",
     "pen-compat/HUION-pen-compat.json",
+    "pen-compat/LAMY-pen-compat.json",
     "pen-compat/SAMSUNG-pen-compat.json",
+    "pen-compat/STAEDTLER-pen-compat.json",
     "pen-compat/UGEE-pen-compat.json",
     "pen-compat/WACOM-pen-compat.json",
     "pen-compat/XENCELABS-pen-compat.json",
@@ -133,7 +135,7 @@
       "xppen.pen.pd04b": 2
     }
   },
-  "sourceDigest": "5862dcfef258318ef80a29afb55dec0d97aa6932ee6479d297e82c1e3cc77f71",
+  "sourceDigest": "f3eb2e66ae41b6ee1192127ad132d94c807c5b2c692b3aa9e636527dd3c0bd8a",
   "bundles": [
     {
       "path": "tablets/APPLE-tablets.json",
@@ -157,17 +159,17 @@
     },
     {
       "path": "tablets/HUION-tablets.json",
-      "sha256": "335abc13aef35415c351eb7660e6cc0c043d8479fa1577235c5099b088d52470",
+      "sha256": "c181b22aeca36a2a3495491b18a86deb516b57c0a5638383365217dfa0687e81",
       "count": 82
     },
     {
       "path": "tablets/SAMSUNG-tablets.json",
-      "sha256": "9d15eb1e4e9cf3c2a71a394537e0ad72dd429311215c9ddd1af2e9b0c25fb26d",
+      "sha256": "dff1a636c8115a2c5002fcca24a3c220363e963675e6806fe3cb0f8f73c14cab",
       "count": 5
     },
     {
       "path": "tablets/UGEE-tablets.json",
-      "sha256": "d35e8c3454d742999417dfe56418c5d0b2d82cdcaf741c99ac97dabab5cb43df",
+      "sha256": "40b9751ebd9ded25e970e4acd4c2d4bf9a07cfc8f3ef3d6c87bcb78cb639b1bd",
       "count": 8
     },
     {
@@ -177,7 +179,7 @@
     },
     {
       "path": "tablets/WACOM-tablets.json",
-      "sha256": "39c2f5120ede09aa710cfab1e5d3d2b006fe454e639c2e1e3d779d42e1f0d744",
+      "sha256": "cd75f7cf2b5fd7b4509783ce247443f35ff7966db2c875928c2ac415438bc724",
       "count": 202
     },
     {
@@ -187,7 +189,7 @@
     },
     {
       "path": "tablets/XPPEN-tablets.json",
-      "sha256": "5b08e250809da97b4fedec62726f2792e8df06497dd02a19147d0e539b29c6d1",
+      "sha256": "6e5cea87b4c013943a3a5da157fe54aec5e8ec7a471ad19a75533461b9983f4f",
       "count": 76
     },
     {
@@ -232,8 +234,8 @@
     },
     {
       "path": "pens/UGEE-pens.json",
-      "sha256": "59b4a8905c1bb62edbabd7ee15636fd709577d60a8c8b256f0deac548f7fcc34",
-      "count": 6
+      "sha256": "0eb62e2e1e8f7dcb54b031518430a5fb5b741ba3316ba5fe78d15f8db601272a",
+      "count": 9
     },
     {
       "path": "pens/WACOM-pens.json",
@@ -247,8 +249,8 @@
     },
     {
       "path": "pens/XPPEN-pens.json",
-      "sha256": "29857c004bb1f54464f2af4bde11c5eade79a0778fb9b8f53d27cbab9c44dc52",
-      "count": 21
+      "sha256": "5d93ad820940ccd1ac166255bd0036e396fced34fb07c203eab5565928f9bd85",
+      "count": 27
     },
     {
       "path": "pressure-response/HUION-pressure-response.json",

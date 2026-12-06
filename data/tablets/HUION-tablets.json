@@ -4567,7 +4567,7 @@
         "EntityId": "huion.tablet.gt2701",
         "_id": "28db076b-a8af-4681-abef-9b3018b0df04",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+        "_ModifiedDate": "2026-12-06T07:34:13Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -4593,7 +4593,8 @@
         "ReleaseDate": "2024-01-09",
         "Audience": "Professional",
         "IncludedPen": [
-          "huion.pen.pw600"
+          "huion.pen.pw600",
+          "huion.pen.pw600s"
         ]
       },
       "Digitizer": {
@@ -7938,7 +7939,7 @@
         ],
         "Name": "Kamvas 13 (Gen 3) SE",
         "Type": "PENDISPLAY",
-        "Notes": "The Huion Japan store identifies the SE as a Japan/US variant and lists PW600A in the box but PW600L in its specifications. Bundled pen not recorded pending reconciliation.",
+        "Notes": "Huion Japan lists PW600A under box contents and PW600L in specifications. Both are listed as compatible here, but the exact in-box pen across markets is not confirmed.",
         "Family": "huion.tabletfamily.huion_kamvasgen3",
         "ReleaseYear": "2025"
       },

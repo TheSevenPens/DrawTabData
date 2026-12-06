@@ -1,0 +1,23 @@
+{
+  "EntityId": "xppen.pen.ph2d",
+  "Brand": "XPPEN",
+  "PenId": "PH2-D",
+  "PenName": "PH2-D",
+  "PenFamily": "",
+  "PenTech": "PASSIVE_EMR",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Eraser": "YES",
+  "_id": "56a13fdb-00bd-48e5-962e-a5c36acdfced",
+  "_CreateDate": "2026-12-06T07:34:13Z",
+  "_ModifiedDate": "2026-12-06T07:34:13Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/artist-pro-16tp.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    }
+  ],
+  "ReleaseYear": ""
+}

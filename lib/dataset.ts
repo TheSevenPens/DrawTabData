@@ -582,14 +582,14 @@ export class DrawTabDataSet extends DataSet {
   // caches wrapped records, so the filter results are already augmented).
 
   async getCompatiblePens(tablet: Tablet): Promise<PenWithRels[]> {
-    // Semi-join Pens against the PenCompat rows that reference this tablet.
-    // Equivalent to the prior hand-written set-based filter, expressed as
-    // a Query verb so the pattern is reusable for ad-hoc joins.
-    return this.Pens.semijoin(
-      this.PenCompat.filter("TabletId", "==", tablet.Model.Id),
-      "PenId",
-      "PenId",
-    ).toArray();
+    // Brand on PenCompat is the pen's brand, not the tablet's. Model IDs
+    // such as P01 and P06 are reused by XPPen and UGEE.
+    const [pens, compat] = await Promise.all([
+      this.Pens.toArray(),
+      this.PenCompat.filter("TabletId", "==", tablet.Model.Id).toArray(),
+    ]);
+    const keys = new Set(compat.map((c) => `${c.Brand}|${c.PenId}`));
+    return pens.filter((p) => keys.has(`${p.Brand}|${p.PenId}`));
   }
 
   async getCompatibleTablets(pen: Pen): Promise<TabletWithRels[]> {
@@ -598,7 +598,7 @@ export class DrawTabDataSet extends DataSet {
       this.PenCompat.toArray(),
     ]);
     const compatTabletIds = new Set(
-      compat.filter((c) => c.PenId === pen.PenId).map((c) => c.TabletId),
+      compat.filter((c) => c.Brand === pen.Brand && c.PenId === pen.PenId).map((c) => c.TabletId),
     );
     return tablets.filter((t) => compatTabletIds.has(t.Model.Id));
   }

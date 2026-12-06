@@ -1,0 +1,23 @@
+{
+  "EntityId": "xppen.pen.ph03",
+  "Brand": "XPPEN",
+  "PenId": "PH03",
+  "PenName": "PH03",
+  "PenFamily": "",
+  "PenTech": "PASSIVE_EMR",
+  "PressureSensitive": "YES",
+  "PressureLevels": "8192",
+  "Eraser": "NO",
+  "_id": "0bf57c32-015e-4385-9f4c-25ec3260248c",
+  "_CreateDate": "2026-12-06T07:34:13Z",
+  "_ModifiedDate": "2026-12-06T07:34:13Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/store/buy/ph03-battery-free-stylus.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    }
+  ],
+  "ReleaseYear": ""
+}

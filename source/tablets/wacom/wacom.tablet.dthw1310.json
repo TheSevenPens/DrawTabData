@@ -36,7 +36,10 @@
         ],
         "Notes": "Windows 6.4.8-2 points to rollback 6.4.6-2, but does not negate the later 6.4.7-3 compatibility listing; the Windows -3 is retained as the last documented compatible build."
       }
-    }
+    },
+    "IncludedPen": [
+      "wacom.pen.kp503e"
+    ]
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",
@@ -52,7 +55,7 @@
     "EntityId": "wacom.tablet.dthw1310",
     "_id": "beddd516-fceb-41cd-a2c4-5359eda92a72",
     "_CreateDate": "2026-07-19T04:17:19.215Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-06T07:34:13Z"
   },
   "OtherInputs": {
     "Touch": "YES"

@@ -777,6 +777,23 @@ describe("Record-method relationships", () => {
     expect(tablets.some((t) => t.Model.Id === "PL-550")).toBe(true);
   });
 
+  it("does not mix compatibility for the XPPen and UGEE P01 pens", async () => {
+    const ugee = (await ds.Pens.find((p) => p.EntityId === "ugee.pen.p01"))!;
+    const xppen = (await ds.Pens.find((p) => p.EntityId === "xppen.pen.p01"))!;
+    const m708 = (await ds.Tablets.find((t) => t.Model.Id === "M708"))!;
+    expect((await m708.getCompatiblePens()).map((p) => p.EntityId)).toContain(ugee.EntityId);
+    expect((await m708.getCompatiblePens()).map((p) => p.EntityId)).not.toContain(xppen.EntityId);
+    expect((await ugee.getCompatibleTablets()).map((t) => t.Model.Id)).toContain("M708");
+    expect((await xppen.getCompatibleTablets()).map((t) => t.Model.Id)).not.toContain("M708");
+  });
+
+  it("keeps explicitly evidenced cross-brand compatibility in both directions", async () => {
+    const pen = (await ds.Pens.find((p) => p.EntityId === "lamy.pen.l471"))!;
+    const tablet = (await ds.Tablets.find((t) => t.Model.Id === "DTC-133"))!;
+    expect((await tablet.getCompatiblePens()).map((p) => p.EntityId)).toContain(pen.EntityId);
+    expect((await pen.getCompatibleTablets()).map((t) => t.Model.Id)).toContain("DTC-133");
+  });
+
   it("tablet.getFamily resolves Model.Family to a TabletFamily", async () => {
     const pl550 = await ds.Tablets.find((t) => t.Model.Id === "PL-550");
     const family = await pl550!.getFamily();

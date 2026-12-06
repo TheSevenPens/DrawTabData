@@ -1,0 +1,24 @@
+{
+  "EntityId": "xppen.pen.pd21d",
+  "Brand": "XPPEN",
+  "PenId": "PD21D",
+  "PenName": "X3 Pro Smart Chip Stylus (PD21D)",
+  "PenFamily": "xppen.penfamily.xppen_x3pro",
+  "PenTech": "PASSIVE_EMR",
+  "PressureSensitive": "YES",
+  "PressureLevels": "16384",
+  "Eraser": "YES",
+  "ButtonCount": "2",
+  "_id": "33c2360b-8ccb-4d87-b471-aed9a8b4705e",
+  "_CreateDate": "2026-12-06T07:34:13Z",
+  "_ModifiedDate": "2026-12-06T07:34:13Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/artist-pro-16-gen-2.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    }
+  ],
+  "ReleaseYear": ""
+}

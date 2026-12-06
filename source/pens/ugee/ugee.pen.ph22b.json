@@ -1,0 +1,22 @@
+{
+  "EntityId": "ugee.pen.ph22b",
+  "Brand": "UGEE",
+  "PenId": "PH22B",
+  "PenName": "U-Pencil (PH22B)",
+  "PenFamily": "",
+  "PenTech": "PASSIVE_EMR",
+  "PressureSensitive": "YES",
+  "Eraser": "YES",
+  "_id": "0d5b9be6-a794-4600-87da-c5026a26662d",
+  "_CreateDate": "2026-12-06T07:34:13Z",
+  "_ModifiedDate": "2026-12-06T07:34:13Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.ugee.com/drawing-monitors/ue16",
+      "Author": "ugee",
+      "ContentType": "HTML"
+    }
+  ],
+  "ReleaseYear": ""
+}

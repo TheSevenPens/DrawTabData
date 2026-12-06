@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dth1300",
     "_id": "34036930-e9ad-47c6-95de-d09dddda173a",
     "_CreateDate": "2026-04-21T00:00:00.000Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-06T07:34:13Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -39,7 +39,10 @@
           "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
         ]
       }
-    }
+    },
+    "IncludedPen": [
+      "wacom.pen.kp503e"
+    ]
   },
   "Display": {
     "PixelDimensions": {

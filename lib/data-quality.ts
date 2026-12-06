@@ -479,10 +479,11 @@ function runCrossEntityChecks(dataDir: string): Issue[] {
     const id = getNestedString(record, "Model", "Id");
     if (id) tabletModelIds.add(id);
   }
-  const penIds = new Set<string>();
+  const penKeys = new Set<string>();
   for (const { record } of pens) {
     const id = getString(record, "PenId");
-    if (id) penIds.add(id);
+    const brand = getString(record, "Brand");
+    if (id && brand) penKeys.add(`${brand}|${id}`);
   }
   const tabletFamilyIds = new Set<string>();
   for (const { record } of tabletFamilies) {
@@ -802,7 +803,8 @@ function runCrossEntityChecks(dataDir: string): Issue[] {
   // PenCompat.PenId / TabletIds -> Pen.PenId / Tablet.Model.Id
   for (const { file, record } of penCompat) {
     const penId = getString(record, "PenId");
-    if (penId && !penIds.has(penId)) {
+    const brand = getString(record, "Brand");
+    if (penId && brand && !penKeys.has(`${brand}|${penId}`)) {
       issues.push({
         file,
         entityId: penId,

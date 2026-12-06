@@ -1,0 +1,22 @@
+{
+  "EntityId": "xppen.pen.pd51b",
+  "Brand": "XPPEN",
+  "PenId": "PD51B",
+  "PenName": "X3 Pro Slim Stylus (PD51B)",
+  "PenFamily": "xppen.penfamily.xppen_x3pro",
+  "PenTech": "PASSIVE_EMR",
+  "PressureSensitive": "YES",
+  "PressureLevels": "16384",
+  "_id": "86958285-9533-4799-bd86-f152c54c7644",
+  "_CreateDate": "2026-12-06T07:34:13Z",
+  "_ModifiedDate": "2026-12-06T07:34:13Z",
+  "Links": [
+    {
+      "Type": "MANUFACTURERPRODUCTINFO",
+      "URL": "https://www.xp-pen.com/product/artist-ultra-16.html",
+      "Author": "XP-Pen",
+      "ContentType": "HTML"
+    }
+  ],
+  "ReleaseYear": ""
+}
