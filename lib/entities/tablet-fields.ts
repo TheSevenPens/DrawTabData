@@ -116,7 +116,7 @@ export function formatConnectors(ports: readonly (PortType | Port)[] | undefined
  * DrawTabData #48 — rename it here, not at call sites. */
 export const OTHER_INPUTS_GROUP = "Other Inputs";
 
-export const TABLET_FIELD_GROUPS = ["Model", "Digitizer", "Display", "Physical", OTHER_INPUTS_GROUP, "Connectivity", "Power", "Standalone"];
+export const TABLET_FIELD_GROUPS = ["Model", "Active Area", "Digitizer", "Display", "Physical", OTHER_INPUTS_GROUP, "Connectivity", "Power", "Standalone"];
 
 export const TABLET_FIELDS: FieldDisplayDef<Tablet>[] = [
   // Model
@@ -209,12 +209,12 @@ export const TABLET_FIELDS: FieldDisplayDef<Tablet>[] = [
   { key: "DigitizerMaxHover", label: "Max Hover (mm)", getValue: (t) => t.Digitizer?.MaxHover ?? "", type: "number", group: "Digitizer", unit: "mm" },
   { key: "DigitizerMaxHoverMin", label: "Max Hover, Low End (mm)", getValue: (t) => t.Digitizer?.MaxHoverMin ?? "", type: "number", group: "Digitizer", unit: "mm" },
   {
-    key: "DigitizerDimensions", label: "Dimensions (mm)", group: "Digitizer", unit: "mm",
+    key: "DigitizerDimensions", label: "Dimensions (mm)", group: "Active Area", unit: "mm",
     getValue: (t) => { const d = t.Digitizer?.Dimensions; return d ? `${d.Width} x ${d.Height}` : ""; },
     type: "string",
   },
   {
-    key: "DigitizerAspectRatio", label: "Aspect Ratio", group: "Digitizer", computed: true, type: "number",
+    key: "DigitizerAspectRatio", label: "Aspect Ratio", group: "Active Area", computed: true, type: "number",
     getValue: (t) => {
       const d = t.Digitizer?.Dimensions;
       if (!d || d.Width == null || d.Height == null) return "";
@@ -222,7 +222,7 @@ export const TABLET_FIELDS: FieldDisplayDef<Tablet>[] = [
     },
   },
   {
-    key: "DigitizerAspectRatioFraction", label: "Aspect Ratio (fraction)", group: "Digitizer", computed: true, type: "string",
+    key: "DigitizerAspectRatioFraction", label: "Aspect Ratio (fraction)", group: "Active Area", computed: true, type: "string",
     getValue: (t) => {
       const d = t.Digitizer?.Dimensions;
       if (!d || d.Width == null || d.Height == null) return "";
@@ -233,7 +233,7 @@ export const TABLET_FIELDS: FieldDisplayDef<Tablet>[] = [
     },
   },
   {
-    key: "DigitizerAspectRatioCategory", label: "Aspect Ratio Category", group: "Digitizer", computed: true, type: "enum",
+    key: "DigitizerAspectRatioCategory", label: "Aspect Ratio Category", group: "Active Area", computed: true, type: "enum",
     enumValues: [...ASPECT_RATIO_CATEGORIES],
     getValue: (t) => {
       const d = t.Digitizer?.Dimensions;
@@ -241,7 +241,7 @@ export const TABLET_FIELDS: FieldDisplayDef<Tablet>[] = [
     },
   },
   {
-    key: "DigitizerSizeCategory", label: "Size Category", group: "Digitizer", computed: true, type: "string",
+    key: "DigitizerSizeCategory", label: "Size Category", group: "Active Area", computed: true, type: "string",
     getValue: (t) => {
       const d = t.Digitizer?.Dimensions;
       if (!d || d.Width == null || d.Height == null) return "";
@@ -268,7 +268,7 @@ export const TABLET_FIELDS: FieldDisplayDef<Tablet>[] = [
     },
   },
   {
-    key: "DigitizerDiagonal", label: "Diagonal (mm)", group: "Digitizer", computed: true, type: "number", unit: "mm",
+    key: "DigitizerDiagonal", label: "Diagonal (mm)", group: "Active Area", computed: true, type: "number", unit: "mm",
     getValue: (t) => {
       const d = t.Digitizer?.Dimensions;
       if (!d || d.Width == null || d.Height == null) return "";
@@ -276,7 +276,7 @@ export const TABLET_FIELDS: FieldDisplayDef<Tablet>[] = [
     },
   },
   {
-    key: "DigitizerActiveAreaMm2", label: "Active Area (mm²)", group: "Digitizer", computed: true, type: "number", unit: "mm²",
+    key: "DigitizerActiveAreaMm2", label: "Active Area (mm²)", group: "Active Area", computed: true, type: "number", unit: "mm²",
     getValue: (t) => {
       const d = t.Digitizer?.Dimensions;
       if (!d || d.Width == null || d.Height == null) return "";
@@ -284,7 +284,7 @@ export const TABLET_FIELDS: FieldDisplayDef<Tablet>[] = [
     },
   },
   {
-    key: "DigitizerActiveAreaCm2", label: "Active Area (cm²)", group: "Digitizer", computed: true, type: "number", unit: "cm²",
+    key: "DigitizerActiveAreaCm2", label: "Active Area (cm²)", group: "Active Area", computed: true, type: "number", unit: "cm²",
     getValue: (t) => {
       const d = t.Digitizer?.Dimensions;
       if (!d || d.Width == null || d.Height == null) return "";
@@ -292,7 +292,7 @@ export const TABLET_FIELDS: FieldDisplayDef<Tablet>[] = [
     },
   },
   {
-    key: "ForceProportionsLoss16x9", label: "Force Prop. Loss 16:9 (%)", group: "Digitizer", computed: true, type: "number",
+    key: "ForceProportionsLoss16x9", label: "Force Prop. Loss 16:9 (%)", group: "Active Area", computed: true, type: "number",
     getValue: (t) => {
       if (t.Model.Type !== "PENTABLET") return "";
       const d = t.Digitizer?.Dimensions;
@@ -313,7 +313,7 @@ export const TABLET_FIELDS: FieldDisplayDef<Tablet>[] = [
     },
   },
   {
-    key: "ForceProportionsLoss16x10", label: "Force Prop. Loss 16:10 (%)", group: "Digitizer", computed: true, type: "number",
+    key: "ForceProportionsLoss16x10", label: "Force Prop. Loss 16:10 (%)", group: "Active Area", computed: true, type: "number",
     getValue: (t) => {
       if (t.Model.Type !== "PENTABLET") return "";
       const d = t.Digitizer?.Dimensions;
