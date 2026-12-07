@@ -254,14 +254,14 @@
       "Brand": "XPPEN",
       "PenId": "PD04A",
       "PenName": "X3 Pro Pencil (original Magic Drawing Pad)",
-      "PenFamily": "",
+      "PenFamily": "xppen.penfamily.xppen_x3pro",
       "PenTech": "PASSIVE_EMR",
       "PressureSensitive": "YES",
       "PressureLevels": "16384",
       "Notes": "Original Android 12 Magic Drawing Pad (9494G). Also marketed as PD04 without suffix. Do not confuse with PD04B for Magic Note Pad.",
       "_id": "034cc277-02c2-4791-af48-bc5d89977b49",
       "_CreateDate": "2026-12-06T07:34:13Z",
-      "_ModifiedDate": "2026-12-06T07:34:13Z",
+      "_ModifiedDate": "2026-12-07T04:59:31.130Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
@@ -270,15 +270,15 @@
           "ContentType": "HTML"
         }
       ],
-      "ReleaseYear": ""
+      "ReleaseYear": "2024"
     },
     {
       "EntityId": "xppen.pen.pd04b",
       "Brand": "XPPEN",
       "PenId": "PD04B",
       "PenName": "X3 Note Pad Pen",
-      "PenFamily": "",
-      "ReleaseYear": "",
+      "PenFamily": "xppen.penfamily.xppen_x3pro",
+      "ReleaseYear": "2025",
       "ButtonCount": "1",
       "PressureSensitive": "YES",
       "PressureLevels": "16384",
@@ -289,7 +289,7 @@
       "Notes": "Marketed as \"X3 Pro Pencil 2\" on the Magic Note Pad (MNP1095) product page; XP-Pen support confirmed both names refer to the same physical pen.",
       "_id": "f0abc248-e5fb-4439-88a9-d42c02c2fa7e",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
+      "_ModifiedDate": "2026-12-07T04:59:32.292Z",
       "Links": [
         {
           "Type": "MANUFACTURERPRODUCTINFO",
