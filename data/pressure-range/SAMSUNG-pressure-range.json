@@ -128,21 +128,6 @@
     },
     {
       "Brand": "SAMSUNG",
-      "PenEntityId": "samsung.pen.spen",
-      "PenInventoryId": "SAP.0003",
-      "Metric": "IAF",
-      "Value": "14",
-      "Date": "2024-09-30",
-      "TabletEntityId": "wacom.tablet.ctc6110wl",
-      "Driver": "WACOM",
-      "OS": "WINDOWS",
-      "Method": "PressureResponse",
-      "_id": "43c82806-9a92-413e-984a-ae0b0ea92059",
-      "_CreateDate": "2026-06-25T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-03T00:00:00.000Z"
-    },
-    {
-      "Brand": "SAMSUNG",
       "PenEntityId": "samsung.pen.spencreator",
       "PenInventoryId": "SAP.0004",
       "Metric": "IAF",
