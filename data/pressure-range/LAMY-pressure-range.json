@@ -15,6 +15,38 @@
       "_id": "45b13c16-36a5-4b68-b137-c3319d94386a",
       "_CreateDate": "2026-06-17T00:00:00.000Z",
       "_ModifiedDate": "2026-06-20T17:30:09.000Z"
+    },
+    {
+      "Brand": "LAMY",
+      "PenEntityId": "lamy.pen.l471",
+      "PenInventoryId": "LAP.0001",
+      "Metric": "IAF",
+      "Value": "5.53",
+      "Date": "2026-12-09",
+      "TabletEntityId": "wacom.tablet.dth134",
+      "TabletInventoryId": "WAT.0049",
+      "Driver": "WACOM",
+      "OS": "WINDOWS",
+      "Method": "",
+      "_id": "0d31f2a9-ea94-46f3-bf4c-2785db9f11fe",
+      "_CreateDate": "2026-12-09T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "Brand": "LAMY",
+      "PenEntityId": "lamy.pen.l471",
+      "PenInventoryId": "LAP.0001",
+      "Metric": "MAX",
+      "Value": "414.8",
+      "Date": "2026-12-09",
+      "TabletEntityId": "wacom.tablet.dth134",
+      "TabletInventoryId": "WAT.0049",
+      "Driver": "WACOM",
+      "OS": "WINDOWS",
+      "Method": "",
+      "_id": "11da8e29-f59e-45ec-a227-d97cda3e3cfc",
+      "_CreateDate": "2026-12-09T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-09T00:00:00.000Z"
     }
   ]
 }
