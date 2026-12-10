@@ -15,6 +15,38 @@
       "_id": "5ebd4131-1bd1-44bc-98bc-fdaded69e9c2",
       "_CreateDate": "2026-06-17T00:00:00.000Z",
       "_ModifiedDate": "2026-06-20T17:30:09.000Z"
+    },
+    {
+      "Brand": "ASUS",
+      "PenEntityId": "asus.pen.mpa01",
+      "PenInventoryId": "ASP.0001",
+      "Metric": "IAF",
+      "Value": "9.14",
+      "Date": "2026-12-09",
+      "TabletEntityId": "wacom.tablet.dth134",
+      "TabletInventoryId": "WAT.0049",
+      "Driver": "WACOM",
+      "OS": "WINDOWS",
+      "Method": "",
+      "_id": "f720ac9d-d48b-4c97-ab64-78afd1d2e15c",
+      "_CreateDate": "2026-12-09T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "Brand": "ASUS",
+      "PenEntityId": "asus.pen.mpa01",
+      "PenInventoryId": "ASP.0001",
+      "Metric": "MAX",
+      "Value": "545.0",
+      "Date": "2026-12-09",
+      "TabletEntityId": "wacom.tablet.dth134",
+      "TabletInventoryId": "WAT.0049",
+      "Driver": "WACOM",
+      "OS": "WINDOWS",
+      "Method": "",
+      "_id": "95a12c82-1fd9-45b0-b8c2-45b8d3294ef0",
+      "_CreateDate": "2026-12-09T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-09T00:00:00.000Z"
     }
   ]
 }
