@@ -151,13 +151,11 @@
       "Length": "148.2",
       "Diameter": "11.5",
       "BarrelRotation": "NO",
-      "Tags": [
-        "UDEMR"
-      ],
       "_id": "1b387c8c-8fcf-4d0e-aeff-98a7e43a12fa",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-11T02:47:31.274Z",
+      "PenTech": "PASSIVE_EMR",
+      "PenTechSubtype": "UDEMR"
     },
     {
       "EntityId": "wacom.pen.cp923",
@@ -183,13 +181,11 @@
       "Length": "149.9",
       "Diameter": "9.8",
       "BarrelRotation": "NO",
-      "Tags": [
-        "UDEMR"
-      ],
       "_id": "c20e6dda-1f36-4616-89de-5245ab2436d4",
       "_CreateDate": "2026-04-01T09:11:12.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-11T02:47:32.722Z",
+      "PenTech": "PASSIVE_EMR",
+      "PenTechSubtype": "UDEMR"
     },
     {
       "EntityId": "wacom.pen.ep100e",

@@ -5,14 +5,12 @@
   "PenName": "ProArt Pen MPA01",
   "PenFamily": "asus.penfamily.udemr",
   "ReleaseYear": "2023",
-  "Tags": [
-    "UDEMR"
-  ],
   "_id": "b677c307-5a74-4536-89f0-2367e62436fd",
   "_CreateDate": "2026-04-19T00:00:00.000Z",
-  "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+  "_ModifiedDate": "2026-12-11T02:47:23.068Z",
   "PenTech": "PASSIVE_EMR",
   "PressureLevels": "4096",
   "ButtonCount": "1",
-  "Eraser": "YES"
+  "Eraser": "YES",
+  "PenTechSubtype": "UDEMR"
 }

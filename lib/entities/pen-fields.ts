@@ -4,7 +4,7 @@ import type { FieldDisplayDef, Step } from "@thesevenpens/queriton";
 import { BRANDS } from "../loader-shared.js";
 import { brandPrefixesName, tokenAppearsInName } from "./name-formatting.js";
 import { computedOf } from "../computed.js";
-import { PenTechEnum } from "../schemas.js";
+import { PenTechEnum, PenTechSubtypeEnum } from "../schemas.js";
 
 export type { Pen } from "../drawtab-loader.js";
 
@@ -83,6 +83,10 @@ export const PEN_FIELDS: FieldDisplayDef<Pen>[] = [
     key: "PenTech", label: "Tech", type: "enum", enumValues: [...PenTechEnum.options], group: "Model",
     getValue: (p) => p.PenTech ?? "",
     getDisplayValue: (p) => p.PenTech ? PEN_TECH_LABELS[p.PenTech] : "",
+  },
+  {
+    key: "PenTechSubtype", label: "Tech Subtype", type: "enum", enumValues: [...PenTechSubtypeEnum.options], group: "Model",
+    getValue: (p) => p.PenTechSubtype ?? "",
   },
   { key: "ReleaseYear", label: "Year", getValue: (p) => p.ReleaseYear, type: "number", group: "Model" },
   // Free-form prose (often markdown) — see the ModelNotes note in tablet-fields.
