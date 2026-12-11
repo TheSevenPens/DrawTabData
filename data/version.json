@@ -135,7 +135,7 @@
       "xppen.pen.pd04b": 2
     }
   },
-  "sourceDigest": "5fd409dc424b7e582956c32fbd3a1fc848ef96909a314e869863389fc4639f3e",
+  "sourceDigest": "f79d6a540e437262fe03b353ff8ef7936e43884dafa7e0c65c56724243a839e4",
   "bundles": [
     {
       "path": "tablets/APPLE-tablets.json",
@@ -199,7 +199,7 @@
     },
     {
       "path": "pens/ASUS-pens.json",
-      "sha256": "df96ba6157d1f41efab7f03205b5b39d4a8bcdd9ee849e334e083c3cf90d70af",
+      "sha256": "eaaec0855000003e28e7a3cdd80e0d5bfa9c1381fa8fae8903532d060c6c13b8",
       "count": 1
     },
     {
@@ -219,17 +219,17 @@
     },
     {
       "path": "pens/LAMY-pens.json",
-      "sha256": "59a425c4892ec7d274632cead1071b81ec9d83d4c189013a6ebb03d3f79ecc3b",
+      "sha256": "a967135e65402be6ebe89a5c1e5e66463b12acc491bb1793b476a25c83d9c811",
       "count": 1
     },
     {
       "path": "pens/SAMSUNG-pens.json",
-      "sha256": "5ebdb630eca88533d9a566286c377ae070204aa8da3b2fa1baa56b1ce726afc2",
+      "sha256": "64d7f788d18438b1465204c616cb6b815f6c341b6632a5a3dc955dbfd1a90ac5",
       "count": 2
     },
     {
       "path": "pens/STAEDTLER-pens.json",
-      "sha256": "cf6748060fee0f65889e1c3290bce43d8bfc1eeaecd7937ced8945f7009ff41b",
+      "sha256": "8949f103d37ef35432908fa143c8f152340c9214f80dadfba8744a0cc8c1edb3",
       "count": 3
     },
     {
@@ -239,7 +239,7 @@
     },
     {
       "path": "pens/WACOM-pens.json",
-      "sha256": "a326a458c968bba6c3b66e94970aa023a51da93ae8bcb70f8104f64bd27a66bc",
+      "sha256": "699d1122c9239f05299223b33fd3c7cda05f952de4110eca4e5ecaa214b63206",
       "count": 80
     },
     {

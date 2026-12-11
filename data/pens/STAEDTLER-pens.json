@@ -7,16 +7,14 @@
       "PenName": "Mars Lumograph Digital",
       "PenFamily": "staedtler.penfamily.udemr",
       "ReleaseYear": "",
-      "Tags": [
-        "UDEMR"
-      ],
       "_id": "a1e4a3c7-6f4f-48ce-8c30-0c7f8979f1f0",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "_ModifiedDate": "2026-12-11T02:47:27.190Z",
       "PenTech": "PASSIVE_EMR",
       "PressureLevels": "4096",
       "ButtonCount": "0",
-      "Eraser": "NO"
+      "Eraser": "NO",
+      "PenTechSubtype": "UDEMR"
     },
     {
       "EntityId": "staedtler.pen.norisdigital",
@@ -25,16 +23,14 @@
       "PenName": "Noris Digital",
       "PenFamily": "staedtler.penfamily.udemr",
       "ReleaseYear": "",
-      "Tags": [
-        "UDEMR"
-      ],
       "_id": "5a1e298a-a2bd-4ddd-be16-7da4ea6c4206",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "_ModifiedDate": "2026-12-11T02:47:29.881Z",
       "PenTech": "PASSIVE_EMR",
       "PressureLevels": "4096",
       "ButtonCount": "0",
-      "Eraser": "NO"
+      "Eraser": "NO",
+      "PenTechSubtype": "UDEMR"
     },
     {
       "EntityId": "staedtler.pen.norisdigitaljumbo",
@@ -43,16 +39,14 @@
       "PenName": "Noris Digital Jumbo",
       "PenFamily": "staedtler.penfamily.udemr",
       "ReleaseYear": "",
-      "Tags": [
-        "UDEMR"
-      ],
       "_id": "55f04ad6-036c-4ee4-b879-7534812e16be",
       "_CreateDate": "2026-04-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "_ModifiedDate": "2026-12-11T02:47:28.588Z",
       "PenTech": "PASSIVE_EMR",
       "PressureLevels": "4096",
       "ButtonCount": "0",
-      "Eraser": "YES"
+      "Eraser": "YES",
+      "PenTechSubtype": "UDEMR"
     }
   ]
 }

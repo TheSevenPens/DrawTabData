@@ -463,6 +463,11 @@ export const TabletFileSchema = v.strictObject({
 
 export const PenTechEnum = v.picklist(["PASSIVE_EMR", "ACTIVE_EMR", "APPLE_PENCIL", "ACTIVE_CAPACITIVE"]);
 
+// A finer classification within PenTech. UDEMR (on PASSIVE_EMR pens such as
+// the Samsung S Pen, LAMY, STAEDTLER, ASUS MPA01 and Wacom One pens)
+// replaced the "UDEMR" tag those pens used to carry.
+export const PenTechSubtypeEnum = v.picklist(["UDEMR"]);
+
 export const PenSchema = v.strictObject({
   EntityId: TrimmedString,
   Brand: BrandEnum,
@@ -471,6 +476,7 @@ export const PenSchema = v.strictObject({
   PenFamily: TrimmedString,
   ReleaseYear: TrimmedString,
   PenTech: v.optional(PenTechEnum),
+  PenTechSubtype: v.optional(PenTechSubtypeEnum),
   ButtonCount: v.optional(NumericString),
   PressureSensitive: v.optional(YesNo),
   PressureLevels: v.optional(NumericString),

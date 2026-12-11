@@ -4,15 +4,13 @@
   "PenId": "SPENCREATOR",
   "PenName": "S Pen Creator",
   "PenFamily": "samsung.penfamily.spen",
-  "Tags": [
-    "UDEMR"
-  ],
   "ReleaseYear": "",
   "_id": "992a52af-e558-46d9-8f45-13841364a25a",
   "_CreateDate": "2026-04-01T21:04:23.000Z",
-  "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+  "_ModifiedDate": "2026-12-11T02:47:24.897Z",
   "PenTech": "PASSIVE_EMR",
   "PressureLevels": "4096",
   "ButtonCount": "1",
-  "Eraser": "NO"
+  "Eraser": "NO",
+  "PenTechSubtype": "UDEMR"
 }

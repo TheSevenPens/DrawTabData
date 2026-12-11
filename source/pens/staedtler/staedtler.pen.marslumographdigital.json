@@ -5,14 +5,12 @@
   "PenName": "Mars Lumograph Digital",
   "PenFamily": "staedtler.penfamily.udemr",
   "ReleaseYear": "",
-  "Tags": [
-    "UDEMR"
-  ],
   "_id": "a1e4a3c7-6f4f-48ce-8c30-0c7f8979f1f0",
   "_CreateDate": "2026-04-19T00:00:00.000Z",
-  "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+  "_ModifiedDate": "2026-12-11T02:47:27.190Z",
   "PenTech": "PASSIVE_EMR",
   "PressureLevels": "4096",
   "ButtonCount": "0",
-  "Eraser": "NO"
+  "Eraser": "NO",
+  "PenTechSubtype": "UDEMR"
 }

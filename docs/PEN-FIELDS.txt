@@ -58,6 +58,14 @@ Values: PASSIVE_EMR, ACTIVE_EMR, APPLE_PENCIL, ACTIVE_CAPACITIVE
 See PEN-TECH-EVIDENCE.md for the evidence behind the catalog backfill.
 Required: no
 
+### PenTechSubtype
+A finer classification within PenTech.
+Values: UDEMR
+- UDEMR: the UD-EMR variant of passive EMR (e.g. Samsung S Pen, LAMY,
+  STAEDTLER, ASUS MPA01, Wacom One pens). Formerly recorded as the
+  "UDEMR" tag.
+Required: no
+
 ### PenYear
 The year the pen was released.
 Format: 4-digit year string (e.g. "2017")
