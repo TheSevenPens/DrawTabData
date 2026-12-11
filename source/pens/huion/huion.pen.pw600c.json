@@ -7,7 +7,7 @@
   "ReleaseYear": "2026",
   "_id": "55ca7d8b-3da9-4866-8347-053f3d934cb9",
   "_CreateDate": "2026-09-30T20:08:38.493Z",
-  "_ModifiedDate": "2026-09-30T20:08:57.456Z",
+  "_ModifiedDate": "2026-12-11T03:00:20.562Z",
   "PenTech": "PASSIVE_EMR",
   "PressureSensitive": "YES",
   "PressureLevels": "16384",
@@ -17,5 +17,6 @@
   "ButtonCount": "1",
   "Wheel": "NO",
   "Eraser": "NO",
-  "Shape": "THIN"
+  "Shape": "THIN",
+  "PenTechSubtype": "HUION_PENTECH_4_0"
 }

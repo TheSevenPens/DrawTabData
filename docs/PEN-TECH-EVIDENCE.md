@@ -36,3 +36,28 @@ not a compatibility claim.
 - **XP-Pen P01(16K):** [the official Deco 640 specs](https://www.xp-pen.com/au-store/buy/192.html) list this model, corroborating the tablet’s passive-EMR classification. The U.S. listing also uses PN01D in its battery-free pen FAQ; the technology is recorded without asserting that the two IDs are interchangeable.
 - **XP-Pen PH10B, PH20B, PD21, PD22, PD51, PD52, and PD04B:** [X3 Elite and Elite Plus](https://www.xp-pen.com/product/x3-elite-x3-elite-plus-stylus.html), [X3 Pro](https://www.xp-pen.com/product/x3-pro-smart-chip-stylus.html), [Roller](https://www.xp-pen.com/product/x3-pro-roller-stylus), [Slim](https://www.xp-pen.com/product/x3-pro-slim-stylus.html), [X4](https://www.xp-pen.com/product/x4-smart-chip-stylus.html), and [Magic Note Pad pen](https://www.xp-pen.com/store/buy/magic-note-pad-pencil.html). Use exact product evidence and the catalog’s bundled passive digitizers, without treating chip or pen suffixes as interchangeable.
 - **XP-Pen P02S and P55C:** XP-Pen explicitly identifies [P02S as rechargeable](https://www.xp-pen.com/product/p02s-battery-stylus.html) and [P55C as the original Artist 16-compatible battery stylus in its store Q&A](https://www.xp-pen.com/store/buy/p05-p05s-battery-free-stylus.html). The associated displays are cataloged as active EMR. The P55C technology does not resolve possible naming or pressure-level discrepancies for the original Artist 16.
+
+
+## Huion PenTech generations
+
+`PenTechSubtype` records Huion’s branded generation separately from the
+pen’s existing `PenTech` field. These manufacturer classifications do not
+establish compatibility between pens and tablets of the same generation.
+
+| PenTechSubtype | Exact pen IDs | Manufacturer evidence |
+| --- | --- | --- |
+| `HUION_PENTECH_1_0` | PEN68, PEN68D | [Huion Japan compatibility table](https://store.huion.com/jp/posts/which-pen-is-compatible-with-my-huion-tablet), [Huion Europe pen catalog](https://store.huion.com/eu/collections/accessories?tag=digital-pens) |
+| `HUION_PENTECH_1_1` | PE150, PEN80, PF150 | [Huion Japan compatibility table](https://store.huion.com/jp/posts/which-pen-is-compatible-with-my-huion-tablet) |
+| `HUION_PENTECH_2_0` | PW100, PW201, PW400, PW500, PW507 | [Huion Japan compatibility table](https://store.huion.com/jp/posts/which-pen-is-compatible-with-my-huion-tablet), [global pen catalog](https://store.huion.com/global/collections/accessories?tag=digital-pens) |
+| `HUION_PENTECH_3_0` | PW110, PW517 | [Inspiroy 2 FAQ](https://support.huion.com/en/support/solutions/articles/44002408547-huion-inspiroy-2-pen-tablet-faqs), [Huion PenTech history](https://support.huion.com/en/support/solutions/articles/44001952712) |
+| `HUION_PENTECH_3_0_PLUS` | PW550, PW550S | [Huion’s introduction to both pens](https://www.youtube.com/watch?v=TYf0WlEsugU) |
+| `HUION_PENTECH_4_0` | PW600, PW600A, PW600C, PW600L, PW600S | [Huion PW600 family comparison](https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a), [Kamvas Pad 12 FAQ for PW600C](https://support.huion.com/en/support/solutions/articles/44002852569-kamvas-pad-12-faqs-product-features-setup-use-and-compatibility) |
+
+- **PW110:** Huion Japan’s compatibility table says 2.0, but the model-specific
+  Inspiroy 2 FAQ explicitly names PW110 as 3.0 and contrasts it with 2.0.
+  Prefer the model-specific FAQ.
+- **PE330:** Huion lists it as [rechargeable](https://www.huion.com/accessories/power-cable).
+  PenTech 1.1 is plausible from Huion’s history, but no exact model-level
+  generation label was found. Leave the subtype unset.
+- **HS200 and HS230:** active-capacitive pens, outside this EMR generation
+  mapping. Leave the subtype unset.

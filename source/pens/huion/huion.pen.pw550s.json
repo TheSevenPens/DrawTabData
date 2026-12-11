@@ -21,7 +21,7 @@
   "Diameter": "9.5",
   "_id": "7eff5e99-e9c8-497a-be0c-c5c148fa0530",
   "_CreateDate": "2026-04-01T20:29:11.000Z",
-  "_ModifiedDate": "2026-11-26T04:54:35.198Z",
+  "_ModifiedDate": "2026-12-11T03:00:20.562Z",
   "Links": [
     {
       "Type": "PRODUCTINFO",
@@ -31,5 +31,6 @@
       "ContentType": "HTML",
       "PublishDate": "2023-02-14"
     }
-  ]
+  ],
+  "PenTechSubtype": "HUION_PENTECH_3_0_PLUS"
 }

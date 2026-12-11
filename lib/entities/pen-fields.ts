@@ -15,6 +15,16 @@ const PEN_TECH_LABELS: Record<NonNullable<Pen["PenTech"]>, string> = {
   ACTIVE_CAPACITIVE: "Active capacitive",
 };
 
+const PEN_TECH_SUBTYPE_LABELS: Record<NonNullable<Pen["PenTechSubtype"]>, string> = {
+  UDEMR: "UDEMR",
+  HUION_PENTECH_1_0: "Huion PenTech 1.0",
+  HUION_PENTECH_1_1: "Huion PenTech 1.1",
+  HUION_PENTECH_2_0: "Huion PenTech 2.0",
+  HUION_PENTECH_3_0: "Huion PenTech 3.0",
+  HUION_PENTECH_3_0_PLUS: "Huion PenTech 3.0+",
+  HUION_PENTECH_4_0: "Huion PenTech 4.0",
+};
+
 // Family name, inventory count and session count come from other
 // collections; the DrawTabDataSet computes them while loading Pens and
 // attaches them to each row (see ../computed.ts, #346). A pen that didn't
@@ -87,6 +97,7 @@ export const PEN_FIELDS: FieldDisplayDef<Pen>[] = [
   {
     key: "PenTechSubtype", label: "Tech Subtype", type: "enum", enumValues: [...PenTechSubtypeEnum.options], group: "Model",
     getValue: (p) => p.PenTechSubtype ?? "",
+    getDisplayValue: (p) => p.PenTechSubtype ? PEN_TECH_SUBTYPE_LABELS[p.PenTechSubtype] : "",
   },
   { key: "ReleaseYear", label: "Year", getValue: (p) => p.ReleaseYear, type: "number", group: "Model" },
   // Free-form prose (often markdown) — see the ModelNotes note in tablet-fields.
