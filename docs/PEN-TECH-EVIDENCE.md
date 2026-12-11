@@ -48,7 +48,7 @@ establish compatibility between pens and tablets of the same generation.
 | --- | --- | --- |
 | `HUION_PENTECH_1_0` | PEN68, PEN68D | [Huion Japan compatibility table](https://store.huion.com/jp/posts/which-pen-is-compatible-with-my-huion-tablet), [Huion Europe pen catalog](https://store.huion.com/eu/collections/accessories?tag=digital-pens) |
 | `HUION_PENTECH_1_1` | PE150, PEN80, PF150 | [Huion Japan compatibility table](https://store.huion.com/jp/posts/which-pen-is-compatible-with-my-huion-tablet) |
-| `HUION_PENTECH_2_0` | PW100, PW201, PW400, PW500, PW507 | [Huion Japan compatibility table](https://store.huion.com/jp/posts/which-pen-is-compatible-with-my-huion-tablet), [global pen catalog](https://store.huion.com/global/collections/accessories?tag=digital-pens) |
+| `HUION_PENTECH_2_0` | PW100, PW201, PW500, PW507 | [Huion Japan compatibility table](https://store.huion.com/jp/posts/which-pen-is-compatible-with-my-huion-tablet), [global pen catalog](https://store.huion.com/global/collections/accessories?tag=digital-pens) |
 | `HUION_PENTECH_3_0` | PW110, PW517 | [Inspiroy 2 FAQ](https://support.huion.com/en/support/solutions/articles/44002408547-huion-inspiroy-2-pen-tablet-faqs), [Huion PenTech history](https://support.huion.com/en/support/solutions/articles/44001952712) |
 | `HUION_PENTECH_3_0_PLUS` | PW550, PW550S | [Huion’s introduction to both pens](https://www.youtube.com/watch?v=TYf0WlEsugU) |
 | `HUION_PENTECH_4_0` | PW600, PW600A, PW600C, PW600L, PW600S | [Huion PW600 family comparison](https://community.huion.com/blog/what-are-the-differences-between-pw600-pw600s-pw600l-and-pw600a), [Kamvas Pad 12 FAQ for PW600C](https://support.huion.com/en/support/solutions/articles/44002852569-kamvas-pad-12-faqs-product-features-setup-use-and-compatibility) |
@@ -56,6 +56,13 @@ establish compatibility between pens and tablets of the same generation.
 - **PW110:** Huion Japan’s compatibility table says 2.0, but the model-specific
   Inspiroy 2 FAQ explicitly names PW110 as 3.0 and contrasts it with 2.0.
   Prefer the model-specific FAQ.
+- **PW400:** The [global store](https://store.huion.com/global/collections/accessories?tag=digital-pens)
+  and [Mexico store](https://store.huion.com/mx/collections/accessories) label it 2.0;
+  Huion’s [Japan](https://store.huion.com/jp/posts/which-pen-is-compatible-with-my-huion-tablet)
+  and [Italy](https://store.huion.com/it/posts/which-pen-is-compatible-with-my-huion-tablet)
+  compatibility tables label it 2.5. The [RTE-100 manual](https://www.huion.com/manual/inspiroy-rte-100/576)
+  identifies the PW400 as battery-free EMR without naming a generation.
+  Leave the subtype unset; there is no confirmed separate hardware variant.
 - **PE330:** Huion lists it as [rechargeable](https://www.huion.com/accessories/power-cable).
   PenTech 1.1 is plausible from Huion’s history, but no exact model-level
   generation label was found. Leave the subtype unset.
