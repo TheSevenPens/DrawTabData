@@ -466,7 +466,16 @@ export const PenTechEnum = v.picklist(["PASSIVE_EMR", "ACTIVE_EMR", "APPLE_PENCI
 // A finer classification within PenTech. UDEMR (on PASSIVE_EMR pens such as
 // the Samsung S Pen, LAMY, STAEDTLER, ASUS MPA01 and Wacom One pens)
 // replaced the "UDEMR" tag those pens used to carry.
-export const PenTechSubtypeEnum = v.picklist(["UDEMR"]);
+// Huion PenTech generations are manufacturer-specific EMR subtypes.
+export const PenTechSubtypeEnum = v.picklist([
+  "UDEMR",
+  "HUION_PENTECH_1_0",
+  "HUION_PENTECH_1_1",
+  "HUION_PENTECH_2_0",
+  "HUION_PENTECH_3_0",
+  "HUION_PENTECH_3_0_PLUS",
+  "HUION_PENTECH_4_0",
+]);
 
 export const PenSchema = v.strictObject({
   EntityId: TrimmedString,

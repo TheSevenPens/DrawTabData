@@ -60,10 +60,18 @@ Required: no
 
 ### PenTechSubtype
 A finer classification within PenTech.
-Values: UDEMR
+Values: UDEMR, HUION_PENTECH_1_0, HUION_PENTECH_1_1, HUION_PENTECH_2_0,
+HUION_PENTECH_3_0, HUION_PENTECH_3_0_PLUS, HUION_PENTECH_4_0
 - UDEMR: the UD-EMR variant of passive EMR (e.g. Samsung S Pen, LAMY,
   STAEDTLER, ASUS MPA01, Wacom One pens). Formerly recorded as the
   "UDEMR" tag.
+- HUION_PENTECH_1_0 and HUION_PENTECH_1_1: Huion PenTech 1.0 (replaceable
+  battery) and 1.1 (rechargeable), within ACTIVE_EMR.
+- HUION_PENTECH_2_0, HUION_PENTECH_3_0, HUION_PENTECH_3_0_PLUS, and
+  HUION_PENTECH_4_0: Huion PenTech 2.0, 3.0, 3.0+, and 4.0, within
+  PASSIVE_EMR.
+A generation alone does not establish pen-to-tablet compatibility.
+See PEN-TECH-EVIDENCE.md for model-level sources.
 Required: no
 
 ### PenYear

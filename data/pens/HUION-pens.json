@@ -84,8 +84,9 @@
       "Shape": "STANDARD",
       "_id": "c31e4f08-4a9f-4d27-9a7f-28aec9325f5c",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
-      "PressureLevels": "8192"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PressureLevels": "8192",
+      "PenTechSubtype": "HUION_PENTECH_1_1"
     },
     {
       "EntityId": "huion.pen.pe330",
@@ -124,7 +125,8 @@
       "Shape": "STANDARD",
       "_id": "87c611b7-bf1f-4de1-869b-8d629699e8e6",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_1_0"
     },
     {
       "EntityId": "huion.pen.pen68d",
@@ -142,8 +144,9 @@
       "Wheel": "NO",
       "_id": "919cb748-1d52-4895-9747-fb28fd779672",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
-      "Eraser": "NO"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "Eraser": "NO",
+      "PenTechSubtype": "HUION_PENTECH_1_0"
     },
     {
       "EntityId": "huion.pen.pen80",
@@ -163,7 +166,8 @@
       "Shape": "STANDARD",
       "_id": "a1ac3ead-e09d-42e1-bb92-0b5c3ca97464",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_1_1"
     },
     {
       "EntityId": "huion.pen.pf150",
@@ -183,7 +187,8 @@
       "Shape": "STANDARD",
       "_id": "dca7cf30-a423-4f88-9e1d-dcdb00706bbe",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_1_1"
     },
     {
       "EntityId": "huion.pen.pw100",
@@ -214,7 +219,8 @@
       "Diameter": "10.8",
       "_id": "c9e112a9-1d21-4df8-936d-895473f05182",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_2_0"
     },
     {
       "EntityId": "huion.pen.pw110",
@@ -245,7 +251,8 @@
       "Diameter": "11.5",
       "_id": "0951431e-69d4-47eb-8760-5b8e3128a90f",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_3_0"
     },
     {
       "EntityId": "huion.pen.pw201",
@@ -268,7 +275,8 @@
       "Diameter": "10.8",
       "_id": "47359fd1-8cd6-4701-807f-d5f74e7c95ed",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_2_0"
     },
     {
       "EntityId": "huion.pen.pw400",
@@ -320,7 +328,8 @@
       "Diameter": "14.3",
       "_id": "793ae7e0-f67f-4bb4-aef3-b207231d7a2d",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_2_0"
     },
     {
       "EntityId": "huion.pen.pw507",
@@ -351,7 +360,8 @@
       "Diameter": "14.3",
       "_id": "f87d9637-cc38-448a-91a4-15c448b59a13",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_2_0"
     },
     {
       "EntityId": "huion.pen.pw517",
@@ -388,7 +398,8 @@
       "Diameter": "14.3",
       "_id": "5024f26b-1c19-42e5-8194-7cdf855a6c50",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_3_0"
     },
     {
       "EntityId": "huion.pen.pw550",
@@ -435,7 +446,8 @@
       "Diameter": "12",
       "_id": "725013ee-bd80-4b68-91ee-6c66a56245cf",
       "_CreateDate": "2026-04-04T00:00:00.000Z",
-      "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_3_0_PLUS"
     },
     {
       "EntityId": "huion.pen.pw550s",
@@ -460,7 +472,7 @@
       "Diameter": "9.5",
       "_id": "7eff5e99-e9c8-497a-be0c-c5c148fa0530",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-11-26T04:54:35.198Z",
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
       "Links": [
         {
           "Type": "PRODUCTINFO",
@@ -470,7 +482,8 @@
           "ContentType": "HTML",
           "PublishDate": "2023-02-14"
         }
-      ]
+      ],
+      "PenTechSubtype": "HUION_PENTECH_3_0_PLUS"
     },
     {
       "EntityId": "huion.pen.pw600",
@@ -495,7 +508,8 @@
       "Diameter": "11.8",
       "_id": "e17c881e-a8a4-4f21-bedb-38fb45c2f960",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_4_0"
     },
     {
       "EntityId": "huion.pen.pw600a",
@@ -511,9 +525,10 @@
       "IAF": "2",
       "_id": "422ad39f-d06f-48a9-9a03-6d1df344ef20",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-05T07:19:12.936Z",
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
       "ButtonCount": "3",
-      "Eraser": "NO"
+      "Eraser": "NO",
+      "PenTechSubtype": "HUION_PENTECH_4_0"
     },
     {
       "EntityId": "huion.pen.pw600c",
@@ -524,7 +539,7 @@
       "ReleaseYear": "2026",
       "_id": "55ca7d8b-3da9-4866-8347-053f3d934cb9",
       "_CreateDate": "2026-09-30T20:08:38.493Z",
-      "_ModifiedDate": "2026-09-30T20:08:57.456Z",
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
       "PenTech": "PASSIVE_EMR",
       "PressureSensitive": "YES",
       "PressureLevels": "16384",
@@ -534,7 +549,8 @@
       "ButtonCount": "1",
       "Wheel": "NO",
       "Eraser": "NO",
-      "Shape": "THIN"
+      "Shape": "THIN",
+      "PenTechSubtype": "HUION_PENTECH_4_0"
     },
     {
       "EntityId": "huion.pen.pw600l",
@@ -558,8 +574,9 @@
       "Diameter": "9.5",
       "_id": "fa7158c1-7bb7-4c55-bd35-3ff7db9725e2",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-12-05T07:01:54.123Z",
-      "PenTech": "PASSIVE_EMR"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTech": "PASSIVE_EMR",
+      "PenTechSubtype": "HUION_PENTECH_4_0"
     },
     {
       "EntityId": "huion.pen.pw600s",
@@ -581,7 +598,8 @@
       "Shape": "THIN",
       "_id": "2a716635-7769-47cf-96b0-5f910fa72698",
       "_CreateDate": "2026-04-01T20:29:11.000Z",
-      "_ModifiedDate": "2026-05-11T18:39:40.252Z"
+      "_ModifiedDate": "2026-12-11T03:00:20.562Z",
+      "PenTechSubtype": "HUION_PENTECH_4_0"
     }
   ]
 }
