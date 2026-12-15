@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "counts": {
-    "tablets": 422,
+    "tablets": 424,
     "pens": 156,
     "penFamilies": 24,
     "tabletFamilies": 60,
@@ -135,7 +135,7 @@
       "xppen.pen.pd04b": 2
     }
   },
-  "sourceDigest": "d2a9d3866d26bf3c076d6951aab25d9f5360d6b94e49d3b0404edb29eb73f53f",
+  "sourceDigest": "b2bb72a3649bf6a9b4091d0eaa67a7b9275ec096a30f61349815be5a5ba8e1f7",
   "bundles": [
     {
       "path": "tablets/APPLE-tablets.json",
@@ -159,8 +159,8 @@
     },
     {
       "path": "tablets/HUION-tablets.json",
-      "sha256": "c181b22aeca36a2a3495491b18a86deb516b57c0a5638383365217dfa0687e81",
-      "count": 82
+      "sha256": "ca60c5f4f530d5409a32d83486982b6669f4b721cb0b4ddb31beb431078bd646",
+      "count": 83
     },
     {
       "path": "tablets/SAMSUNG-tablets.json",
@@ -189,8 +189,8 @@
     },
     {
       "path": "tablets/XPPEN-tablets.json",
-      "sha256": "6e5cea87b4c013943a3a5da157fe54aec5e8ec7a471ad19a75533461b9983f4f",
-      "count": 76
+      "sha256": "af46291451038a73371844315e21ed8470912c341072127df5a80dafb535ba5a",
+      "count": 77
     },
     {
       "path": "pens/APPLE-pens.json",

@@ -1,0 +1,139 @@
+{
+  "Meta": {
+    "EntityId": "xppen.tablet.cpbd180uh",
+    "_id": "ec6a9f9e-b10b-4958-a7a2-d5e2bbba4d5d",
+    "_CreateDate": "2026-12-15T11:21:37.902Z",
+    "_ModifiedDate": "2026-12-15T11:21:37.902Z"
+  },
+  "Model": {
+    "Brand": "XPPEN",
+    "Id": "CPBD180UH",
+    "Name": "Artist Pro 19 (Gen 2) Touch",
+    "Type": "PENDISPLAY",
+    "ReleaseYear": "2026",
+    "ReleaseDate": "2026-12-14",
+    "Audience": "Professional",
+    "Family": "xppen.tabletfamily.xppen_artistprogen2_2023",
+    "IncludedPen": [
+      "xppen.pen.pd21d"
+    ],
+    "IncludedInBox": [
+      "Drawing display",
+      "PD21D stylus",
+      "Nib clip",
+      "Power adapter",
+      "USB-C to USB-C cables × 2",
+      "ACS18 stand",
+      "Pen nibs × 20",
+      "Cleaning cloth",
+      "Quick guide",
+      "Warranty card",
+      "Glove"
+    ],
+    "Links": [
+      {
+        "Type": "MANUFACTURERPRODUCTINFO",
+        "URL": "https://www.xp-pen.com/product/artist-pro-19-gen-2-touch.html",
+        "Title": "Artist Pro 19 (Gen 2) Touch specifications",
+        "Author": "XPPen",
+        "ContentType": "HTML"
+      },
+      {
+        "Type": "MANUFACTURERUSERMANUAL",
+        "URL": "https://www.xp-pen.com/user-manual/artist-pro-19-gen-2-touch.html",
+        "Title": "Artist Pro 19 (Gen 2) Touch user manual",
+        "Author": "XPPen",
+        "ContentType": "HTML"
+      },
+      {
+        "Type": "PRODUCTINFO",
+        "URL": "https://prtimes.jp/main/html/rd/p/000000052.000090174.html",
+        "Title": "XPPen Japan launch announcement",
+        "Author": "XPPen",
+        "PublishDate": "2026-12-14",
+        "ContentType": "HTML"
+      },
+      {
+        "Type": "STORE",
+        "URL": "https://item.rakuten.co.jp/xppen-official/cpbd180uh/",
+        "Title": "XPPen Japan official storefront: model CPBD180UH",
+        "Author": "XPPen",
+        "ContentType": "HTML"
+      },
+      {
+        "Type": "STORE",
+        "URL": "https://www.xp-pen.com/store/buy/artist-pro-19-gen2-touch.html",
+        "Title": "XPPen US store",
+        "Author": "XPPen",
+        "ContentType": "HTML"
+      },
+      {
+        "Type": "PRODUCTINFO",
+        "URL": "https://www.xp-pen.com/faq/artist-pro-19-gen-2-touch-stand-angle-vesa-mount.html",
+        "Title": "Included stand and VESA mounting",
+        "Author": "XPPen",
+        "ContentType": "HTML"
+      }
+    ],
+    "Notes": "18.4-inch 4K touch model, separate from MD180UH. CPBD180UH is the model code published by XPPen Japan. ReleaseDate records Japanese retail availability; the US store was accepting preorders at that time."
+  },
+  "Digitizer": {
+    "Type": "PASSIVE_EMR",
+    "PressureLevels": "16384",
+    "ReportRate": "266",
+    "AccuracyCenter": "0.4",
+    "MaxHover": "10"
+  },
+  "Display": {
+    "PanelTech": "IPS",
+    "Contrast": "1000",
+    "Lamination": "YES",
+    "AntiGlare": "ETCHEDGLASS",
+    "AntiFingerprint": "YES",
+    "PixelDimensions": {
+      "Width": 3840,
+      "Height": 2160
+    },
+    "Brightness": "250",
+    "ColorBitDepth": "8",
+    "ColorBitDepthFRC": "10",
+    "ColorGamuts": {
+      "SRGB": 99.8
+    },
+    "ResponseTime": "14",
+    "ViewingAngleHorizontal": "178",
+    "ViewingAngleVertical": "178"
+  },
+  "Physical": {
+    "Dimensions": {
+      "Width": 460,
+      "Height": 286,
+      "Depth": 21
+    },
+    "Weight": "2630",
+    "IncludedStand": "YES",
+    "VesaMount": "YES",
+    "VesaPattern": [
+      "75x75"
+    ]
+  },
+  "OtherInputs": {
+    "Touch": "YES"
+  },
+  "Connectivity": {
+    "AttachedCable": [],
+    "Ports": [
+      {
+        "Type": "USB_C",
+        "Detail": "Full-featured"
+      },
+      {
+        "Type": "USB_C",
+        "Detail": "Full-featured"
+      }
+    ]
+  },
+  "Power": {
+    "InputSource": "ADAPTER"
+  }
+}
