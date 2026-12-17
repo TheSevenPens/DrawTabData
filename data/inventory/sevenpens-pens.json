@@ -2104,6 +2104,19 @@
       "_CreateDate": "2026-12-07T04:48:27.014Z",
       "_ModifiedDate": "2026-12-07T04:48:27.014Z",
       "WithTabletInventoryId": "XPT.0018"
+    },
+    {
+      "PenEntityId": "digidraw.pen.m5",
+      "Brand": "DIGIDRAW",
+      "PenTech": "EMR",
+      "PenTechSubtype": "",
+      "InventoryId": "DIP.0002",
+      "Notes": "",
+      "Tags": [],
+      "_id": "b01aca5b-96c0-4925-bff5-cff2f69dceeb",
+      "_CreateDate": "2026-12-17T06:36:56.000Z",
+      "_ModifiedDate": "2026-12-17T06:36:56.000Z",
+      "WithTabletInventoryId": "DIT.0002"
     }
   ]
 }
