@@ -46,6 +46,16 @@ describe("buildVersionInfo", () => {
 describe("loadVersionFromURL", () => {
   afterEach(() => vi.unstubAllGlobals());
 
+  it("revalidates instead of trusting a cached copy (the manifest gates fetches)", async () => {
+    const calls: [string, RequestInit | undefined][] = [];
+    vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
+      calls.push([url, init]);
+      return new Response(JSON.stringify({ files: [] }), { headers: { "content-type": "application/json" } });
+    });
+    expect(await loadVersionFromURL("/d")).toEqual({ files: [] });
+    expect(calls).toEqual([["/d/version.json", { cache: "no-cache" }]]);
+  });
+
   it("returns null on a network error instead of rejecting", async () => {
     vi.stubGlobal("fetch", async () => {
       throw new TypeError("Failed to fetch");
