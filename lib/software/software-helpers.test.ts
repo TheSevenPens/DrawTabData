@@ -46,5 +46,10 @@ describe("software helpers", () => {
     })).toBe("CTL-490, CTH-490 (untested)");
     expect(softwareTargetsLabel({ TargetScope: "ALL_OF_BASE", BasedOn: [{ SoftwareId: OTD, Relationship: "FRONTEND" }] }))
       .toBe("All OTD-supported tablets");
+    expect(softwareTargetsLabel({
+      TargetScope: "ALL_OF_BASE",
+      BasedOn: [{ SoftwareId: "thesevenpens.software.opentabletartist", Relationship: "FORK" }, { SoftwareId: OTD, Relationship: "FORK" }],
+      Targets: [{ Label: "RTM-500" }],
+    })).toBe("RTM-500; all OTD-supported tablets");
   });
 });

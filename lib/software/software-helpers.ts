@@ -84,15 +84,25 @@ export function parseSoftwareEntityId(entityId: string): { publisher: string; sl
   return { publisher: parts[0], slug: parts[2] };
 }
 
+/** Short names for the drivers other projects build on. */
+export const BASE_DRIVER_SHORT_NAMES: Record<string, string> = {
+  "opentabletdriver.software.opentabletdriver": "OTD",
+  "linuxwacom.software.linuxwacom": "Linux Wacom",
+  "digimend.software.digimend": "DIGImend",
+};
+
 /** Targets as one display string: "Intuos Pro Small (PTH-451)", untested
  * ones marked. */
 export function softwareTargetsLabel(s: Pick<Software, "TargetScope" | "Targets" | "BasedOn">): string {
   const targets = s.Targets ?? [];
   const listed = targets.map((t) => (t.Tested === "LISTED" ? `${t.Label} (untested)` : t.Label));
   if (s.TargetScope === "ALL_OF_BASE") {
-    const base = s.BasedOn?.[0]?.SoftwareId.split(".")[2] ?? "base driver";
-    const all = `All ${base === "opentabletdriver" ? "OTD" : base}-supported tablets`;
-    return listed.length ? `${listed.join(", ")}; ${all.toLowerCase()}` : all;
+    const bases = (s.BasedOn ?? []).map((b) => b.SoftwareId);
+    // A fork of a fork (OpenTabletArtist -> OTD) still names the driver.
+    const base = bases.find((id) => id in BASE_DRIVER_SHORT_NAMES) ?? bases[0];
+    const short = base ? BASE_DRIVER_SHORT_NAMES[base] ?? base.split(".")[2] : "base driver";
+    const all = `All ${short}-supported tablets`;
+    return listed.length ? `${listed.join(", ")}; ${all.charAt(0).toLowerCase()}${all.slice(1)}` : all;
   }
   return listed.join(", ");
 }
