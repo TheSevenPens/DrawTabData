@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
-  isBuiltOnExistingDriver, parseSoftwareEntityId, publisherSlug, softwareBuiltOn, softwareForTablet,
+  isBuiltOnExistingDriver, parseSoftwareEntityId, softwareCategoriesLabel, softwarePricingLabel, publisherSlug, softwareBuiltOn, softwareForTablet,
   softwarePlatformsLabel, softwareTargetsLabel, softwareLicenseLabel,
 } from "./software-helpers.js";
 
@@ -20,10 +20,12 @@ describe("software helpers", () => {
   });
 
   it("treats front-ends, forks, ports and patches as built on a driver, not data reuse", () => {
-    expect(isBuiltOnExistingDriver({ BasedOn: [{ SoftwareId: OTD, Relationship: "FRONTEND" }] })).toBe(true);
-    expect(isBuiltOnExistingDriver({ BasedOn: [{ SoftwareId: OTD, Relationship: "PORT" }] })).toBe(true);
-    expect(isBuiltOnExistingDriver({ BasedOn: [{ SoftwareId: OTD, Relationship: "DATA" }] })).toBe(false);
-    expect(isBuiltOnExistingDriver({})).toBe(false);
+    expect(isBuiltOnExistingDriver({ Kind: "DRIVER", BasedOn: [{ SoftwareId: OTD, Relationship: "FRONTEND" }] })).toBe(true);
+    expect(isBuiltOnExistingDriver({ Kind: "DRIVER", BasedOn: [{ SoftwareId: OTD, Relationship: "PORT" }] })).toBe(true);
+    expect(isBuiltOnExistingDriver({ Kind: "DRIVER", BasedOn: [{ SoftwareId: OTD, Relationship: "DATA" }] })).toBe(false);
+    expect(isBuiltOnExistingDriver({ Kind: "DRIVER" })).toBe(false);
+    // An app that is a white-label of another app isn't a driver at all.
+    expect(isBuiltOnExistingDriver({ Kind: "APP", BasedOn: [{ SoftwareId: OTD, Relationship: "WHITE_LABEL" }] })).toBe(false);
   });
 
   it("finds projects built on a project and projects that target a tablet", () => {
@@ -51,5 +53,14 @@ describe("software helpers", () => {
       BasedOn: [{ SoftwareId: "thesevenpens.software.opentabletartist", Relationship: "FORK" }, { SoftwareId: OTD, Relationship: "FORK" }],
       Targets: [{ Label: "RTM-500" }],
     })).toBe("RTM-500; all OTD-supported tablets");
+  });
+});
+
+describe("app labels", () => {
+  it("labels categories with the docs headings and pricing in words", () => {
+    expect(softwareCategoriesLabel({ Categories: ["PAINTING_2D", "MODELING_3D"] })).toBe("Creative 2D, 3D");
+    expect(softwareCategoriesLabel({})).toBe("");
+    expect(softwarePricingLabel("ONE_TIME")).toBe("One-time purchase");
+    expect(softwarePricingLabel(undefined)).toBe("");
   });
 });

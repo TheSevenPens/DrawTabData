@@ -1,16 +1,17 @@
 import type { Software } from "../schemas.js";
 import {
   SOFTWARE_KINDS, SOFTWARE_ORIGINS, SOFTWARE_STATUSES, SOFTWARE_TARGET_SCOPES, SOFTWARE_AI_ASSISTANCE,
+  SOFTWARE_PRICING,
 } from "../schemas.js";
 import type { FieldDisplayDef, Step } from "@thesevenpens/queriton";
 import {
   softwareKindLabel, softwarePlatformsLabel, softwareLicenseLabel, softwareTargetsLabel,
-  SOFTWARE_RELATIONSHIP_LABELS,
+  softwareCategoriesLabel, softwarePricingLabel, SOFTWARE_RELATIONSHIP_LABELS,
 } from "../software/software-helpers.js";
 
 export type { Software } from "../schemas.js";
 
-export const SOFTWARE_FIELD_GROUPS = ["Software", "Driver", "Links"];
+export const SOFTWARE_FIELD_GROUPS = ["Software", "App", "Driver", "Links"];
 
 const title = (s: string) => s.charAt(0) + s.slice(1).toLowerCase().replace(/_/g, " ");
 
@@ -50,7 +51,18 @@ export const SOFTWARE_FIELDS: FieldDisplayDef<Software>[] = [
   },
   { key: "LastReviewed", label: "Last Reviewed", getValue: (s) => s.LastReviewed ?? "", type: "string", group: "Software" },
   { key: "Notes", label: "Notes", getValue: (s) => s.Notes ?? "", type: "string", group: "Software" },
-  // Driver
+  // App
+  // Stored codes joined ("PAINTING_2D, VECTOR"), like Platforms.
+  {
+    key: "Categories", label: "Categories", getValue: (s) => (s.Categories ?? []).join(", "),
+    getDisplayValue: (s) => softwareCategoriesLabel(s), type: "string", group: "App",
+  },
+  {
+    key: "Pricing", label: "Pricing", getValue: (s) => s.Pricing ?? "", getDisplayValue: (s) => softwarePricingLabel(s.Pricing),
+    type: "enum", enumValues: [...SOFTWARE_PRICING], group: "App",
+  },
+  { key: "PricingNote", label: "Pricing Note", getValue: (s) => s.PricingNote ?? "", type: "string", group: "App" },
+  // Driver (also used by utilities that target specific tablets)
   {
     key: "BasedOn", label: "Based On", getValue: (s) => (s.BasedOn ?? []).map((b) => b.SoftwareId).join(", "),
     getDisplayValue: (s) => (s.BasedOn ?? [])
@@ -89,4 +101,12 @@ export const SOFTWARE_DEFAULT_COLUMNS = [
 export const SOFTWARE_DEFAULT_VIEW: Step[] = [
   { kind: "select", fields: [...SOFTWARE_DEFAULT_COLUMNS] },
   { kind: "sort", field: "FirstReleaseDate", direction: "desc" },
+];
+
+/** The Explorer's apps tab: what the docs' list-of-apps page showed. */
+export const APP_DEFAULT_COLUMNS = ["Name", "Publisher", "Categories", "Platforms", "Pricing", "Status"];
+
+export const APP_DEFAULT_VIEW: Step[] = [
+  { kind: "select", fields: [...APP_DEFAULT_COLUMNS] },
+  { kind: "sort", field: "Name", direction: "asc" },
 ];

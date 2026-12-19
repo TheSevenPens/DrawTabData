@@ -2,11 +2,11 @@
 
 `data/software/software.json` holds one record per software **product** that
 matters to tablet users: community tablet drivers, front-ends for existing
-drivers, driver patches, and (later) drawing apps and utilities. It replaces
-the hand-kept list on the docs page
-[Community tablet drivers](https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers);
-that page keeps Seven's notes and opinions and shows a table generated from
-this file.
+drivers, driver patches, drawing and note-taking apps, and tablet utilities. It
+replaces the hand-kept lists on the docs pages
+[Community tablet drivers](https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers)
+and [List of apps](https://docs.sevenpens.com/drawtab/apps/list-of-apps);
+those pages keep Seven's notes and link to the Explorer's software lists.
 
 Software is not the same as `Driver`. A `Driver` record is one vendor driver
 **release** (`wacom.driver.6.4.8-1_windows`); a Software record is a product
@@ -23,7 +23,8 @@ like every other EntityId, so `/entity/<id>` in the Explorer resolves it.
   three different projects called "nib" stay apart: `modfox.software.nibforwacom`,
   `jayminwest.software.nib`, `alvaldes.software.nib`.
 - When a tablet brand publishes the software, use its brand code
-  (`wacom.software.wacomcenter`).
+  (`wacom.software.wacomcanvas`). Otherwise use the company with punctuation
+  dropped (`adobe.software.photoshop`, `celsys.software.clipstudiopaint`).
 - The slug is the product name, lowercase letters and digits.
 
 ## Fields
@@ -35,12 +36,14 @@ like every other EntityId, so `/entity/<id>` in the Explorer resolves it.
 | `Origin` | `COMMUNITY`, `VENDOR` (a tablet brand's own), `COMMERCIAL`. |
 | `Platforms` | `WINDOWS`, `MACOS`, `LINUX`, `ANDROID`, `IOS`, `IPADOS`, `CHROMEOS`, `WEB`. Detail the list can't hold ("macOS 15+, Apple silicon") goes in `PlatformNotes`. |
 | `FirstReleaseDate` | `YYYY`, `YYYY-MM` or `YYYY-MM-DD`: when the project first appeared publicly. |
+| `Categories` | `APP` / `UTILITY` only. Any of `PAINTING_2D`, `PIXEL_ART`, `SKETCHING`, `VECTOR`, `MODELING_3D`, `PHOTO_EDITING`, `PRESENTING`, `DIAGRAMMING`, `NOTE_TAKING`, `ANIMATION` (the docs list-of-apps headings). |
+| `Pricing`, `PricingNote` | `APP` / `UTILITY` only. `FREE`, `ONE_TIME`, `SUBSCRIPTION`, `FREEMIUM`; set only when known. Detail ("$15 on the Microsoft Store") goes in `PricingNote`. Store pages are `Links` of type `STORE`. |
 | `Status` | Optional: `ACTIVE`, `BETA`, `ALPHA`, `EXPERIMENTAL`, `ARCHIVED`, `DISCONTINUED`. Left out when unknown. |
 | `License`, `LicenseNote` | SPDX id (`MIT`, `GPL-3.0`) or `CUSTOM` (GitHub's NOASSERTION), `SOURCE_AVAILABLE`, `PROPRIETARY`, `UNSPECIFIED`. |
 | `RepoURL`, `HomepageURL`, `Links` | `Links` has the same shape as tablet `Model.Links`. |
-| `BasedOn` | Driver kinds only. `{ SoftwareId, Relationship }`, Relationship one of `FRONTEND`, `FORK`, `PORT`, `PATCH`, `DATA`, `REFERENCE`, `WHITE_LABEL`. The first five that aren't DATA/REFERENCE mean "built on an existing driver" (`isBuiltOnExistingDriver`). |
+| `BasedOn` | `{ SoftwareId, Relationship }`, Relationship one of `FRONTEND`, `FORK`, `PORT`, `PATCH`, `DATA`, `REFERENCE`, `WHITE_LABEL`. On a driver kind, FRONTEND, FORK, PORT, PATCH and WHITE_LABEL mean "built on an existing driver" (`isBuiltOnExistingDriver`). |
 | `RelationshipNote` | The wording BasedOn can't hold (credits, lineage of projects that have no record). |
-| `TargetScope` | Driver kinds only. `ALL_OF_BASE` (every tablet the BasedOn project supports), `BROAD`, `SPECIFIC`. |
+| `TargetScope` | Any kind (a utility for one tablet line uses it too). `ALL_OF_BASE` (every tablet the BasedOn project supports), `BROAD`, `SPECIFIC`. |
 | `Targets` | `{ TabletEntityId?, Label, Tested? }`. Set `TabletEntityId` when DrawTabData has the tablet, which puts the project on that tablet's Explorer page. `Tested`: `TESTED` by the maintainer, or only `LISTED`. |
 | `TargetNote` | Free text about targets. |
 | `TechStack` | List of languages and frameworks. |
@@ -56,7 +59,7 @@ like every other EntityId, so `/entity/<id>` in the Explorer resolves it.
 - EntityId shape, and the publisher segment against the GitHub owner;
 - `BasedOn` names an existing Software record, and not itself;
 - `Targets[].TabletEntityId` names an existing tablet;
-- `Kind` APP / UTILITY carry no driver-only fields; `SPECIFIC` needs Targets;
+- only `APP` / `UTILITY` carry `Categories` / `Pricing`; `SPECIFIC` needs Targets;
   `ALL_OF_BASE` needs BasedOn.
 
 ## Adding a project
