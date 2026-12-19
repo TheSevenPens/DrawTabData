@@ -1,0 +1,98 @@
+// Pure helpers over Software records: labels for the enums, the
+// "built on an existing driver" grouping, and the reverse lookups the
+// Explorer needs (which projects build on X, which target tablet Y).
+// See docs/SOFTWARE.md.
+
+import type { Software } from "../schemas.js";
+import { BUILT_ON_RELATIONSHIPS } from "../schemas.js";
+
+export const SOFTWARE_KIND_LABELS: Record<string, string> = {
+  DRIVER: "Driver",
+  DRIVER_FRONTEND: "Driver front-end",
+  DRIVER_PATCH: "Driver patch",
+  APP: "App",
+  UTILITY: "Utility",
+};
+
+export const SOFTWARE_PLATFORM_LABELS: Record<string, string> = {
+  WINDOWS: "Windows",
+  MACOS: "macOS",
+  LINUX: "Linux",
+  ANDROID: "Android",
+  IOS: "iOS",
+  IPADOS: "iPadOS",
+  CHROMEOS: "ChromeOS",
+  WEB: "Web",
+};
+
+export const SOFTWARE_RELATIONSHIP_LABELS: Record<string, string> = {
+  FRONTEND: "Front-end for",
+  FORK: "Fork of",
+  PORT: "Port of",
+  PATCH: "Patch for",
+  DATA: "Uses data from",
+  REFERENCE: "Uses as reference",
+  WHITE_LABEL: "White-label of",
+};
+
+export const SOFTWARE_LICENSE_LABELS: Record<string, string> = {
+  CUSTOM: "Custom / non-standard",
+  SOURCE_AVAILABLE: "Source-available",
+  PROPRIETARY: "Proprietary",
+  UNSPECIFIED: "Not specified",
+};
+
+export function softwareKindLabel(kind: string): string {
+  return SOFTWARE_KIND_LABELS[kind] ?? kind;
+}
+
+export function softwarePlatformsLabel(s: Pick<Software, "Platforms">): string {
+  return s.Platforms.map((p) => SOFTWARE_PLATFORM_LABELS[p] ?? p).join(", ");
+}
+
+export function softwareLicenseLabel(license: string | undefined): string {
+  if (!license) return "";
+  return SOFTWARE_LICENSE_LABELS[license] ?? license;
+}
+
+/** True when the project builds on an existing driver (front-end, fork,
+ * port, patch) rather than being a new driver of its own. */
+export function isBuiltOnExistingDriver(s: Pick<Software, "BasedOn">): boolean {
+  return (s.BasedOn ?? []).some((b) => BUILT_ON_RELATIONSHIPS.includes(b.Relationship));
+}
+
+/** Software records that list `softwareId` in their BasedOn. */
+export function softwareBuiltOn<T extends Pick<Software, "BasedOn">>(all: readonly T[], softwareId: string): T[] {
+  return all.filter((s) => (s.BasedOn ?? []).some((b) => b.SoftwareId === softwareId));
+}
+
+/** Software records that name the tablet in Targets. */
+export function softwareForTablet<T extends Pick<Software, "Targets">>(all: readonly T[], tabletEntityId: string): T[] {
+  return all.filter((s) => (s.Targets ?? []).some((t) => t.TabletEntityId === tabletEntityId));
+}
+
+/** The publisher segment an EntityId should start with: lowercase letters
+ * and digits of the Publisher (spaces, dashes and dots dropped). */
+export function publisherSlug(publisher: string): string {
+  return publisher.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, "");
+}
+
+/** `<publisher>.software.<slug>` parts, or null when the id isn't one. */
+export function parseSoftwareEntityId(entityId: string): { publisher: string; slug: string } | null {
+  const parts = entityId.split(".");
+  if (parts.length !== 3 || parts[1] !== "software" || !parts[0] || !parts[2]) return null;
+  return { publisher: parts[0], slug: parts[2] };
+}
+
+/** Targets as one display string: "Intuos Pro Small (PTH-451)", untested
+ * ones marked. */
+export function softwareTargetsLabel(s: Pick<Software, "TargetScope" | "Targets" | "BasedOn">): string {
+  const targets = s.Targets ?? [];
+  const listed = targets.map((t) => (t.Tested === "LISTED" ? `${t.Label} (untested)` : t.Label));
+  if (s.TargetScope === "ALL_OF_BASE") {
+    const base = s.BasedOn?.[0]?.SoftwareId.split(".")[2] ?? "base driver";
+    const all = `All ${base === "opentabletdriver" ? "OTD" : base}-supported tablets`;
+    return listed.length ? `${listed.join(", ")}; ${all.toLowerCase()}` : all;
+  }
+  return listed.join(", ");
+}

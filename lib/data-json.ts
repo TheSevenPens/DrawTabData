@@ -45,6 +45,7 @@ export const MANAGED_DATA_DIRS = [
   "recommendations",
   "prices",
   "reference",
+  "software",
 ] as const;
 
 /** Canonical text for a value. */

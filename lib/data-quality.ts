@@ -19,7 +19,9 @@ import {
   PriceSchema,
   InventoryPenSchema,
   InventoryTabletSchema,
+  SoftwareSchema,
 } from "./schemas.js";
+import { publisherSlug } from "./software/software-helpers.js";
 import { BRANDS } from "./loader-shared.js";
 import { deriveSessionEntityId, sessionEntityId } from "./pressure/session-id.js";
 import { findEncodingDamage, describeEncodingDamage } from "./encoding-damage.js";
@@ -377,6 +379,73 @@ function runEntityChecks(dataDir: string, spec: EntityCheckSpec): Issue[] {
   return issues;
 }
 
+// --- Software (single file, data/software/software.json) ---
+//
+// EntityId is `<publisher>.software.<slug>`, all lowercase letters, digits,
+// `_` and `-` in the slug. For a GitHub project the publisher segment is the
+// repo owner (lowercased, punctuation dropped), so two projects with the
+// same name ("nib") stay apart. BasedOn and Targets must resolve.
+
+const SOFTWARE_ID = /^[a-z0-9]+\.software\.[a-z0-9][a-z0-9_-]*$/;
+
+function checkSoftwareRecord(r: RawRecord, file: string): Issue[] {
+  const issues: Issue[] = [];
+  const entityId = getString(r, "EntityId") ?? "";
+  if (!SOFTWARE_ID.test(entityId)) {
+    issues.push({ file, entityId, field: "EntityId", issue: "is not <publisher>.software.<slug>", value: entityId });
+    return issues;
+  }
+  const repo = getString(r, "RepoURL");
+  const owner = repo ? githubOwner(repo) : null;
+  if (owner !== null) {
+    const expected = publisherSlug(owner);
+    if (entityId.split(".")[0] !== expected) {
+      issues.push({
+        file, entityId, field: "EntityId", issue: "publisher segment does not match the GitHub owner",
+        value: `got "${entityId.split(".")[0]}", expected "${expected}"`,
+      });
+    }
+  }
+  for (const field of ["RepoURL", "HomepageURL"]) {
+    const url = getString(r, field);
+    if (url && !/^https:\/\/\S+$/.test(url)) {
+      issues.push({ file, entityId, field, issue: "is not an https URL", value: url });
+    }
+  }
+  return issues;
+}
+
+/** The owner of a github.com repository URL, or null for any other URL. */
+export function githubOwner(url: string): string | null {
+  let parsed: URL;
+  try { parsed = new URL(url); } catch { return null; }
+  if (parsed.hostname !== "github.com") return null;
+  const owner = parsed.pathname.split("/").filter(Boolean)[0];
+  return owner ?? null;
+}
+
+function runSoftwareCrossChecks(dataDir: string, tabletEntityIds: ReadonlySet<string>): Issue[] {
+  const issues: Issue[] = [];
+  const records = readAllInDir(dataDir, "software", "Software");
+  const ids = new Set(records.map(({ record }) => getString(record, "EntityId") ?? ""));
+  for (const { file, record } of records) {
+    const entityId = getString(record, "EntityId") ?? "UNKNOWN";
+    for (const b of (record.BasedOn as { SoftwareId?: string }[] | undefined) ?? []) {
+      if (b.SoftwareId === entityId) {
+        issues.push({ file, entityId, field: "BasedOn", issue: "refers to itself", value: b.SoftwareId });
+      } else if (b.SoftwareId && !ids.has(b.SoftwareId)) {
+        issues.push({ file, entityId, field: "BasedOn", issue: "references unknown Software", value: b.SoftwareId });
+      }
+    }
+    for (const t of (record.Targets as { TabletEntityId?: string }[] | undefined) ?? []) {
+      if (t.TabletEntityId && !tabletEntityIds.has(t.TabletEntityId)) {
+        issues.push({ file, entityId, field: "Targets", issue: "references unknown Tablet", value: t.TabletEntityId });
+      }
+    }
+  }
+  return issues;
+}
+
 // --- Brands (single-file, no brand partitioning) ---
 
 function runBrandsChecks(dataDir: string): Issue[] {
@@ -728,6 +797,8 @@ function runCrossEntityChecks(dataDir: string): Issue[] {
     }
   }
 
+  issues.push(...runSoftwareCrossChecks(dataDir, new Set(tabletModelByEntityId.keys())));
+
   // Recommendations and prices -> the tablet or pen they are about. Brand
   // restates the EntityId's first segment, so it must agree.
   const deviceIds = new Set<string>([...tabletModelByEntityId.keys(), ...penEntityIds]);
@@ -1035,6 +1106,14 @@ export function runDataQuality(dataDir: string): Issue[] {
       rootKey: "PressureResponse",
       schema: PressureResponseSchema,
       perRecordChecks: [checkSessionEntityId],
+      dedupe: true,
+    }),
+    ...runEntityChecks(dataDir, {
+      dirName: "software",
+      fileSuffix: "software.json",
+      rootKey: "Software",
+      schema: SoftwareSchema,
+      perRecordChecks: [checkSoftwareRecord],
       dedupe: true,
     }),
     ...runBrandsChecks(dataDir),

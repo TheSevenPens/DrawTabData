@@ -11,7 +11,8 @@ Unified JSON datasets and TypeScript libraries for drawing tablets, pens, driver
 | Pens | `data/pens/<BRAND>-pens.json` |
 | Pen Families / Tablet Families | `data/pen-families/`, `data/tablet-families/` |
 | Pen Compatibility | `data/pen-compat/<BRAND>-pen-compat.json` |
-| Drivers | `data/drivers/<BRAND>-drivers.json` |
+| Drivers (vendor driver releases) | `data/drivers/<BRAND>-drivers.json` |
+| Software (community drivers, driver front-ends, apps) | `data/software/software.json` |
 | Pressure Response / Pressure Range | `data/pressure-response/`, `data/pressure-range/` |
 | Inventory | `data/inventory/<user>-{pens,tablets}.json` |
 | Recommendations (ratings, notes, lists) | `data/recommendations/<publisher>-{ratings,notes,lists}.json` |
@@ -250,6 +251,7 @@ See `docs/DATALAYOUT.txt`.
 - [Data Layout](docs/DATALAYOUT.txt) — JSON file organization
 - [Recommendations](docs/RECOMMENDATIONS.md) — dated ratings, notes and lists
 - [Prices](docs/PRICES.md) — dated price observations and how to import them
+- [Software](docs/SOFTWARE.md) — community drivers, driver front-ends and apps
 - [Decisions](docs/DECISIONS.txt) — design decision log
 - [Futures](docs/FUTURES.txt) — roadmap
 

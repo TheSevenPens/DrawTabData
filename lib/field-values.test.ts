@@ -20,6 +20,7 @@ import { PRESSURE_RESPONSE_FIELDS } from "./entities/pressure-response-fields.js
 import { PRESSURE_RANGE_FIELDS } from "./entities/pressure-range-fields.js";
 import { INVENTORY_PEN_FIELDS } from "./entities/inventory-pen-fields.js";
 import { INVENTORY_TABLET_FIELDS } from "./entities/inventory-tablet-fields.js";
+import { SOFTWARE_FIELDS } from "./entities/software-fields.js";
 
 const dataDir = path.resolve(path.dirname(url.fileURLToPath(import.meta.url)), "..", "data");
 
@@ -40,6 +41,7 @@ const COLLECTIONS: [string, readonly unknown[]][] = [
   ["PressureRange", PRESSURE_RANGE_FIELDS],
   ["InventoryPens", INVENTORY_PEN_FIELDS],
   ["InventoryTablets", INVENTORY_TABLET_FIELDS],
+  ["Software", SOFTWARE_FIELDS],
 ];
 
 describe("enum fields: getValue returns one of the field's own enumValues", () => {
