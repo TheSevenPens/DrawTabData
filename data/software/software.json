@@ -617,6 +617,200 @@
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "EntityId": "kuuuube.software.kuuubetd",
+      "Name": "KuuubeTD",
+      "Publisher": "Kuuuube",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "PlatformNotes": "Windows only: it outputs through vmulti. The FAQ says swapping that one module would let it run elsewhere.",
+      "FirstReleaseDate": "2022-11",
+      "License": "GPL-3.0",
+      "RepoURL": "https://github.com/Kuuuube/KuuubeTD",
+      "RelationshipNote": "OTD relationship: No. Its own parsers for the Wacom II, II-S, IV, IVe and V serial protocols; output goes through the vmulti virtual HID driver.",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.xd0405r",
+          "Label": "Wacom XD-0405-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.xd0608r",
+          "Label": "Wacom XD-0608-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.xd0912r",
+          "Label": "Wacom XD-0912-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.xd1212r",
+          "Label": "Wacom XD-1212-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.xd1218r",
+          "Label": "Wacom XD-1218-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.gd0405r",
+          "Label": "Wacom GD-0405-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.gd0608r",
+          "Label": "Wacom GD-0608-R",
+          "Tested": "TESTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.gd0912r",
+          "Label": "Wacom GD-0912-R",
+          "Tested": "LISTED"
+        },
+        {
+          "Label": "Wacom GD-1212-R",
+          "Tested": "LISTED"
+        },
+        {
+          "Label": "Wacom GD-1218-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.ud0608r",
+          "Label": "Wacom UD-0608-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.ud1212r",
+          "Label": "Wacom UD-1212-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.ud1218r",
+          "Label": "Wacom UD-1218-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.ud1825r",
+          "Label": "Wacom UD-1825-R",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.kt0405r",
+          "Label": "Wacom KT-0405-R",
+          "Tested": "TESTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd510c",
+          "Label": "Wacom SD-510C",
+          "Tested": "TESTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd420e",
+          "Label": "Wacom SD-420E",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd421e",
+          "Label": "Wacom SD-421E",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd422e",
+          "Label": "Wacom SD-422E",
+          "Tested": "TESTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd320e",
+          "Label": "Wacom SD-320E",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd321e",
+          "Label": "Wacom SD-321E",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd322e",
+          "Label": "Wacom SD-322E",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd310e",
+          "Label": "Wacom SD-310E",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd311e",
+          "Label": "Wacom SD-311E",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd312e",
+          "Label": "Wacom SD-312E",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd210l",
+          "Label": "Wacom SD-210L",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd013a",
+          "Label": "Wacom SD-013A",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.sd013l",
+          "Label": "Wacom SD-013L",
+          "Tested": "LISTED"
+        }
+      ],
+      "TargetNote": "Old serial-port Wacom tablets (Wacom II, II-S, IV, IVe and V ROMs). Needs a serial port or serial-to-USB adapter.",
+      "TechStack": [
+        "Python",
+        "pyserial",
+        "pywinusb",
+        "vmulti"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Driver for old serial Wacom tablets that no longer have official support. Windows Ink pressure, eraser and barrel button, plus custom tablet and monitor area mapping.",
+      "_id": "3b852f7d-4184-41da-8deb-47254fc9d447",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "kuuuube.software.ptkledsandbox",
+      "Name": "PTK-led-sandbox",
+      "Publisher": "Kuuuube",
+      "Kind": "UTILITY",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS",
+        "LINUX"
+      ],
+      "PlatformNotes": "Command-line app; .NET 6 builds for win-x64 and linux-x64.",
+      "FirstReleaseDate": "2022-04",
+      "License": "UNSPECIFIED",
+      "LicenseNote": "The repo has no license file.",
+      "RepoURL": "https://github.com/Kuuuube/PTK-led-sandbox",
+      "TechStack": [
+        "C#",
+        ".NET 6"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "Notes": "Converts 16-colour 64 x 128 BMP images and animations into init strings for the OLED button displays on the Wacom Intuos4 (PTK-540WL, PTK-640, PTK-840, PTK-1240). It can write ready-made OpenTabletDriver configs for those tablets, or raw inits for any driver via InitSender.",
+      "_id": "b68c2fc6-01ba-4cc1-a77b-5b67fd92835f",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "laxmikanta415.software.laxpen",
       "Name": "Lax Pen",
       "Publisher": "laxmikanta415",
