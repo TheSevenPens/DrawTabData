@@ -48,7 +48,9 @@ import { PRESSURE_RESPONSE_FIELDS } from "./entities/pressure-response-fields.js
 import { PRESSURE_RANGE_FIELDS } from "./entities/pressure-range-fields.js";
 import { RATING_FIELDS, RECOMMENDATION_NOTE_FIELDS, RECOMMENDATION_LIST_FIELDS } from "./entities/recommendation-fields.js";
 import { PRICE_FIELDS } from "./entities/price-fields.js";
-import type { Rating, RecommendationNote, RecommendationList, Price } from "./schemas.js";
+import { SOFTWARE_FIELDS } from "./entities/software-fields.js";
+import type { Rating, RecommendationNote, RecommendationList, Price, Software } from "./schemas.js";
+import { softwareBuiltOn, softwareForTablet } from "./software/software-helpers.js";
 import { INVENTORY_PEN_FIELDS, type InventoryPen } from "./entities/inventory-pen-fields.js";
 import { INVENTORY_TABLET_FIELDS, inventoryModelValues, type InventoryTablet } from "./entities/inventory-tablet-fields.js";
 import { sessionEntityId } from "./pressure/session-id.js";
@@ -283,6 +285,13 @@ export class DrawTabDataSet extends DataSet {
     const ratingsLoader = recLoader<Rating>("ratings", "Ratings");
     const notesLoader = recLoader<RecommendationNote>("notes", "Notes");
     const listsLoader = recLoader<RecommendationList>("lists", "Lists");
+    // Community drivers, driver front-ends and apps: one file, no brand
+    // sharding (publishers aren't tablet brands). See docs/SOFTWARE.md.
+    const softwareLoader = loaderFor<Software>({
+      shards: ["software"],
+      filePath: (s) => `software/${s}.json`,
+      rootKey: "Software",
+    });
     const pricesLoader = loaderFor<Price>({
       shards: BRANDS,
       filePath: (s) => `prices/${s}-prices.json`,
@@ -449,6 +458,7 @@ export class DrawTabDataSet extends DataSet {
     this.registerCollection<RecommendationNote>("RecommendationNotes", () => notesLoader.load(), RECOMMENDATION_NOTE_FIELDS as AnyFieldDef[]);
     this.registerCollection<RecommendationList>("RecommendationLists", () => listsLoader.load(), RECOMMENDATION_LIST_FIELDS as AnyFieldDef[]);
     this.registerCollection<Price>("Prices", () => rawPrices(), PRICE_FIELDS as AnyFieldDef[]);
+    this.registerCollection<Software>("Software", () => softwareLoader.load(), SOFTWARE_FIELDS as AnyFieldDef[]);
 
     // Inventory: user-sharded, not brand-sharded. The userId is required
     // at *load* time, not at construction — a DataSet without a userId
@@ -568,6 +578,9 @@ export class DrawTabDataSet extends DataSet {
   get RecommendationNotes(): Query<RecommendationNote> { return this.get<RecommendationNote>("RecommendationNotes"); }
   get RecommendationLists(): Query<RecommendationList> { return this.get<RecommendationList>("RecommendationLists"); }
   get Prices(): Query<Price> { return this.get<Price>("Prices"); }
+  /** Community drivers, driver front-ends and apps (products, not driver
+   * releases — those are Drivers). */
+  get Software(): Query<Software> { return this.get<Software>("Software"); }
   /** Per-user inventory. Requires `userId` on the DataSource — accessing
    * the query throws on materialisation if none was supplied. */
   get InventoryPens(): Query<InventoryPenWithRels> { return this.get<InventoryPenWithRels>("InventoryPens"); }
@@ -580,6 +593,16 @@ export class DrawTabDataSet extends DataSet {
   // These are the underlying mechanism the record-method form delegates to.
   // They accept the raw record type but return wrapped records (the dataset
   // caches wrapped records, so the filter results are already augmented).
+
+  /** Software that names this tablet in its Targets. */
+  async getSoftwareForTablet(tabletEntityId: string): Promise<Software[]> {
+    return softwareForTablet(await this.Software.toArray(), tabletEntityId);
+  }
+
+  /** Software whose BasedOn lists this software (front-ends, forks, ...). */
+  async getSoftwareBuiltOn(softwareId: string): Promise<Software[]> {
+    return softwareBuiltOn(await this.Software.toArray(), softwareId);
+  }
 
   async getCompatiblePens(tablet: Tablet): Promise<PenWithRels[]> {
     // Brand on PenCompat is the pen's brand, not the tablet's. Model IDs

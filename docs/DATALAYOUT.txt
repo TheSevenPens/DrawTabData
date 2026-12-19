@@ -150,6 +150,8 @@ changes):
 			HUION-prices.json
 			WACOM-prices.json
 			... one per brand
+		/software
+			software.json              community drivers, front-ends, apps
 		/reference
 			defect-kinds.json
 			iso-paper-sizes.json
@@ -183,6 +185,7 @@ Each file wraps its records in a top-level key:
 - recommendation ratings: { "Ratings": [...] }
 - recommendation notes: { "Notes": [...] }
 - recommendation lists: { "Lists": [...] }
+- software: { "Software": [...] }
 - prices: { "Prices": [...] }
 - defect kinds: { "DefectKinds": [...] }
 - iso paper sizes: { "ISOPaperSizes": [...] }

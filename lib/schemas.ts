@@ -557,6 +557,121 @@ export const DriverSchema = v.pipe(v.strictObject({
   "a driver release date evidence label requires a YYYY-MM-DD date and source URL",
 ));
 
+// --- Software (community drivers, driver front-ends, apps) ---
+//
+// One record per software *product*, kept in data/software/software.json.
+// Not to be confused with Driver above, which is one vendor driver
+// *release*. EntityId is `<publisher>.software.<slug>`: the first segment is
+// the publisher (a GitHub owner, or a brand code when a tablet brand
+// publishes it), not a BrandEnum value. See docs/SOFTWARE.md.
+
+export const SOFTWARE_KINDS = ["DRIVER", "DRIVER_FRONTEND", "DRIVER_PATCH", "APP", "UTILITY"] as const;
+export const SoftwareKindEnum = v.picklist(SOFTWARE_KINDS);
+/** Kinds that sit in the tablet-driver stack and may carry BasedOn / Targets. */
+export const DRIVER_SOFTWARE_KINDS: readonly string[] = ["DRIVER", "DRIVER_FRONTEND", "DRIVER_PATCH"];
+
+export const SOFTWARE_ORIGINS = ["COMMUNITY", "VENDOR", "COMMERCIAL"] as const;
+export const SoftwareOriginEnum = v.picklist(SOFTWARE_ORIGINS);
+
+export const SOFTWARE_PLATFORMS = ["WINDOWS", "MACOS", "LINUX", "ANDROID", "IOS", "IPADOS", "CHROMEOS", "WEB"] as const;
+export const SoftwarePlatformEnum = v.picklist(SOFTWARE_PLATFORMS);
+
+export const SOFTWARE_STATUSES = ["ACTIVE", "BETA", "ALPHA", "EXPERIMENTAL", "ARCHIVED", "DISCONTINUED"] as const;
+export const SoftwareStatusEnum = v.picklist(SOFTWARE_STATUSES);
+
+// How a project relates to the one it builds on:
+//   FRONTEND    UI over the other project's running driver/daemon
+//   FORK        forked or modified copy of its code
+//   PORT        the same code brought to another OS or architecture
+//   PATCH       extends the other driver in place (kernel module, HID-BPF)
+//   DATA        reuses its device configs or tablet data, not its runtime
+//   REFERENCE   used as a guide (parser, techniques), no shared runtime
+//   WHITE_LABEL the same product sold under another name
+export const SOFTWARE_RELATIONSHIPS = ["FRONTEND", "FORK", "PORT", "PATCH", "DATA", "REFERENCE", "WHITE_LABEL"] as const;
+export const SoftwareRelationshipEnum = v.picklist(SOFTWARE_RELATIONSHIPS);
+/** Relationships that mean "built on an existing driver" rather than a new one. */
+export const BUILT_ON_RELATIONSHIPS: readonly string[] = ["FRONTEND", "FORK", "PORT", "PATCH", "WHITE_LABEL"];
+
+// ALL_OF_BASE: every tablet the project it builds on supports (e.g. all OTD
+// tablets). BROAD: many tablets across brands, without a fixed list.
+// SPECIFIC: only the tablets in Targets.
+export const SOFTWARE_TARGET_SCOPES = ["ALL_OF_BASE", "BROAD", "SPECIFIC"] as const;
+export const SoftwareTargetScopeEnum = v.picklist(SOFTWARE_TARGET_SCOPES);
+
+export const SOFTWARE_AI_ASSISTANCE = ["DISCLOSED", "NOT_DISCLOSED"] as const;
+export const SoftwareAIAssistanceEnum = v.picklist(SOFTWARE_AI_ASSISTANCE);
+
+/** YYYY, YYYY-MM or YYYY-MM-DD. */
+const PartialDateString = v.pipe(
+  TrimmedString,
+  v.regex(/^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/, "expected YYYY, YYYY-MM or YYYY-MM-DD"),
+);
+
+export const SoftwareBasedOnSchema = v.strictObject({
+  SoftwareId: TrimmedString,
+  Relationship: SoftwareRelationshipEnum,
+});
+
+export const SoftwareTargetSchema = v.strictObject({
+  // Set when DrawTabData has the tablet; otherwise Label alone.
+  TabletEntityId: v.optional(TrimmedString),
+  Label: v.pipe(TrimmedString, v.nonEmpty()),
+  // TESTED: the maintainer says they tested it. LISTED: named as supported
+  // but not confirmed on hardware.
+  Tested: v.optional(v.picklist(["TESTED", "LISTED"])),
+});
+
+export const SoftwareSchema = v.pipe(v.strictObject({
+  EntityId: TrimmedString,
+  Name: v.pipe(TrimmedString, v.nonEmpty()),
+  Publisher: v.pipe(TrimmedString, v.nonEmpty()),
+  Kind: SoftwareKindEnum,
+  Origin: SoftwareOriginEnum,
+  Platforms: v.array(SoftwarePlatformEnum),
+  PlatformNotes: v.optional(TrimmedString),
+  FirstReleaseDate: v.optional(PartialDateString),
+  Status: v.optional(SoftwareStatusEnum),
+  // An SPDX id (MIT, GPL-3.0, ...) or CUSTOM / SOURCE_AVAILABLE /
+  // PROPRIETARY / UNSPECIFIED.
+  License: v.optional(TrimmedString),
+  LicenseNote: v.optional(TrimmedString),
+  RepoURL: v.optional(TrimmedString),
+  HomepageURL: v.optional(TrimmedString),
+  BasedOn: v.optional(v.array(SoftwareBasedOnSchema)),
+  // The detail BasedOn can't hold ("credits OTD device data and libwacom").
+  RelationshipNote: v.optional(TrimmedString),
+  TargetScope: v.optional(SoftwareTargetScopeEnum),
+  Targets: v.optional(v.array(SoftwareTargetSchema)),
+  TargetNote: v.optional(TrimmedString),
+  TechStack: v.optional(v.array(TrimmedString)),
+  AIAssistance: v.optional(SoftwareAIAssistanceEnum),
+  AIAssistanceNote: v.optional(TrimmedString),
+  Links: v.optional(v.array(LinkSchema)),
+  // URL of the docs page with Seven's notes on it (docs.sevenpens.com).
+  DocsPage: v.optional(TrimmedString),
+  LastReviewed: v.optional(DayString),
+  Notes: v.optional(TrimmedString),
+  _id: UuidString,
+  _CreateDate: IsoDateString,
+  _ModifiedDate: IsoDateString,
+}), v.rawCheck(({ dataset, addIssue }) => {
+  if (!dataset.typed) return;
+  const s = dataset.value;
+  if (!DRIVER_SOFTWARE_KINDS.includes(s.Kind)) {
+    for (const field of ["BasedOn", "TargetScope", "Targets", "TargetNote"] as const) {
+      if (s[field] !== undefined) addIssue({ message: `${field} is only for driver kinds (${s.Kind})` });
+    }
+  }
+  if (s.TargetScope === "SPECIFIC" && !s.Targets?.length) {
+    addIssue({ message: "TargetScope SPECIFIC needs at least one Targets entry" });
+  }
+  if (s.TargetScope === "ALL_OF_BASE" && !s.BasedOn?.length) {
+    addIssue({ message: "TargetScope ALL_OF_BASE needs a BasedOn project" });
+  }
+}));
+
+export const SoftwareFileSchema = v.strictObject({ Software: v.array(SoftwareSchema) });
+
 // --- Brand ---
 
 export const BrandSchema = v.strictObject({
@@ -959,6 +1074,9 @@ export type PenFamily = v.InferOutput<typeof PenFamilySchema>;
 export type TabletFamily = v.InferOutput<typeof TabletFamilySchema>;
 export type Driver = v.InferOutput<typeof DriverSchema>;
 export type Brand = v.InferOutput<typeof BrandSchema>;
+export type Software = v.InferOutput<typeof SoftwareSchema>;
+export type SoftwareBasedOn = v.InferOutput<typeof SoftwareBasedOnSchema>;
+export type SoftwareTarget = v.InferOutput<typeof SoftwareTargetSchema>;
 export type PenCompatGrouped = v.InferOutput<typeof PenCompatGroupedSchema>;
 export type PressureResponse = v.InferOutput<typeof PressureResponseSchema>;
 export type PressureRange = v.InferOutput<typeof PressureRangeSchema>;

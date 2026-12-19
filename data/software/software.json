@@ -1,0 +1,1366 @@
+{
+  "Software": [
+    {
+      "EntityId": "alvaldes.software.nib",
+      "Name": "nib",
+      "Publisher": "alvaldes",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "FirstReleaseDate": "2026-12",
+      "License": "MIT",
+      "RepoURL": "https://github.com/alvaldes/nib",
+      "BasedOn": [
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "DATA"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Partial (initialization & tablet data) - cites OTD's initialization approach and tablet data",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "Label": "LetSketch WP9620C"
+        }
+      ],
+      "TargetNote": "LetSketch WP9620C (6161:4D15)",
+      "TechStack": [
+        "Swift",
+        "SwiftUI",
+        "IOKit",
+        "CGEvent"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Menu bar app with pressure curve, express keys, and per-app profiles.",
+      "_id": "d14cf340-fb72-4aac-8397-67b95653d842",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "arnb7.software.veikks640linuxdriver",
+      "Name": "VEIKK S640 Linux Driver",
+      "Publisher": "arnb7",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "PlatformNotes": "Linux (X11 / Wayland)",
+      "FirstReleaseDate": "2026-11",
+      "License": "UNSPECIFIED",
+      "RepoURL": "https://github.com/arnb7/veikk-s640-linux",
+      "RelationshipNote": "OTD relationship: No - standalone userspace daemon",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "Label": "VEIKK S640"
+        }
+      ],
+      "TargetNote": "VEIKK S640",
+      "TechStack": [
+        "Python",
+        "GTK4",
+        "evdev"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Exposes separate pen and button devices for remapping, plus different motion scaling in hover vs. contact.",
+      "_id": "cbe2ccca-c68d-4b2f-90cc-9e7b9985054a",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "cadenburleson.software.wacomdriver",
+      "Name": "WacomDriver",
+      "Publisher": "Caden Burleson",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "PlatformNotes": "macOS (no kernel extension)",
+      "FirstReleaseDate": "2026-10",
+      "License": "GPL-2.0",
+      "RepoURL": "https://github.com/cadenburleson/wacom-driver",
+      "BasedOn": [
+        {
+          "SoftwareId": "linuxwacom.software.linuxwacom",
+          "Relationship": "REFERENCE"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: No - report layout based on Linux Wacom kernel source",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.ctl490",
+          "Label": "Wacom Intuos CTL-490",
+          "Tested": "TESTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.cth490",
+          "Label": "Wacom Intuos CTH-490",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.ctl690",
+          "Label": "Wacom Intuos CTL-690",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.cth690",
+          "Label": "Wacom Intuos CTH-690",
+          "Tested": "LISTED"
+        }
+      ],
+      "TargetNote": "Wacom 2015 Intuos models - CTL-490 tested by maintainer; CTH-490, CTL-690, and CTH-690 listed as untested",
+      "TechStack": [
+        "Swift"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Supports pen pressure and eraser; does not promise touch support.",
+      "_id": "9c30119c-0bc6-48b2-8ea3-9ff48733ce3b",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "caellian.software.huiondriver",
+      "Name": "huion_driver",
+      "Publisher": "Caellian",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "PlatformNotes": "Linux (X11 / Wayland)",
+      "FirstReleaseDate": "2026-05",
+      "License": "GPL-3.0",
+      "RepoURL": "https://github.com/Caellian/huion_driver",
+      "RelationshipNote": "OTD relationship: No - standalone userspace driver (raw HID in, virtual input out; no OTD runtime)",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "huion.tablet.gs1333",
+          "Label": "Huion Kamvas 13 Gen 3 (GS1333)",
+          "Tested": "TESTED"
+        }
+      ],
+      "TargetNote": "Huion Kamvas 13 Gen 3 (GS1333) marked tested (including two dials); most other entries in maintainer's table are untested",
+      "TechStack": [
+        "Rust",
+        "raw HID",
+        "virtual input"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Minimal FOSS userspace driver.",
+      "_id": "7c629500-0d27-4f55-869b-43d772b174ec",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "carlosrberto.software.wacomdriver",
+      "Name": "Wacom Driver",
+      "Publisher": "carlosrberto",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "FirstReleaseDate": "2026-11",
+      "License": "MIT",
+      "RepoURL": "https://github.com/carlosrberto/wacom-driver",
+      "RelationshipNote": "OTD relationship: No (further code ancestry not established)",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.ctl4100wl",
+          "Label": "Wacom Intuos Small Bluetooth (CTL-4100WL)"
+        }
+      ],
+      "TargetNote": "Wacom Intuos Small Bluetooth (CTL-4100WL)",
+      "TechStack": [
+        "Swift"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Standalone USB mouse substitute with pen-button scrolling and remappable keys; no pressure, tilt, or eraser.",
+      "_id": "f10cfc85-b868-41cf-bbf3-98c19f188f2c",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "cyzor.software.mocktab",
+      "Name": "MockTab",
+      "Publisher": "Cyzor",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "FirstReleaseDate": "2026-05",
+      "License": "GPL-3.0",
+      "RepoURL": "https://github.com/Cyzor/tablet-driver",
+      "BasedOn": [
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "DATA"
+        },
+        {
+          "SoftwareId": "linuxwacom.software.linuxwacom",
+          "Relationship": "DATA"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Partial (device data) - native driver, not the OTD daemon; credits OTD device data, Linux Wacom HID descriptors, and libwacom",
+      "TargetScope": "BROAD",
+      "Targets": [
+        {
+          "Label": "Legacy Wacom tablets"
+        },
+        {
+          "Label": "Selected Xencelabs models"
+        }
+      ],
+      "TargetNote": "Legacy Wacom tablets and selected Xencelabs models (check the repo's exact-model table)",
+      "TechStack": [
+        "Swift",
+        "IOKit",
+        "AppKit",
+        "TabletKit"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Per-app settings, legacy Wacom touch and hardware controls.",
+      "_id": "6b3ccb50-fa0c-4c0f-a5d1-3ab0b29f6053",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "denpaborisu.software.huionhs611hidbpf",
+      "Name": "Huion HS611 HID-BPF",
+      "Publisher": "DenpaBorisu",
+      "Kind": "DRIVER_PATCH",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "PlatformNotes": "Linux (KDE)",
+      "FirstReleaseDate": "2026-07",
+      "License": "CUSTOM",
+      "LicenseNote": "GitHub reports NOASSERTION",
+      "RepoURL": "https://github.com/DenpaBorisu/Driver_HS611",
+      "RelationshipNote": "OTD relationship: No - works with existing Linux HID drivers via HID-BPF rather than replacing the input engine",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "huion.tablet.hs611",
+          "Label": "Huion HS611"
+        }
+      ],
+      "TargetNote": "Huion HS611 (256c:006f)",
+      "TechStack": [
+        "C",
+        "HID-BPF (no kernel patch, no DKMS)"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Fixes pen button-3 eraser hijack and exposes the 10 frame buttons and touch strip in KDE System Settings.",
+      "_id": "9ce17c4f-99b6-413d-ade7-057c954bd4b8",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "digimend.software.digimend",
+      "Name": "DIGImend",
+      "Publisher": "DIGImend",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "HomepageURL": "https://digimend.github.io/",
+      "TargetScope": "BROAD",
+      "TargetNote": "Non-Wacom tablets (Huion, XP-Pen, UC-Logic based and others)",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Linux kernel drivers for non-Wacom tablets.",
+      "_id": "4f90ab09-d9c8-4b67-aa23-88701577337f",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "digitalgroceries.software.tabletappformac",
+      "Name": "Tablet App for Mac",
+      "Publisher": "DigitalGroceries",
+      "Kind": "DRIVER_FRONTEND",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "PlatformNotes": "macOS 15+, Apple silicon",
+      "FirstReleaseDate": "2026-10",
+      "License": "GPL-3.0",
+      "RepoURL": "https://github.com/DigitalGroceries/tablet-app-for-mac",
+      "BasedOn": [
+        {
+          "SoftwareId": "thesevenpens.software.opentabletartist",
+          "Relationship": "FORK"
+        },
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "FORK"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Yes (fork / packaged) - derived from OpenTabletArtist and OpenTabletDriver; packages its own OTD-based driver",
+      "TargetScope": "ALL_OF_BASE",
+      "TargetNote": "Wacom focus; inherits the broader OTD device list (note: Wacom hardware results and the inherited list are not the same thing)",
+      "TechStack": [
+        "C#"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Wacom-style settings, separate pen and eraser feel, and a radial menu.",
+      "_id": "7a0fa0d8-ba44-4fca-a486-d63a9180a139",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "eriksimonic.software.simplewacomdriver",
+      "Name": "simple-wacom-driver",
+      "Publisher": "Erik Simonič",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "FirstReleaseDate": "2026-10",
+      "License": "GPL-3.0",
+      "RepoURL": "https://github.com/eriksimonic/simple-wacom-driver",
+      "RelationshipNote": "OTD relationship: No - small standalone WinUSB tool",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.ctl6100wl",
+          "Label": "Wacom Intuos Medium Bluetooth (CTL-6100WL)"
+        }
+      ],
+      "TargetNote": "Wacom Intuos Medium Bluetooth (CTL-6100WL, wired only)",
+      "TechStack": [
+        "Rust",
+        "WinUSB",
+        "Windows Ink"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Supports Windows Ink pressure and per-app curves; no tilt, Bluetooth, or multi-monitor mapping.",
+      "_id": "553bc4f7-675e-4582-8f7d-799146410040",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "hawku.software.tabletdriver",
+      "Name": "TabletDriver",
+      "Publisher": "hawku",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "Status": "DISCONTINUED",
+      "RepoURL": "https://github.com/hawku/TabletDriver",
+      "TargetScope": "BROAD",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Older Windows community driver popular with osu! players; superseded by OpenTabletDriver.",
+      "_id": "c9e0d034-5899-4aa2-a270-c3200de99d96",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "infinition.software.opennib",
+      "Name": "OpenNib",
+      "Publisher": "infinition",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "FirstReleaseDate": "2026-12",
+      "License": "MIT",
+      "RepoURL": "https://github.com/infinition/OpenNib",
+      "RelationshipNote": "OTD relationship: No - independent implementation (separate project from modfox's Nib)",
+      "TargetScope": "BROAD",
+      "Targets": [
+        {
+          "Label": "Wacom Intuos5"
+        },
+        {
+          "Label": "Wacom Intuos Pro Gen 1"
+        }
+      ],
+      "TargetNote": "Legacy Wacom Intuos5 and Intuos Pro Gen 1 (USB and RF wireless; check the repo's hardware table for tested models)",
+      "TechStack": [
+        "Swift",
+        "SwiftUI",
+        "AppKit",
+        "IOKit",
+        "CoreGraphics",
+        "CGEvent"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Includes Touch Ring LEDs, wireless battery readout, per-app profiles, an 8-slice radial menu, and an optional Ghost Pen overlay.",
+      "_id": "a56f6875-05f4-457b-a156-1234c413ca57",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "ismaelfaro.software.aiopenwacomdriver",
+      "Name": "AI-Open_WacomDriver",
+      "Publisher": "Ismael Faro Sertage",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "FirstReleaseDate": "2026-11",
+      "License": "Apache-2.0",
+      "RepoURL": "https://github.com/ismaelfaro/AI-Open_WacomDriver",
+      "BasedOn": [
+        {
+          "SoftwareId": "linuxwacom.software.linuxwacom",
+          "Relationship": "REFERENCE"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: No - Linux Wacom report layout checked against captures; no OTD daemon",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.cth670",
+          "Label": "Wacom Bamboo CTH-670",
+          "Tested": "TESTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.ctl470",
+          "Label": "Wacom Bamboo CTL-470",
+          "Tested": "LISTED"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.cth470",
+          "Label": "Wacom Bamboo CTH-470",
+          "Tested": "LISTED"
+        }
+      ],
+      "TargetNote": "Wacom Bamboo (CTH-670 tested; CTL-470 and CTH-470 also targeted)",
+      "TechStack": [
+        "Swift",
+        "BambooKit",
+        "HID",
+        "CGEvent"
+      ],
+      "AIAssistance": "DISCLOSED",
+      "AIAssistanceNote": "Claude - credited in public commits and repo name",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Userspace driver supporting pressure, touch gestures, and four hardware keys.",
+      "_id": "cff6e840-1bd8-4dbd-9c24-2e6fe7ff5d28",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "itsjaspermilan.software.tabletdriver",
+      "Name": "TabletDriver",
+      "Publisher": "itsjaspermilan",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "FirstReleaseDate": "2026-09",
+      "License": "UNSPECIFIED",
+      "RepoURL": "https://github.com/itsjaspermilan/TabletDriver",
+      "BasedOn": [
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "DATA"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Partial (ported data & techniques) - native Swift runtime that explicitly ports OTD device IDs, report layouts, and macOS pressure-event techniques",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "xppen.tablet.decomini7v2",
+          "Label": "XP-Pen Deco mini7 V2"
+        }
+      ],
+      "TargetNote": "XP-Pen Deco mini7 V2",
+      "TechStack": [
+        "Swift",
+        "SwiftUI",
+        "HID",
+        "CGEvent"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Can map active area to the frontmost app window and customize buttons per app.",
+      "_id": "35052fb8-3d1f-499a-ad60-97da96db22ca",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "jayminwest.software.nib",
+      "Name": "nib",
+      "Publisher": "jayminwest",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "FirstReleaseDate": "2026-12",
+      "License": "MIT",
+      "RepoURL": "https://github.com/jayminwest/nib",
+      "RelationshipNote": "OTD relationship: No",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "Label": "XP-Pen Artist 13.3 Pro V2"
+        }
+      ],
+      "TargetNote": "XP-Pen Artist 13.3 Pro V2",
+      "TechStack": [
+        "Rust"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Userspace replacement for vendor software, focused on keeping display mapping intact after reconnects.",
+      "_id": "e0ccb9c4-10c1-434b-8374-c7503f16f930",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "jdswe.software.trazo",
+      "Name": "Trazo",
+      "Publisher": "jdswe",
+      "Kind": "DRIVER_FRONTEND",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "PlatformNotes": "Linux (maintainer tested GNOME Wayland)",
+      "FirstReleaseDate": "2026-10",
+      "License": "MIT",
+      "RepoURL": "https://github.com/jdswe/trazo",
+      "BasedOn": [
+        {
+          "SoftwareId": "linuxwacom.software.linuxwacom",
+          "Relationship": "FRONTEND"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: No - uses the Linux wacom kernel driver with its own remapping helper and virtual input output",
+      "TargetScope": "ALL_OF_BASE",
+      "TargetNote": "Wacom tablets supported by the Linux wacom kernel driver",
+      "TechStack": [
+        "Python",
+        "GTK",
+        "uinput"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Includes per-app settings, tip feel, touch mode, a radial menu, and live pressure testing.",
+      "_id": "944b30ac-0db0-42bd-9798-a239ca18a8a4",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "kemuri.software.wdrive",
+      "Name": "wdrive",
+      "Publisher": "kemuri",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "FirstReleaseDate": "2026-10",
+      "License": "UNSPECIFIED",
+      "RepoURL": "https://github.com/kemuri/pen-driver",
+      "BasedOn": [
+        {
+          "SoftwareId": "linuxwacom.software.linuxwacom",
+          "Relationship": "REFERENCE"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: No - reads each device's HID descriptor directly with a Linux-inspired Wacom usage mapping",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.pth660",
+          "Label": "Wacom Intuos Pro Medium (PTH-660)",
+          "Tested": "TESTED"
+        },
+        {
+          "Label": "XP-Pen tablets",
+          "Tested": "LISTED"
+        }
+      ],
+      "TargetNote": "Wacom Intuos Pro Medium (PTH-660) tested by maintainer; XP-Pen listed but not hardware-verified there",
+      "TechStack": [
+        "Swift",
+        "SwiftUI",
+        "IOKit",
+        "CGEvent"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Minimal low-latency driver with a real-time input thread and a tap/click guard that prevents tiny drags on touchdown.",
+      "_id": "84d93e1e-7075-48b7-93bc-f48d1c1442b8",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "laxmikanta415.software.laxpen",
+      "Name": "Lax Pen",
+      "Publisher": "laxmikanta415",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "PlatformNotes": "macOS 13+ (Intel + Apple silicon)",
+      "FirstReleaseDate": "2026-11",
+      "License": "MIT",
+      "RepoURL": "https://github.com/laxmikanta415/lax-pen-xp-pen-mac-driver",
+      "RelationshipNote": "OTD relationship: No",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "xppen.tablet.deco01v2",
+          "Label": "XP-Pen Deco 01 V2"
+        }
+      ],
+      "TargetNote": "XP-Pen Deco 01 V2",
+      "TechStack": [
+        "Swift"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Includes light-touch pressure, smoothing, express keys, screen annotation/whiteboard tools, and a notebook with PDF export.",
+      "_id": "4abaccd4-1b95-44c9-8f6c-487d2cb30f10",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "linuxwacom.software.linuxwacom",
+      "Name": "Linux Wacom",
+      "Publisher": "Linux Wacom Project",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "HomepageURL": "https://linuxwacom.github.io/",
+      "TargetScope": "BROAD",
+      "TargetNote": "Wacom tablets",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "The Linux wacom kernel driver, X driver and libwacom.",
+      "_id": "919e379d-7d0c-4ee5-9461-4928f39539c2",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "modfox.software.nibforwacom",
+      "Name": "Nib for Wacom",
+      "Publisher": "modfox",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "FirstReleaseDate": "2026-07",
+      "License": "CUSTOM",
+      "LicenseNote": "GitHub reports NOASSERTION",
+      "RepoURL": "https://github.com/modfox/nib",
+      "RelationshipNote": "OTD relationship: No - independent clean-room driver built from documented hardware captures and protocol work; no OTD runtime",
+      "TargetScope": "BROAD",
+      "Targets": [
+        {
+          "Label": "Wacom pen displays"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.dth2420",
+          "Label": "Wacom Cintiq Pro 24 Touch (DTH-2420)",
+          "Tested": "TESTED"
+        }
+      ],
+      "TargetNote": "Wacom pen displays; reference hardware is Cintiq Pro 24 Touch (DTH-2420)",
+      "TechStack": [
+        "Swift",
+        "C",
+        "IOKit",
+        "CoreGraphics"
+      ],
+      "AIAssistance": "DISCLOSED",
+      "AIAssistanceNote": "Claude / Claude Code - disclosed in README",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Supports pressure, tilt, pen position calibration, and multi-touch.",
+      "_id": "e3a733a1-60d0-4b3b-9793-4d7a7e940117",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "nexttabletdriver.software.nexttabletdriver",
+      "Name": "NextTabletDriver",
+      "Publisher": "iSweat and contributors",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS",
+        "LINUX"
+      ],
+      "PlatformNotes": "Windows and Linux (X11 / Wayland)",
+      "FirstReleaseDate": "2026-05",
+      "License": "MIT",
+      "RepoURL": "https://github.com/Next-Tablet-Driver/NextTabletDriver",
+      "BasedOn": [
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "DATA"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Partial (configs & ported parsers) - independent Rust engine with OTD configurations and C# parsers ported to Rust",
+      "TargetScope": "BROAD",
+      "TargetNote": "Multi-brand (osu! focus)",
+      "TechStack": [
+        "Rust",
+        "TypeScript",
+        "Svelte (UI)",
+        "uinput (Linux)"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Plugins and a local data feed. Current project docs say Linux sends pressure and tilt; Windows output is mouse-like.",
+      "_id": "8ead2d78-2bd5-4beb-810f-d0274a09a6c4",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "nirusakimalaal.software.huionhs64wayland",
+      "Name": "HuionHS64-Wayland",
+      "Publisher": "nirusaki",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "PlatformNotes": "Linux (Wayland)",
+      "FirstReleaseDate": "2026-10",
+      "License": "GPL-3.0",
+      "RepoURL": "https://github.com/Nirusaki-Malaal/HuionHS64-Wayland",
+      "RelationshipNote": "OTD relationship: No - reverse-engineered X11 driver ported to Wayland",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "huion.tablet.hs64",
+          "Label": "Huion HS64"
+        }
+      ],
+      "TargetNote": "Huion HS64",
+      "TechStack": [
+        "Rust",
+        "Python",
+        "GTK4",
+        "Wayland"
+      ],
+      "AIAssistance": "DISCLOSED",
+      "AIAssistanceNote": "Gemini 3.8 Flash, Muse Spark 1.3, and GPT-6.1 Sol Light - disclosed in README",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Includes a GTK4 settings app focused on Wayland and matching the tablet's controls.",
+      "_id": "af1010da-9f0f-4b59-a512-7f6f5c073a32",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "nullmagic2.software.openctl460",
+      "Name": "OpenCTL 460",
+      "Publisher": "NullMagic2",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "FirstReleaseDate": "2026-09",
+      "License": "MIT",
+      "RepoURL": "https://github.com/NullMagic2/OpenCTL-460",
+      "RelationshipNote": "OTD relationship: No - separate implementation with no bundled Linux or OTD driver",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.ctl460",
+          "Label": "Wacom Bamboo CTL-460"
+        }
+      ],
+      "TargetNote": "Wacom Bamboo CTL-460",
+      "TechStack": [
+        "Rust",
+        "HID",
+        "WinTab",
+        "Windows Ink"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Per-app WinTab/Windows Ink and smoothing controls; virtual HID and handwriting assistance are experimental.",
+      "_id": "cb70e4ef-dab5-4cc4-95e0-45d8f0dd216d",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "opentabletdriver.software.opentabletdriver",
+      "Name": "OpenTabletDriver",
+      "Publisher": "OpenTabletDriver",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS",
+        "LINUX"
+      ],
+      "License": "LGPL-3.0",
+      "RepoURL": "https://github.com/OpenTabletDriver/OpenTabletDriver",
+      "HomepageURL": "https://opentabletdriver.net/",
+      "TargetScope": "BROAD",
+      "TargetNote": "Hundreds of tablets across brands; see the OTD supported-tablets list",
+      "DocsPage": "https://docs.sevenpens.com/opentabletdriver",
+      "Notes": "Open-source, cross-platform, user-mode tablet driver. The established community driver that many projects here build on.",
+      "_id": "1f559a87-3741-485e-8387-be25d10c0dbe",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "reginleif86.software.huionnotex10ble",
+      "Name": "Huion Note X10 BLE",
+      "Publisher": "Reginleif86",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "FirstReleaseDate": "2026-04",
+      "License": "MIT",
+      "RepoURL": "https://github.com/Reginleif86/huion-note-x10-ble",
+      "RelationshipNote": "OTD relationship: No - reverse-engineered Bluetooth Low Energy protocol",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "Label": "Huion Note X10 (Bluetooth)"
+        }
+      ],
+      "TargetNote": "Huion Note X10 (Bluetooth)",
+      "TechStack": [
+        "Kotlin",
+        "Python",
+        "uinput"
+      ],
+      "AIAssistance": "DISCLOSED",
+      "AIAssistanceNote": "Claude Code - disclosed in README",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Supports live pen/pressure/tilt input and exporting stored pages.",
+      "_id": "73512f74-7673-4fdd-ad7f-34398044c2a2",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "sawabs.software.gotopt501linuxdriver",
+      "Name": "Gotop T501 Linux driver",
+      "Publisher": "SawabS",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "PlatformNotes": "Linux (X11 / Wayland)",
+      "FirstReleaseDate": "2026-11",
+      "License": "GPL-3.0",
+      "RepoURL": "https://github.com/SawabS/gotop-t501-tablet-linux",
+      "RelationshipNote": "OTD relationship: No - fork of feveal's VINSA driver, not OTD",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "Label": "VINSA 1060 Plus",
+          "Tested": "TESTED"
+        },
+        {
+          "Label": "10moons G10/1060 Plus",
+          "Tested": "LISTED"
+        },
+        {
+          "Label": "Multilaser MX002",
+          "Tested": "LISTED"
+        },
+        {
+          "Label": "Gotop T501",
+          "Tested": "LISTED"
+        }
+      ],
+      "TargetNote": "VINSA 1060 Plus tested; also lists 10moons G10/1060 Plus, Multilaser MX002, and Gotop T501 (08f2:6811 - same USB ID on another brand does not guarantee compatibility)",
+      "TechStack": [
+        "Rust",
+        "libusb",
+        "uinput",
+        "evdev"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "8192-level pressure, express keys, and media strip.",
+      "_id": "68aad123-e735-4530-ba84-7cf130be7a06",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "shxvi.software.osukernel",
+      "Name": "osuKernel",
+      "Publisher": "Shxvi",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "FirstReleaseDate": "2026-09",
+      "Status": "EXPERIMENTAL",
+      "License": "MIT",
+      "RepoURL": "https://github.com/Shxvi/osuKernel",
+      "RelationshipNote": "OTD relationship: No - experimental kernel-level driver",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.ctl472",
+          "Label": "Wacom CTL-472",
+          "Tested": "TESTED"
+        }
+      ],
+      "TargetNote": "Wacom CTL-472 (only model confirmed by author)",
+      "TechStack": [
+        "C#",
+        "C++",
+        "C"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Narrow proof of concept for osu!; author describes it as experimental.",
+      "_id": "4d7e497e-25b0-47e0-871a-04a747fdd432",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "silentlag.software.aethergui",
+      "Name": "AetherGUI",
+      "Publisher": "silentlag",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "FirstReleaseDate": "2026-04",
+      "License": "SOURCE_AVAILABLE",
+      "LicenseNote": "Restrictive; not a standard open-source license",
+      "RepoURL": "https://github.com/silentlag/AetherGUI",
+      "BasedOn": [
+        {
+          "SoftwareId": "hawku.software.tabletdriver",
+          "Relationship": "FORK"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: No - credits Devocub; service contains code matching the Devocub lineage of Hawku, not the OTD daemon",
+      "TargetScope": "BROAD",
+      "TargetNote": "Broad (Hawku/Devocub-style tablet configs)",
+      "TechStack": [
+        "C++",
+        "C",
+        "HID",
+        "VMulti",
+        "Windows Ink"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Native control panel, 0.5 ms timer tick, smoothing filters, and optional VMulti output.",
+      "_id": "ad4399eb-be4e-4b6e-af4b-cf7eb1760146",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "silvobi.software.opentabletdriveruioverhaul",
+      "Name": "OpenTabletDriver UIoverhaul",
+      "Publisher": "Silvobi",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "PlatformNotes": "Windows x64",
+      "FirstReleaseDate": "2026-12",
+      "License": "LGPL-3.0",
+      "RepoURL": "https://github.com/Silvobi/OpenTabletDriver-UIoverhaul",
+      "BasedOn": [
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "FORK"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Yes (fork / modified) - modified OTD 0.6.8.1 UI and daemon",
+      "TargetScope": "ALL_OF_BASE",
+      "TargetNote": "OTD-supported tablets",
+      "TechStack": [
+        "C#"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Adds live themes, draggable mapping-area corners, and multi-monitor snapping.",
+      "_id": "f8bc1311-1ee5-47f5-8e18-b13037768360",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "solmazmaabidroid.software.hanvonmacosdriver",
+      "Name": "Hanvon macOS Driver",
+      "Publisher": "solmazmaabi-droid",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "FirstReleaseDate": "2026-05",
+      "License": "UNSPECIFIED",
+      "RepoURL": "https://github.com/solmazmaabi-droid/hanvon-macos-driver",
+      "RelationshipNote": "OTD relationship: No - reads raw HID reports directly",
+      "TargetScope": "BROAD",
+      "Targets": [
+        {
+          "Label": "Older USB Hanvon tablets"
+        }
+      ],
+      "TargetNote": "Older USB Hanvon tablets",
+      "TechStack": [
+        "Swift",
+        "IOKit",
+        "CoreGraphics"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Reverse-engineered driver with absolute pen mapping, pressure, and smoothing.",
+      "_id": "08f5659c-9404-4cdf-9762-9571a2eca818",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "somewhat69.software.opentabletartistrtm500rtp700",
+      "Name": "OpenTabletArtist-RTM500-RTP700",
+      "Publisher": "somewhat69",
+      "Kind": "DRIVER_FRONTEND",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS",
+        "LINUX",
+        "MACOS"
+      ],
+      "PlatformNotes": "Windows (x64, ARM64), Linux (.deb, .rpm, glibc and musl .tar.gz), and macOS (Apple silicon and Intel)",
+      "FirstReleaseDate": "2026-12",
+      "License": "GPL-3.0",
+      "LicenseNote": "bundled OTD fork is LGPL-3.0",
+      "RepoURL": "https://github.com/somewhat69/OpenTabletArtist-RTM500-RTP700",
+      "BasedOn": [
+        {
+          "SoftwareId": "thesevenpens.software.opentabletartist",
+          "Relationship": "FORK"
+        },
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "FORK"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Yes (fork / packaged) - fork of OpenTabletArtist bundling a patched OpenTabletDriver-RTM500-RTP700 daemon",
+      "TargetScope": "ALL_OF_BASE",
+      "Targets": [
+        {
+          "TabletEntityId": "huion.tablet.rtm500",
+          "Label": "Huion Inspiroy RTM-500"
+        },
+        {
+          "TabletEntityId": "huion.tablet.rtp700",
+          "Label": "Huion Inspiroy RTP-700"
+        }
+      ],
+      "TargetNote": "Huion Inspiroy RTM-500 and RTP-700 focus; keeps support for all OTD-supported tablets",
+      "TechStack": [
+        "C#",
+        "Avalonia"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "AIAssistanceNote": "fork of OpenTabletArtist; public commits include a Claude-credited contribution",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Adds 8-step Huion RTM-500/RTP-700 touch strip support (motion-based scrolling, glide, and mode cycling), per-app preset auto-switching, left-handed mode, Linux Wayland stylus button routing, and self-contained cross-platform packages.",
+      "_id": "5e69b6af-7802-44a7-bfd5-ccd5d2543d3e",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "subhaan0804.software.inkdeck",
+      "Name": "Inkdeck",
+      "Publisher": "subhaan0804",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "PlatformNotes": "Linux (X11 / Wayland)",
+      "FirstReleaseDate": "2026-12",
+      "License": "MIT",
+      "RepoURL": "https://github.com/subhaan0804/huion-hs611-linux-driver",
+      "RelationshipNote": "OTD relationship: No - separate HID/virtual-input stack",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "huion.tablet.hs611",
+          "Label": "Huion HS611"
+        }
+      ],
+      "TargetNote": "Huion HS611",
+      "TechStack": [
+        "Rust",
+        "HID",
+        "virtual input"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Supports pen, express keys, touch strip, media keys, and profiles.",
+      "_id": "0d9d42a3-e5d1-4036-bd1e-1a13c376a6be",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "sudoeren.software.starcomgc422driverpatch",
+      "Name": "Starcom GC-422 driver patch",
+      "Publisher": "sudoeren",
+      "Kind": "DRIVER_PATCH",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX"
+      ],
+      "PlatformNotes": "Linux (including CachyOS / Arch)",
+      "FirstReleaseDate": "2026-09",
+      "License": "GPL-2.0",
+      "RepoURL": "https://github.com/sudoeren/starcom-gc422-driver",
+      "RelationshipNote": "OTD relationship: No - DKMS patch for the existing Linux hid-letsketch kernel driver",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "Label": "Starcom GC-422 (LetSketch WP9620C)"
+        }
+      ],
+      "TargetNote": "Starcom GC-422 (LetSketch WP9620C)",
+      "TechStack": [
+        "C",
+        "DKMS",
+        "Linux HID / evdev"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Extends the existing kernel HID driver rather than replacing the input engine.",
+      "_id": "83554943-8403-418c-a01d-1ee67ccd073a",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "thehassle.software.opentabletdriverwin7x86",
+      "Name": "OpenTabletDriver for Windows 7 x86",
+      "Publisher": "The-Hassle",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "PlatformNotes": "Windows 7 (32-bit x86)",
+      "FirstReleaseDate": "2026-11",
+      "License": "LGPL-3.0",
+      "RepoURL": "https://github.com/The-Hassle/OpenTabletDriver",
+      "BasedOn": [
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "PORT"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Yes (fork / port) - explicit OTD port, not a new engine and not an upstream OTD release",
+      "TargetScope": "ALL_OF_BASE",
+      "TargetNote": "OTD-supported tablets",
+      "TechStack": [
+        "C#"
+      ],
+      "AIAssistance": "DISCLOSED",
+      "AIAssistanceNote": "Claude - credited in the repository description",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Unofficial 32-bit Windows 7 build of OpenTabletDriver.",
+      "_id": "ff4c761a-2198-4e21-9c6b-91b5114d2d57",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "thesevenpens.software.opentabletartist",
+      "Name": "OpenTabletArtist",
+      "Publisher": "TheSevenPens",
+      "Kind": "DRIVER_FRONTEND",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "PlatformNotes": "Windows public release (OTD itself is cross-platform)",
+      "FirstReleaseDate": "2026-07",
+      "License": "GPL-3.0",
+      "RepoURL": "https://github.com/TheSevenPens/OpenTabletArtist",
+      "BasedOn": [
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "FRONTEND"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Yes (daemon) - front-end UI for the upstream OpenTabletDriver daemon; not a separate tablet decoder",
+      "TargetScope": "ALL_OF_BASE",
+      "TargetNote": "All OTD-supported tablets",
+      "TechStack": [
+        "C#"
+      ],
+      "AIAssistance": "DISCLOSED",
+      "AIAssistanceNote": "Claude and ChatGPT Codex used to build the entire project",
+      "DocsPage": "https://docs.sevenpens.com/opentabletartist",
+      "Notes": "Artist-focused interface with visual tablet controls and a Scribble test and recording area.",
+      "_id": "63ebb321-9616-4245-acf1-bd0589ea4d70",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "thinkyhead.software.tabletmagic",
+      "Name": "TabletMagic",
+      "Publisher": "Thinkyhead",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "HomepageURL": "https://www.thinkyhead.com/tabletmagic",
+      "TargetScope": "BROAD",
+      "TargetNote": "Serial Wacom tablets",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/tabletmagic",
+      "Notes": "Driver for serial Wacom tablets on Mac.",
+      "_id": "7fa1ad4b-6723-4a2b-8b8e-53b4ff2df662",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "turistatistik.software.t503driver",
+      "Name": "T503 Driver",
+      "Publisher": "turistatistik",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "PlatformNotes": "macOS (Apple silicon, M1–M4)",
+      "FirstReleaseDate": "2026-12",
+      "License": "MIT",
+      "RepoURL": "https://github.com/turistatistik/10moons-t503-mac-driver",
+      "RelationshipNote": "OTD relationship: No",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "Label": "10moons T503"
+        }
+      ],
+      "TargetNote": "10moons T503 (08F2:6811)",
+      "TechStack": [
+        "Swift",
+        "C",
+        "HID"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Supports pressure, orientation, button mapping, and Krita shortcut presets.",
+      "_id": "bd0387ab-615c-415a-922f-a28af7be1fc0",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "underweek.software.tabletflow",
+      "Name": "TabletFlow",
+      "Publisher": "UnderWeek",
+      "Kind": "DRIVER_FRONTEND",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "PlatformNotes": "macOS arm64 primary; other desktop builds marked beta",
+      "FirstReleaseDate": "2026-08",
+      "License": "LGPL-3.0",
+      "RepoURL": "https://github.com/UnderWeek/TabletFlow",
+      "BasedOn": [
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "FRONTEND"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Yes (daemon) - front-end UI powered by the upstream OpenTabletDriver daemon",
+      "TargetScope": "ALL_OF_BASE",
+      "TargetNote": "All OTD-supported tablets",
+      "TechStack": [
+        "Rust",
+        "Slint"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Highlights include a drag-to-edit tablet area with exact numeric fields and a preview before applying.",
+      "_id": "4ead0b16-3e5f-4fe3-afa1-d27fe3c8d09b",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "yanickb.software.wacomd",
+      "Name": "wacomd",
+      "Publisher": "yanickb",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "MACOS"
+      ],
+      "PlatformNotes": "macOS (targets macOS 26 Tahoe; no kext, no DriverKit)",
+      "FirstReleaseDate": "2026-05",
+      "License": "MIT",
+      "RepoURL": "https://github.com/yanickb/wacomd",
+      "BasedOn": [
+        {
+          "SoftwareId": "linuxwacom.software.linuxwacom",
+          "Relationship": "REFERENCE"
+        },
+        {
+          "SoftwareId": "opentabletdriver.software.opentabletdriver",
+          "Relationship": "REFERENCE"
+        }
+      ],
+      "RelationshipNote": "OTD relationship: Partial (architectural reference) - parser ported from the Linux Wacom kernel driver; OTD used as an architectural reference",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.pth451",
+          "Label": "Wacom Intuos Pro Small (PTH-451)",
+          "Tested": "TESTED"
+        }
+      ],
+      "TargetNote": "Wacom Intuos Pro Small (PTH-451)",
+      "TechStack": [
+        "Swift",
+        "HID",
+        "CGEvent"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
+      "Notes": "Supports 2048-level pressure, eraser, and two-finger scrolling, but no ExpressKeys or Touch Ring. Distributed as an Apple-notarized .pkg.",
+      "_id": "50e9e9a9-100c-40b8-9089-404777caa81d",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    }
+  ]
+}
