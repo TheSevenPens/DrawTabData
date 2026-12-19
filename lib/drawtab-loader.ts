@@ -46,10 +46,10 @@ export class DataLoadError extends Error {
  * path). Throws `DataLoadError` for everything else — network failure, any
  * other non-OK status, or a body that isn't valid JSON.
  */
-export async function fetchDataFile(url: string): Promise<any> {
+export async function fetchDataFile(url: string, init?: RequestInit): Promise<any> {
   let resp: Response;
   try {
-    resp = await fetch(url);
+    resp = init ? await fetch(url, init) : await fetch(url);
   } catch (err) {
     throw new DataLoadError(url, "network error", { cause: err });
   }
@@ -365,7 +365,11 @@ export async function loadUSPaperSizesFromURL(dataBaseUrl: string): Promise<USPa
  * JSON — yields null. (Contrast the entity loaders, which must throw.) */
 export async function loadVersionFromURL(dataBaseUrl: string): Promise<VersionInfo | null> {
   try {
-    const data = await fetchDataFile(`${dataBaseUrl}/version.json`);
+    // Always revalidate: version.json carries the file manifest that decides
+    // which collection files get fetched, so a copy cached from before a
+    // deploy hides every file added since (an empty Software list after the
+    // Software collection shipped). The server answers 304 when unchanged.
+    const data = await fetchDataFile(`${dataBaseUrl}/version.json`, { cache: "no-cache" });
     return (data ?? null) as VersionInfo | null;
   } catch {
     return null;
