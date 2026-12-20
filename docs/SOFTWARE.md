@@ -37,7 +37,7 @@ like every other EntityId, so `/entity/<id>` in the Explorer resolves it.
 | `Platforms` | `WINDOWS`, `MACOS`, `LINUX`, `ANDROID`, `IOS`, `IPADOS`, `CHROMEOS`, `WEB`. Detail the list can't hold ("macOS 15+, Apple silicon") goes in `PlatformNotes`. |
 | `FirstReleaseDate` | `YYYY`, `YYYY-MM` or `YYYY-MM-DD`: when the project first appeared publicly. |
 | `Categories` | `APP` / `UTILITY` only. Any of `PAINTING_2D`, `PIXEL_ART`, `SKETCHING`, `VECTOR`, `MODELING_3D`, `PHOTO_EDITING`, `PRESENTING`, `DIAGRAMMING`, `NOTE_TAKING`, `ANIMATION` (the docs list-of-apps headings). |
-| `Pricing`, `PricingNote` | `APP` / `UTILITY` only. `FREE`, `ONE_TIME`, `SUBSCRIPTION`, `FREEMIUM`; set only when known. Detail ("$15 on the Microsoft Store") goes in `PricingNote`. Store pages are `Links` of type `STORE`. |
+| `Pricing`, `PricingNote` | `APP` / `UTILITY` only. A list of `FREE`, `ONE_TIME` (includes perpetual licences), `SUBSCRIPTION`, `FREEMIUM`: an app sold both ways lists both (`["ONE_TIME", "SUBSCRIPTION"]`). Set only when known. Detail ("$15 on the Microsoft Store") goes in `PricingNote`. Store pages are `Links` of type `STORE`. |
 | `Status` | Optional: `ACTIVE`, `BETA`, `ALPHA`, `EXPERIMENTAL`, `ARCHIVED`, `DISCONTINUED`. Left out when unknown. |
 | `License`, `LicenseNote` | SPDX id (`MIT`, `GPL-3.0`) or `CUSTOM` (GitHub's NOASSERTION), `SOURCE_AVAILABLE`, `PROPRIETARY`, `UNSPECIFIED`. |
 | `RepoURL`, `HomepageURL`, `Links` | `Links` has the same shape as tablet `Model.Links`. |

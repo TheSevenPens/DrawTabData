@@ -80,8 +80,8 @@ describe("Software data quality", () => {
 
   it("keeps app-only fields off drivers and checks target scopes", () => {
     const issues = softwareIssues([
-      sw({ Pricing: "FREE" }),
-      sw({ EntityId: "opentabletdriver.software.a", Kind: "UTILITY", TargetScope: "BROAD", Pricing: "FREE" }),
+      sw({ Pricing: ["FREE"] }),
+      sw({ EntityId: "opentabletdriver.software.a", Kind: "UTILITY", TargetScope: "BROAD", Pricing: ["FREE"] }),
       sw({ EntityId: "opentabletdriver.software.b", TargetScope: "SPECIFIC" }),
       sw({ EntityId: "opentabletdriver.software.c", TargetScope: "ALL_OF_BASE" }),
     ]);

@@ -59,9 +59,26 @@ export function softwareCategoriesLabel(s: Pick<Software, "Categories">): string
   return (s.Categories ?? []).map((c) => SOFTWARE_CATEGORY_LABELS[c] ?? c).join(", ");
 }
 
-export function softwarePricingLabel(pricing: string | undefined): string {
-  if (!pricing) return "";
-  return SOFTWARE_PRICING_LABELS[pricing] ?? pricing;
+/** "One-time purchase or Subscription"; "" when unknown. */
+export function softwarePricingLabel(pricing: readonly string[] | undefined): string {
+  return (pricing ?? []).map((p) => SOFTWARE_PRICING_LABELS[p] ?? p).join(" or ");
+}
+
+/** The one-click platform choices on the Explorer's apps list. iPad and
+ * iPhone apps share one choice: most are listed as iOS, some as iPadOS. */
+export const APP_PLATFORM_CHOICES: readonly { value: string; label: string; platforms: readonly string[] }[] = [
+  { value: "WINDOWS", label: "Windows", platforms: ["WINDOWS"] },
+  { value: "MACOS", label: "macOS", platforms: ["MACOS"] },
+  { value: "LINUX", label: "Linux", platforms: ["LINUX"] },
+  { value: "IPAD", label: "iPad / iPhone", platforms: ["IPADOS", "IOS"] },
+  { value: "ANDROID", label: "Android", platforms: ["ANDROID"] },
+  { value: "CHROMEOS", label: "ChromeOS", platforms: ["CHROMEOS"] },
+  { value: "WEB", label: "Web", platforms: ["WEB"] },
+];
+
+/** The platform choices (APP_PLATFORM_CHOICES values) a record runs on. */
+export function appPlatformChoices(s: Pick<Software, "Platforms">): string[] {
+  return APP_PLATFORM_CHOICES.filter((c) => c.platforms.some((p) => s.Platforms.includes(p as never))).map((c) => c.value);
 }
 
 export const SOFTWARE_LICENSE_LABELS: Record<string, string> = {

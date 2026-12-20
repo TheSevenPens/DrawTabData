@@ -580,8 +580,10 @@ export const SOFTWARE_CATEGORIES = [
 ] as const;
 export const SoftwareCategoryEnum = v.picklist(SOFTWARE_CATEGORIES);
 
-// FREEMIUM: free with paid features or tiers. Set only when known; detail
-// (store price differences, plan costs) goes in PricingNote.
+// FREEMIUM: free with paid features or tiers. Pricing is a list: an app
+// sold both ways (Clip Studio Paint: perpetual licence or subscription)
+// lists both, and ONE_TIME covers perpetual licences. Set only when known;
+// detail (store price differences, plan costs) goes in PricingNote.
 export const SOFTWARE_PRICING = ["FREE", "ONE_TIME", "SUBSCRIPTION", "FREEMIUM"] as const;
 export const SoftwarePricingEnum = v.picklist(SOFTWARE_PRICING);
 
@@ -647,7 +649,7 @@ export const SoftwareSchema = v.pipe(v.strictObject({
   FirstReleaseDate: v.optional(PartialDateString),
   Status: v.optional(SoftwareStatusEnum),
   Categories: v.optional(v.array(SoftwareCategoryEnum)),
-  Pricing: v.optional(SoftwarePricingEnum),
+  Pricing: v.optional(v.pipe(v.array(SoftwarePricingEnum), v.minLength(1))),
   PricingNote: v.optional(TrimmedString),
   // An SPDX id (MIT, GPL-3.0, ...) or CUSTOM / SOURCE_AVAILABLE /
   // PROPRIETARY / UNSPECIFIED.
