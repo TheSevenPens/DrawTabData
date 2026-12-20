@@ -1,6 +1,67 @@
 {
   "Software": [
     {
+      "EntityId": "adobe.software.fresco",
+      "Name": "Adobe Fresco",
+      "Publisher": "Adobe",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "IOS",
+        "MACOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Pricing": "FREE",
+      "HomepageURL": "https://www.adobe.com/products/fresco.html",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/fresco",
+      "_id": "249bab42-b3e8-40c8-b622-d6bb433218e4",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "adobe.software.illustrator",
+      "Name": "Adobe Illustrator",
+      "Publisher": "Adobe",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS"
+      ],
+      "Categories": [
+        "VECTOR"
+      ],
+      "Pricing": "SUBSCRIPTION",
+      "HomepageURL": "https://www.adobe.com/products/illustrator.html",
+      "_id": "1034213f-07b5-4ce5-a037-cae4a88ccef3",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "adobe.software.photoshop",
+      "Name": "Adobe Photoshop",
+      "Publisher": "Adobe",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS"
+      ],
+      "Categories": [
+        "PHOTO_EDITING",
+        "PAINTING_2D"
+      ],
+      "Pricing": "SUBSCRIPTION",
+      "HomepageURL": "https://www.adobe.com/products/photoshop",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/adobe-photoshop",
+      "_id": "29d217ab-93ee-4e47-8f1d-c2ac74b2c9aa",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "alvaldes.software.nib",
       "Name": "nib",
       "Publisher": "alvaldes",
@@ -40,6 +101,52 @@
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "EntityId": "ambientdesign.software.artrage",
+      "Name": "ArtRage",
+      "Publisher": "Ambient Design",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS",
+        "IOS",
+        "ANDROID"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "_id": "81ad86bf-8b5f-4ec6-8808-469df1295524",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "apple.software.freeform",
+      "Name": "Freeform",
+      "Publisher": "Apple",
+      "Kind": "APP",
+      "Origin": "VENDOR",
+      "Platforms": [
+        "IPADOS",
+        "IOS",
+        "MACOS"
+      ],
+      "Categories": [
+        "DIAGRAMMING"
+      ],
+      "Pricing": "FREE",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/freeform",
+      "Links": [
+        {
+          "Type": "STORE",
+          "URL": "https://apps.apple.com/us/app/freeform/id6443742539",
+          "Title": "App Store"
+        }
+      ],
+      "_id": "bf3d5772-8d02-425d-aa68-ad41fb8b17bf",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "arnb7.software.veikks640linuxdriver",
       "Name": "VEIKK S640 Linux Driver",
       "Publisher": "arnb7",
@@ -69,6 +176,85 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "Exposes separate pen and button devices for remapping, plus different motion scaling in hover vs. contact.",
       "_id": "cbe2ccca-c68d-4b2f-90cc-9e7b9985054a",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "artflowstudio.software.artflow",
+      "Name": "ArtFlow Studio",
+      "Publisher": "Artflow Studio",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "ANDROID",
+        "CHROMEOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://artflowstudio.com/",
+      "_id": "036b460d-ade1-4f9a-8a0b-c0fc445b8aa7",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "autodesk.software.maya",
+      "Name": "Autodesk Maya",
+      "Publisher": "Autodesk",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS",
+        "LINUX"
+      ],
+      "Categories": [
+        "MODELING_3D"
+      ],
+      "HomepageURL": "https://www.autodesk.com/products/maya/overview",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/autodesk-maya",
+      "_id": "f229ceb1-9cba-4fb6-a7f3-88cfcbf224e0",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "bitbof.software.kleki",
+      "Name": "Kleki",
+      "Publisher": "bitbof",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Pricing": "FREE",
+      "HomepageURL": "https://kleki.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/kleki",
+      "_id": "99d913a5-0158-48bb-bed8-ec467f695613",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "blenderfoundation.software.blender",
+      "Name": "Blender",
+      "Publisher": "Blender Foundation",
+      "Kind": "APP",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "LINUX",
+        "MACOS",
+        "WINDOWS"
+      ],
+      "Categories": [
+        "MODELING_3D"
+      ],
+      "Pricing": "FREE",
+      "PlatformNotes": "Also BSD.",
+      "HomepageURL": "https://www.blender.org/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/blender",
+      "_id": "88fff275-4b70-4665-a7de-161abab3665f",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
@@ -189,6 +375,94 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "Standalone USB mouse substitute with pen-button scrolling and remappable keys; no pressure, tilt, or eraser.",
       "_id": "f10cfc85-b868-41cf-bbf3-98c19f188f2c",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "celsys.software.clipstudiopaint",
+      "Name": "Clip Studio Paint",
+      "Publisher": "Celsys",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS",
+        "IPADOS",
+        "IOS",
+        "ANDROID",
+        "CHROMEOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://clipstudio.net",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/clip-studio-paint",
+      "PricingNote": "One-time purchase on Windows and macOS, or a subscription plan on any platform.",
+      "_id": "4de8ec2f-e739-45bc-9d23-29dd2179f4c0",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "cooldogstudios.software.kalapaint",
+      "Name": "Kala Paint",
+      "Publisher": "Cooldog Studios",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "LINUX"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Status": "ALPHA",
+      "HomepageURL": "https://kalapaint.app/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/kala-paint",
+      "PlatformNotes": "Android and iPad planned.",
+      "Notes": "Made by Oliver Lawson. Paid, with a free trial.",
+      "_id": "dc9ce7d1-b833-46d1-9c59-1df7c4cdc2ae",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "corel.software.painter",
+      "Name": "Painter",
+      "Publisher": "Corel",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://www.painterartist.com/en/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/painter",
+      "_id": "7dd20927-0db3-4e1c-a33e-373bcb2317e2",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "cubebrush.software.moko",
+      "Name": "Moko",
+      "Publisher": "Cubebrush",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS"
+      ],
+      "Categories": [
+        "PAINTING_2D",
+        "PHOTO_EDITING"
+      ],
+      "Status": "BETA",
+      "HomepageURL": "https://moko.art/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/moko",
+      "PlatformNotes": "Closed beta for invited testers; iPad on the roadmap.",
+      "Notes": "From Marc Brunet / Cubebrush.",
+      "_id": "2c7045cc-6f82-480a-8690-55f62b9e821c",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
@@ -327,6 +601,31 @@
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "EntityId": "drawpile.software.drawpile",
+      "Name": "Drawpile",
+      "Publisher": "Drawpile",
+      "Kind": "APP",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WEB",
+        "WINDOWS",
+        "MACOS",
+        "ANDROID",
+        "LINUX"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Pricing": "FREE",
+      "License": "GPL-3.0",
+      "RepoURL": "https://github.com/drawpile/Drawpile",
+      "HomepageURL": "https://drawpile.net/",
+      "Notes": "Collaborative drawing app: several people draw on one canvas.",
+      "_id": "884f197b-db7f-4dbe-9de4-546e7f42a6fd",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "eriksimonic.software.simplewacomdriver",
       "Name": "simple-wacom-driver",
       "Publisher": "Erik Simonič",
@@ -360,6 +659,82 @@
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "EntityId": "escapemotions.software.rebelle",
+      "Name": "Rebelle",
+      "Publisher": "Escape Motions",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://www.escapemotions.com/products/rebelle",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/rebelle",
+      "_id": "8d1fa5ff-4298-4ba5-a80a-389b055eb637",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "excalidraw.software.excalidraw",
+      "Name": "Excalidraw",
+      "Publisher": "Excalidraw",
+      "Kind": "APP",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "DIAGRAMMING"
+      ],
+      "Pricing": "FREE",
+      "License": "MIT",
+      "RepoURL": "https://github.com/excalidraw/excalidraw",
+      "HomepageURL": "https://excalidraw.com/",
+      "_id": "45928c85-2d19-427c-9d41-97c5331a78cb",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "expresii.software.expresii",
+      "Name": "Expresii",
+      "Publisher": "Expresii",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://www.expresii.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/expresii",
+      "_id": "05e77262-82ae-44fe-875e-d7d3e728108e",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "feather.software.feather3d",
+      "Name": "Feather 3D",
+      "Publisher": "Feather",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "IPADOS"
+      ],
+      "Categories": [
+        "MODELING_3D",
+        "SKETCHING"
+      ],
+      "HomepageURL": "https://www.feather.art/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/feather-3d",
+      "_id": "d3e48661-217f-4612-8542-5c842108eee8",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "hawku.software.tabletdriver",
       "Name": "TabletDriver",
       "Publisher": "hawku",
@@ -374,6 +749,119 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "Older Windows community driver popular with osu! players; superseded by OpenTabletDriver.",
       "_id": "c9e0d034-5899-4aa2-a270-c3200de99d96",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "heavypaint.software.heavypaint",
+      "Name": "HEAVYPAINT",
+      "Publisher": "HEAVYPAINT",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "IOS",
+        "ANDROID",
+        "WEB"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://www.heavypaint.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/heavypaint",
+      "_id": "a2b8f4f8-6d2b-491f-9c19-5115037fb374",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "hexanomad.software.nomadsculpt",
+      "Name": "Nomad Sculpt",
+      "Publisher": "Hexanomad",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "IOS",
+        "ANDROID"
+      ],
+      "Categories": [
+        "MODELING_3D"
+      ],
+      "HomepageURL": "https://nomadsculpt.com/",
+      "_id": "c625f3f9-d691-4f8f-9729-74ac76a19a4c",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "hipaint.software.hipaint",
+      "Name": "HiPaint",
+      "Publisher": "HiPaint",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "ANDROID",
+        "IOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://www.aige-hipaint.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/hipaint",
+      "_id": "9e197052-0519-47cc-80a3-b0948b94d66d",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "ibis.software.ibispaint",
+      "Name": "Ibis Paint",
+      "Publisher": "ibis",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "IOS",
+        "ANDROID"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://ibispaint.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/ibis-paint",
+      "_id": "f792912d-204f-49ef-ab8d-23318e3f565d",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "infinitestudio.software.infinitedesign",
+      "Name": "Infinite Design",
+      "Publisher": "Infinite Studio",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "ANDROID"
+      ],
+      "Categories": [
+        "VECTOR"
+      ],
+      "HomepageURL": "https://www.infinitestudio.art/",
+      "_id": "505e27f6-fa4e-4486-bb55-4971db75142d",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "infinitestudio.software.infinitepainter",
+      "Name": "Infinite Painter",
+      "Publisher": "Infinite Studio",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "ANDROID",
+        "IOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://www.infinitestudio.art/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/infinite-painter",
+      "_id": "95b6e060-9397-48e7-8ff1-5636fbffedd9",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
@@ -412,6 +900,35 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "Includes Touch Ring LEDs, wireless battery readout, per-app profiles, an 8-slice radial menu, and an optional Ghost Pen overlay.",
       "_id": "a56f6875-05f4-457b-a156-1234c413ca57",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "inkscape.software.inkscape",
+      "Name": "Inkscape",
+      "Publisher": "Inkscape",
+      "Kind": "APP",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS",
+        "LINUX"
+      ],
+      "Categories": [
+        "VECTOR"
+      ],
+      "Pricing": "FREE",
+      "License": "GPL-2.0",
+      "HomepageURL": "https://inkscape.org/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/inkscape",
+      "Links": [
+        {
+          "Type": "PRODUCTINFO",
+          "URL": "https://gitlab.com/inkscape/inkscape",
+          "Title": "Source code (GitLab)"
+        }
+      ],
+      "_id": "5d47e82a-a270-4043-a681-35dce7caffa3",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
@@ -572,6 +1089,51 @@
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "EntityId": "jgraph.software.drawio",
+      "Name": "Draw.io",
+      "Publisher": "JGraph",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB",
+        "WINDOWS",
+        "MACOS",
+        "LINUX"
+      ],
+      "Categories": [
+        "DIAGRAMMING"
+      ],
+      "Pricing": "FREE",
+      "RepoURL": "https://github.com/jgraph/drawio",
+      "HomepageURL": "https://www.drawio.com/",
+      "Notes": "Also known as diagrams.net.",
+      "_id": "c420a8dc-258f-4c2a-9536-ab61d459306c",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "kde.software.krita",
+      "Name": "Krita",
+      "Publisher": "KDE",
+      "Kind": "APP",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS",
+        "LINUX",
+        "MACOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Pricing": "FREE",
+      "HomepageURL": "https://krita.org/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/krita",
+      "PricingNote": "Free from krita.org; $15 on the Microsoft Store.",
+      "_id": "b8cb0666-3ed9-4f29-823f-422d9c58ee3a",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "kemuri.software.wdrive",
       "Name": "wdrive",
       "Publisher": "kemuri",
@@ -613,6 +1175,24 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "Minimal low-latency driver with a real-time input thread and a tap/click guard that prevents tiny drags on touchdown.",
       "_id": "84d93e1e-7075-48b7-93bc-f48d1c1442b8",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "kreska.software.kreska",
+      "Name": "Kreska.art",
+      "Publisher": "Kreska",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Pricing": "FREE",
+      "HomepageURL": "https://kreska.art/",
+      "_id": "d70ad3a9-7ae6-4c93-a00f-f1f77a182d9b",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
@@ -805,10 +1385,30 @@
         ".NET 6"
       ],
       "AIAssistance": "NOT_DISCLOSED",
-      "Notes": "Converts 16-colour 64 x 128 BMP images and animations into init strings for the OLED button displays on the Wacom Intuos4 (PTK-540WL, PTK-640, PTK-840, PTK-1240). It can write ready-made OpenTabletDriver configs for those tablets, or raw inits for any driver via InitSender.",
+      "Notes": "Converts 16-colour 64 x 128 BMP images and animations into init strings for the Intuos4 OLED button displays.",
       "_id": "b68c2fc6-01ba-4cc1-a77b-5b67fd92835f",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
-      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.ptk540wl",
+          "Label": "Wacom Intuos4 Wireless (PTK-540WL)"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.ptk640",
+          "Label": "Wacom Intuos4 Medium (PTK-640)"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.ptk840",
+          "Label": "Wacom Intuos4 Large (PTK-840)"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.ptk1240",
+          "Label": "Wacom Intuos4 XL (PTK-1240)"
+        }
+      ],
+      "TargetNote": "The OLED button displays on the Intuos4. Ready-made OpenTabletDriver configs for these four; raw inits work with any driver via InitSender."
     },
     {
       "EntityId": "laxmikanta415.software.laxpen",
@@ -843,6 +1443,25 @@
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "EntityId": "leonardo.software.leonardo",
+      "Name": "Leonardo",
+      "Publisher": "Leonardo",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "Categories": [
+        "PAINTING_2D",
+        "SKETCHING"
+      ],
+      "HomepageURL": "https://www.getleonardo.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/leonardo",
+      "_id": "966aa5af-7cc3-4fa5-824d-52cfdef48ff6",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "linuxwacom.software.linuxwacom",
       "Name": "Linux Wacom",
       "Publisher": "Linux Wacom Project",
@@ -857,6 +1476,229 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "The Linux wacom kernel driver, X driver and libwacom.",
       "_id": "919e379d-7d0c-4ee5-9461-4928f39539c2",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "lovable.software.lovable",
+      "Name": "Lovable",
+      "Publisher": "Lovable",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "DIAGRAMMING"
+      ],
+      "HomepageURL": "https://lovable.dev/",
+      "_id": "9640ed6e-02e7-4072-ac4b-5236d473d4a7",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "magma.software.magma",
+      "Name": "Magma",
+      "Publisher": "Magma",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Pricing": "FREE",
+      "HomepageURL": "https://magma.com/",
+      "_id": "438e12e4-18c3-4732-a8c7-03c2ffe77a03",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "maxon.software.zbrush",
+      "Name": "ZBrush",
+      "Publisher": "Maxon",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS",
+        "IPADOS"
+      ],
+      "Categories": [
+        "MODELING_3D"
+      ],
+      "HomepageURL": "https://www.maxon.net/en/zbrush",
+      "_id": "c1013bf4-f65b-4317-97bf-404ed22a0b48",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "medibang.software.medibangpaint",
+      "Name": "Medibang Paint",
+      "Publisher": "MediBang",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://medibangpaint.com/en/pc/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/medibang",
+      "_id": "7595c152-7694-4264-b250-6cb2e8d650e8",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "medibang.software.medibangpro",
+      "Name": "Medibang Pro",
+      "Publisher": "MediBang",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "IOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/medibang-pro",
+      "_id": "bbe9e15d-58c1-4a31-bb47-024b03665eac",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "microsoft.software.onenote",
+      "Name": "Microsoft OneNote",
+      "Publisher": "Microsoft",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS",
+        "IOS",
+        "ANDROID",
+        "WEB"
+      ],
+      "Categories": [
+        "NOTE_TAKING"
+      ],
+      "HomepageURL": "https://www.microsoft.com/en-us/microsoft-365/onenote/digital-note-taking-app",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/microsoft-onenote",
+      "_id": "6fc52bc4-95da-4a80-8be8-cc5988318e49",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "microsoft.software.paint",
+      "Name": "Microsoft Paint",
+      "Publisher": "Microsoft",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Pricing": "FREE",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/microsoft-paint",
+      "Notes": "Also known as MSPAINT. Its Watercolor and Oil brushes are pressure-sensitive, which makes it handy for checking pen pressure.",
+      "_id": "db587103-11f9-4c82-b0c2-9f99a1474c0a",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "microsoft.software.powerpoint",
+      "Name": "Microsoft PowerPoint",
+      "Publisher": "Microsoft",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS"
+      ],
+      "Categories": [
+        "PRESENTING"
+      ],
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/microsoft-powerpoint",
+      "_id": "bb315fbd-4907-4a2b-8437-4b8e1d9676f1",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "microsoft.software.visio",
+      "Name": "Visio",
+      "Publisher": "Microsoft",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "WEB"
+      ],
+      "Categories": [
+        "DIAGRAMMING"
+      ],
+      "HomepageURL": "https://www.microsoft.com/en-us/microsoft-365/visio",
+      "_id": "4305f309-3799-48e7-a898-fc16cef205ad",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "microsoft.software.whiteboard",
+      "Name": "Microsoft Whiteboard",
+      "Publisher": "Microsoft",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "IOS",
+        "WEB"
+      ],
+      "Categories": [
+        "DIAGRAMMING"
+      ],
+      "HomepageURL": "https://www.microsoft.com/en-us/microsoft-365/microsoft-whiteboard/digital-whiteboard-app",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/microsoft-whiteboard",
+      "_id": "420c3aaa-328d-4175-b2a2-c01f51b67776",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "microsoft.software.zoomit",
+      "Name": "ZoomIt",
+      "Publisher": "Microsoft",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "Categories": [
+        "PRESENTING"
+      ],
+      "Pricing": "FREE",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/zoomit",
+      "Notes": "Sysinternals screen zoom and annotation tool.",
+      "_id": "0a85b6db-84ef-40a6-b0c8-0acd51bacbfe",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "miro.software.miro",
+      "Name": "Miro",
+      "Publisher": "Miro",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "DIAGRAMMING"
+      ],
+      "HomepageURL": "https://miro.com/",
+      "_id": "3aa4b8f5-fbcc-441c-93c0-64803c435ec0",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
@@ -897,6 +1739,29 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "Supports pressure, tilt, pen position calibration, and multi-touch.",
       "_id": "e3a733a1-60d0-4b3b-9793-4d7a7e940117",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "mypaint.software.mypaint",
+      "Name": "MyPaint",
+      "Publisher": "MyPaint",
+      "Kind": "APP",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS",
+        "LINUX"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Pricing": "FREE",
+      "License": "GPL-2.0",
+      "RepoURL": "https://github.com/mypaint/mypaint",
+      "HomepageURL": "https://mypaint.app/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/mypaint",
+      "Notes": "Not actively developed: the last release was v2.0.1 on 2020-05-29. Its brush engine is in Krita.",
+      "_id": "4f2debff-e13f-4f30-84bf-dfa5baea25f8",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
@@ -1029,6 +1894,125 @@
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "EntityId": "paintstormstudio.software.paintstormstudio",
+      "Name": "Paintstorm Studio",
+      "Publisher": "Paintstorm Studio",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS",
+        "IOS",
+        "LINUX"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://paintstormstudio.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/paintstorm-studio",
+      "_id": "95451f2f-e122-49ce-95ba-6e30263e2e30",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "pgn.software.firealpaca",
+      "Name": "FireAlpaca",
+      "Publisher": "PGN",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS",
+        "LINUX"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Pricing": "FREE",
+      "HomepageURL": "https://firealpaca.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/fireaplaca",
+      "PricingNote": "FireAlpaca is free. FireAlpaca SE (Windows) is about $40 on Steam.",
+      "_id": "31eda601-7832-43a3-bb92-faa81fbb6959",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "photopea.software.photopea",
+      "Name": "Photopea",
+      "Publisher": "Photopea",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "PHOTO_EDITING"
+      ],
+      "HomepageURL": "https://www.photopea.com/",
+      "Notes": "An online editor that works much like Photoshop.",
+      "_id": "16116387-f215-4c35-a064-655130d62398",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "piskelapp.software.piskel",
+      "Name": "Piskel",
+      "Publisher": "Piskel",
+      "Kind": "APP",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "PIXEL_ART"
+      ],
+      "Pricing": "FREE",
+      "RepoURL": "https://github.com/piskelapp/piskel",
+      "HomepageURL": "https://piskelapp.com/",
+      "_id": "8e35a160-e400-4ef5-ac7c-e6e793b9acc8",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "pixieditor.software.pixieditor",
+      "Name": "PixiEditor",
+      "Publisher": "PixiEditor",
+      "Kind": "APP",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS",
+        "LINUX"
+      ],
+      "Categories": [
+        "PIXEL_ART"
+      ],
+      "Pricing": "FREE",
+      "RepoURL": "https://github.com/PixiEditor/PixiEditor",
+      "HomepageURL": "https://pixieditor.net/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/pixieditor",
+      "_id": "8ec3657b-3d3b-4427-98c5-d73676c732a2",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "pixilart.software.pixilart",
+      "Name": "Pixilart",
+      "Publisher": "Pixilart",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "PIXEL_ART"
+      ],
+      "HomepageURL": "https://www.pixilart.com/",
+      "_id": "62531612-24ec-41f2-85f9-2eab329ca31d",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "reginleif86.software.huionnotex10ble",
       "Name": "Huion Note X10 BLE",
       "Publisher": "Reginleif86",
@@ -1058,6 +2042,62 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "Supports live pen/pressure/tilt input and exporting stored pages.",
       "_id": "73512f74-7673-4fdd-ad7f-34398044c2a2",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "samsung.software.penup",
+      "Name": "PenUp",
+      "Publisher": "Samsung",
+      "Kind": "APP",
+      "Origin": "VENDOR",
+      "Platforms": [
+        "ANDROID"
+      ],
+      "Categories": [
+        "PAINTING_2D",
+        "SKETCHING"
+      ],
+      "PlatformNotes": "Samsung Galaxy devices.",
+      "Notes": "Seven's beginners list notes it is optimized for Samsung Galaxy Books.",
+      "_id": "efe563f5-8f82-47d4-ac64-7189fc21e2d7",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "samsung.software.samsungnotes",
+      "Name": "Samsung Notes",
+      "Publisher": "Samsung",
+      "Kind": "APP",
+      "Origin": "VENDOR",
+      "Platforms": [
+        "ANDROID"
+      ],
+      "Categories": [
+        "NOTE_TAKING"
+      ],
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/samsung-notes",
+      "PlatformNotes": "Samsung Galaxy devices.",
+      "_id": "59edf123-05ed-44dd-8bb6-f947bacdc8f2",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "savageinteractive.software.procreate",
+      "Name": "Procreate",
+      "Publisher": "Savage Interactive",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "IPADOS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "Pricing": "ONE_TIME",
+      "HomepageURL": "https://procreate.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/procreate",
+      "_id": "61c5d25c-ff55-4b8f-a3c4-28d0d53908ec",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
@@ -1105,6 +2145,51 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "8192-level pressure, express keys, and media strip.",
       "_id": "68aad123-e735-4530-ba84-7cf130be7a06",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "serif.software.affinity",
+      "Name": "Affinity",
+      "Publisher": "Serif",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS"
+      ],
+      "Categories": [
+        "PHOTO_EDITING",
+        "VECTOR"
+      ],
+      "Pricing": "FREE",
+      "HomepageURL": "https://affinity.serif.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/affinity",
+      "Notes": "Affinity Photo, Designer and Publisher were merged into one free app in October 2025.",
+      "_id": "0c53f322-343f-4a7c-aa6b-4d53acf59c20",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "shenciao.software.ciallo",
+      "Name": "Ciallo",
+      "Publisher": "ShenCiao",
+      "Kind": "APP",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS",
+        "MACOS"
+      ],
+      "Categories": [
+        "PAINTING_2D",
+        "VECTOR"
+      ],
+      "Pricing": "FREE",
+      "Status": "ALPHA",
+      "HomepageURL": "https://shenciao.itch.io/ciallo",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/ciallo",
+      "Notes": "Vector paint program, in active development.",
+      "_id": "ff928249-3d27-4cc2-9352-f1e942535334",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
@@ -1212,6 +2297,42 @@
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "EntityId": "sketchbook.software.sketchbook",
+      "Name": "Sketchbook",
+      "Publisher": "Sketchbook",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "IOS",
+        "ANDROID"
+      ],
+      "Categories": [
+        "SKETCHING"
+      ],
+      "HomepageURL": "https://www.sketchbook.com/",
+      "_id": "78e5494d-0c13-4388-8109-3edd304d48b2",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "sketchbook.software.sketchbookpro",
+      "Name": "Sketchbook Pro",
+      "Publisher": "Sketchbook",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "MACOS",
+        "WINDOWS"
+      ],
+      "Categories": [
+        "SKETCHING"
+      ],
+      "HomepageURL": "https://www.sketchbook.com/",
+      "_id": "a734f042-b2bf-4442-b641-834d88621d06",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "solmazmaabidroid.software.hanvonmacosdriver",
       "Name": "Hanvon macOS Driver",
       "Publisher": "solmazmaabi-droid",
@@ -1295,6 +2416,60 @@
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "EntityId": "spline.software.spline",
+      "Name": "Spline",
+      "Publisher": "Spline",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "MODELING_3D"
+      ],
+      "HomepageURL": "https://spline.design/",
+      "_id": "05074e18-0a7d-47fb-bdea-d3d83f24e547",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "steffest.software.dpaintjs",
+      "Name": "DPaint-js",
+      "Publisher": "Steffest",
+      "Kind": "APP",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "PIXEL_ART"
+      ],
+      "Pricing": "FREE",
+      "HomepageURL": "https://www.stef.be/dpaint/",
+      "_id": "a90073b1-fa84-462a-a2f3-566f4b443ff0",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "stylusx.software.stylusx",
+      "Name": "StylusX",
+      "Publisher": "StylusX",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://stylusx.com/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/stylusx",
+      "Notes": "Launched in 2026; taken down around May 2026 and relaunched as StylusX V2 in November 2026.",
+      "_id": "67fc7962-7ddd-4665-9c11-741e9e459883",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "subhaan0804.software.inkdeck",
       "Name": "Inkdeck",
       "Publisher": "subhaan0804",
@@ -1358,6 +2533,38 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "Extends the existing kernel HID driver rather than replacing the input engine.",
       "_id": "83554943-8403-418c-a01d-1ee67ccd073a",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "systemax.software.painttoolsai",
+      "Name": "PaintTool SAI",
+      "Publisher": "SYSTEMAX",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "Categories": [
+        "PAINTING_2D"
+      ],
+      "HomepageURL": "https://systemax.jp/en/sai/",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/painttool-sai",
+      "_id": "7cf9d41b-11ec-485c-9861-2ce7d916795a",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "tabletpro.software.tabletprostudio",
+      "Name": "Tablet Pro Studio",
+      "Publisher": "Tablet Pro",
+      "Kind": "UTILITY",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "HomepageURL": "https://tabletpro.com/",
+      "_id": "f6c8900f-5a82-41bb-9095-d4bb01370770",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
@@ -1446,6 +2653,28 @@
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },
     {
+      "EntityId": "tophatch.software.concepts",
+      "Name": "Concepts",
+      "Publisher": "TopHatch",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WINDOWS",
+        "ANDROID",
+        "IOS",
+        "CHROMEOS"
+      ],
+      "Categories": [
+        "SKETCHING",
+        "NOTE_TAKING"
+      ],
+      "HomepageURL": "https://concepts.app",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/concepts-app",
+      "_id": "76a249cc-45cb-4180-b9bc-96c1780db3b7",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "EntityId": "turistatistik.software.t503driver",
       "Name": "T503 Driver",
       "Publisher": "turistatistik",
@@ -1508,6 +2737,121 @@
       "DocsPage": "https://docs.sevenpens.com/drawtab/guides/drivers/community-tablet-drivers",
       "Notes": "Highlights include a drag-to-edit tablet area with exact numeric fields and a preview before applying.",
       "_id": "4ead0b16-3e5f-4fe3-afa1-d27fe3c8d09b",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "vectorink.software.vectorink",
+      "Name": "VectorInk",
+      "Publisher": "VectorInk",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB",
+        "ANDROID"
+      ],
+      "Categories": [
+        "VECTOR"
+      ],
+      "Links": [
+        {
+          "Type": "STORE",
+          "URL": "https://play.google.com/store/apps/details?id=com.app.vectorink",
+          "Title": "Google Play"
+        }
+      ],
+      "_id": "05daa482-50a9-464f-ad37-43e069249d31",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "voxelcanvas.software.voxelcanvas",
+      "Name": "Voxelcanvas",
+      "Publisher": "Voxelcanvas",
+      "Kind": "APP",
+      "Origin": "COMMERCIAL",
+      "Platforms": [
+        "WEB"
+      ],
+      "Categories": [
+        "MODELING_3D"
+      ],
+      "HomepageURL": "https://voxelcanvas.io/",
+      "_id": "4d299713-0608-4597-abe7-a19ecb655688",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "wacom.software.instantpendisplay",
+      "Name": "Wacom Instant Pen Display",
+      "Publisher": "Wacom",
+      "Kind": "UTILITY",
+      "Origin": "VENDOR",
+      "Platforms": [
+        "ANDROID"
+      ],
+      "Status": "BETA",
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/wacom-instant-pen-display",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.dtha140",
+          "Label": "Wacom MovinkPad Pro 14"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.dtha116",
+          "Label": "Wacom MovinkPad 11"
+        }
+      ],
+      "Notes": "Makes a MovinkPad work like a pen display attached to a computer. A beta feature in the Wacom Labs app.",
+      "_id": "a8a27033-110b-49c1-a1c2-f24c3c6bf37e",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "wacom.software.preferencefileutility",
+      "Name": "Wacom Preference File Utility",
+      "Publisher": "Wacom",
+      "Kind": "UTILITY",
+      "Origin": "VENDOR",
+      "Platforms": [
+        "WINDOWS"
+      ],
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/wacom-preference-file-utility",
+      "TargetScope": "BROAD",
+      "TargetNote": "Tablets using the Wacom driver.",
+      "Notes": "Backs up or deletes Wacom driver user preferences (PrefUtil.exe).",
+      "_id": "ed757904-d30c-4585-8ed7-414ed2edbb92",
+      "_CreateDate": "2026-12-19T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "EntityId": "wacom.software.wacomcanvas",
+      "Name": "Wacom Canvas",
+      "Publisher": "Wacom",
+      "Kind": "APP",
+      "Origin": "VENDOR",
+      "Platforms": [
+        "ANDROID"
+      ],
+      "Categories": [
+        "SKETCHING"
+      ],
+      "DocsPage": "https://docs.sevenpens.com/drawtab/catalog/apps/wacom-canvas",
+      "PlatformNotes": "Android only, on Wacom MovinkPad tablets.",
+      "TargetScope": "SPECIFIC",
+      "Targets": [
+        {
+          "TabletEntityId": "wacom.tablet.dtha116",
+          "Label": "Wacom MovinkPad 11"
+        },
+        {
+          "TabletEntityId": "wacom.tablet.dtha140",
+          "Label": "Wacom MovinkPad Pro 14"
+        }
+      ],
+      "Notes": "Simple sketching app that comes with Wacom MovinkPad tablets. Drawings can be sent to Clip Studio Paint.",
+      "_id": "8f9b3e15-de4a-416b-8f0f-e03e4cfd4e7c",
       "_CreateDate": "2026-12-19T00:00:00.000Z",
       "_ModifiedDate": "2026-12-19T00:00:00.000Z"
     },

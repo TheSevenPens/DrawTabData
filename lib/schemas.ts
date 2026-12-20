@@ -567,8 +567,23 @@ export const DriverSchema = v.pipe(v.strictObject({
 
 export const SOFTWARE_KINDS = ["DRIVER", "DRIVER_FRONTEND", "DRIVER_PATCH", "APP", "UTILITY"] as const;
 export const SoftwareKindEnum = v.picklist(SOFTWARE_KINDS);
-/** Kinds that sit in the tablet-driver stack and may carry BasedOn / Targets. */
+/** Kinds that sit in the tablet-driver stack (the Explorer's drivers tab). */
 export const DRIVER_SOFTWARE_KINDS: readonly string[] = ["DRIVER", "DRIVER_FRONTEND", "DRIVER_PATCH"];
+/** Kinds listed as apps (the Explorer's apps tab); only these carry Categories / Pricing. */
+export const APP_SOFTWARE_KINDS: readonly string[] = ["APP", "UTILITY"];
+
+// What an app is for. The first nine follow the headings of the docs'
+// list-of-apps page; an app may have several.
+export const SOFTWARE_CATEGORIES = [
+  "PAINTING_2D", "PIXEL_ART", "SKETCHING", "VECTOR", "MODELING_3D", "PHOTO_EDITING",
+  "PRESENTING", "DIAGRAMMING", "NOTE_TAKING", "ANIMATION",
+] as const;
+export const SoftwareCategoryEnum = v.picklist(SOFTWARE_CATEGORIES);
+
+// FREEMIUM: free with paid features or tiers. Set only when known; detail
+// (store price differences, plan costs) goes in PricingNote.
+export const SOFTWARE_PRICING = ["FREE", "ONE_TIME", "SUBSCRIPTION", "FREEMIUM"] as const;
+export const SoftwarePricingEnum = v.picklist(SOFTWARE_PRICING);
 
 export const SOFTWARE_ORIGINS = ["COMMUNITY", "VENDOR", "COMMERCIAL"] as const;
 export const SoftwareOriginEnum = v.picklist(SOFTWARE_ORIGINS);
@@ -631,6 +646,9 @@ export const SoftwareSchema = v.pipe(v.strictObject({
   PlatformNotes: v.optional(TrimmedString),
   FirstReleaseDate: v.optional(PartialDateString),
   Status: v.optional(SoftwareStatusEnum),
+  Categories: v.optional(v.array(SoftwareCategoryEnum)),
+  Pricing: v.optional(SoftwarePricingEnum),
+  PricingNote: v.optional(TrimmedString),
   // An SPDX id (MIT, GPL-3.0, ...) or CUSTOM / SOURCE_AVAILABLE /
   // PROPRIETARY / UNSPECIFIED.
   License: v.optional(TrimmedString),
@@ -657,9 +675,9 @@ export const SoftwareSchema = v.pipe(v.strictObject({
 }), v.rawCheck(({ dataset, addIssue }) => {
   if (!dataset.typed) return;
   const s = dataset.value;
-  if (!DRIVER_SOFTWARE_KINDS.includes(s.Kind)) {
-    for (const field of ["BasedOn", "TargetScope", "Targets", "TargetNote"] as const) {
-      if (s[field] !== undefined) addIssue({ message: `${field} is only for driver kinds (${s.Kind})` });
+  if (!APP_SOFTWARE_KINDS.includes(s.Kind)) {
+    for (const field of ["Categories", "Pricing", "PricingNote"] as const) {
+      if (s[field] !== undefined) addIssue({ message: `${field} is only for app kinds (${s.Kind})` });
     }
   }
   if (s.TargetScope === "SPECIFIC" && !s.Targets?.length) {

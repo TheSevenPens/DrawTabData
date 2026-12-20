@@ -78,13 +78,15 @@ describe("Software data quality", () => {
       .toEqual(["OpenTabletDriver.software.x EntityId: is not <publisher>.software.<slug>"]);
   });
 
-  it("keeps driver-only fields off apps and checks target scopes", () => {
+  it("keeps app-only fields off drivers and checks target scopes", () => {
     const issues = softwareIssues([
-      sw({ Kind: "APP", TargetScope: "BROAD" }),
+      sw({ Pricing: "FREE" }),
+      sw({ EntityId: "opentabletdriver.software.a", Kind: "UTILITY", TargetScope: "BROAD", Pricing: "FREE" }),
       sw({ EntityId: "opentabletdriver.software.b", TargetScope: "SPECIFIC" }),
       sw({ EntityId: "opentabletdriver.software.c", TargetScope: "ALL_OF_BASE" }),
     ]);
-    expect(issues.some((i) => i.includes("TargetScope is only for driver kinds"))).toBe(true);
+    expect(issues.some((i) => i.includes("Pricing is only for app kinds (DRIVER)"))).toBe(true);
+    expect(issues.some((i) => i.includes("opentabletdriver.software.a"))).toBe(false);
     expect(issues.some((i) => i.includes("SPECIFIC needs at least one Targets entry"))).toBe(true);
     expect(issues.some((i) => i.includes("ALL_OF_BASE needs a BasedOn project"))).toBe(true);
   });

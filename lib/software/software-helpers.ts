@@ -4,7 +4,7 @@
 // See docs/SOFTWARE.md.
 
 import type { Software } from "../schemas.js";
-import { BUILT_ON_RELATIONSHIPS } from "../schemas.js";
+import { BUILT_ON_RELATIONSHIPS, DRIVER_SOFTWARE_KINDS } from "../schemas.js";
 
 export const SOFTWARE_KIND_LABELS: Record<string, string> = {
   DRIVER: "Driver",
@@ -35,6 +35,35 @@ export const SOFTWARE_RELATIONSHIP_LABELS: Record<string, string> = {
   WHITE_LABEL: "White-label of",
 };
 
+export const SOFTWARE_CATEGORY_LABELS: Record<string, string> = {
+  PAINTING_2D: "Creative 2D",
+  PIXEL_ART: "Sprites and pixel art",
+  SKETCHING: "Sketching",
+  VECTOR: "Vector",
+  MODELING_3D: "3D",
+  PHOTO_EDITING: "Photo editing",
+  PRESENTING: "Presenting",
+  DIAGRAMMING: "Diagramming and whiteboarding",
+  NOTE_TAKING: "Note-taking",
+  ANIMATION: "Animation",
+};
+
+export const SOFTWARE_PRICING_LABELS: Record<string, string> = {
+  FREE: "Free",
+  ONE_TIME: "One-time purchase",
+  SUBSCRIPTION: "Subscription",
+  FREEMIUM: "Free with paid features",
+};
+
+export function softwareCategoriesLabel(s: Pick<Software, "Categories">): string {
+  return (s.Categories ?? []).map((c) => SOFTWARE_CATEGORY_LABELS[c] ?? c).join(", ");
+}
+
+export function softwarePricingLabel(pricing: string | undefined): string {
+  if (!pricing) return "";
+  return SOFTWARE_PRICING_LABELS[pricing] ?? pricing;
+}
+
 export const SOFTWARE_LICENSE_LABELS: Record<string, string> = {
   CUSTOM: "Custom / non-standard",
   SOURCE_AVAILABLE: "Source-available",
@@ -57,7 +86,8 @@ export function softwareLicenseLabel(license: string | undefined): string {
 
 /** True when the project builds on an existing driver (front-end, fork,
  * port, patch) rather than being a new driver of its own. */
-export function isBuiltOnExistingDriver(s: Pick<Software, "BasedOn">): boolean {
+export function isBuiltOnExistingDriver(s: Pick<Software, "BasedOn" | "Kind">): boolean {
+  if (!DRIVER_SOFTWARE_KINDS.includes(s.Kind)) return false;
   return (s.BasedOn ?? []).some((b) => BUILT_ON_RELATIONSHIPS.includes(b.Relationship));
 }
 
