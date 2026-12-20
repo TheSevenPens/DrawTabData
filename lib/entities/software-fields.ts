@@ -1,7 +1,6 @@
 import type { Software } from "../schemas.js";
 import {
   SOFTWARE_KINDS, SOFTWARE_ORIGINS, SOFTWARE_STATUSES, SOFTWARE_TARGET_SCOPES, SOFTWARE_AI_ASSISTANCE,
-  SOFTWARE_PRICING,
 } from "../schemas.js";
 import type { FieldDisplayDef, Step } from "@thesevenpens/queriton";
 import {
@@ -57,9 +56,10 @@ export const SOFTWARE_FIELDS: FieldDisplayDef<Software>[] = [
     key: "Categories", label: "Categories", getValue: (s) => (s.Categories ?? []).join(", "),
     getDisplayValue: (s) => softwareCategoriesLabel(s), type: "string", group: "App",
   },
+  // Stored codes joined ("ONE_TIME, SUBSCRIPTION"), so `Pricing contains SUBSCRIPTION` works.
   {
-    key: "Pricing", label: "Pricing", getValue: (s) => s.Pricing ?? "", getDisplayValue: (s) => softwarePricingLabel(s.Pricing),
-    type: "enum", enumValues: [...SOFTWARE_PRICING], group: "App",
+    key: "Pricing", label: "Pricing", getValue: (s) => (s.Pricing ?? []).join(", "),
+    getDisplayValue: (s) => softwarePricingLabel(s.Pricing), type: "string", group: "App",
   },
   { key: "PricingNote", label: "Pricing Note", getValue: (s) => s.PricingNote ?? "", type: "string", group: "App" },
   // Driver (also used by utilities that target specific tablets)

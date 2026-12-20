@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
-  isBuiltOnExistingDriver, parseSoftwareEntityId, softwareCategoriesLabel, softwarePricingLabel, publisherSlug, softwareBuiltOn, softwareForTablet,
+  isBuiltOnExistingDriver, parseSoftwareEntityId, softwareCategoriesLabel, softwarePricingLabel, appPlatformChoices, publisherSlug, softwareBuiltOn, softwareForTablet,
   softwarePlatformsLabel, softwareTargetsLabel, softwareLicenseLabel,
 } from "./software-helpers.js";
 
@@ -60,7 +60,16 @@ describe("app labels", () => {
   it("labels categories with the docs headings and pricing in words", () => {
     expect(softwareCategoriesLabel({ Categories: ["PAINTING_2D", "MODELING_3D"] })).toBe("Creative 2D, 3D");
     expect(softwareCategoriesLabel({})).toBe("");
-    expect(softwarePricingLabel("ONE_TIME")).toBe("One-time purchase");
+    expect(softwarePricingLabel(["ONE_TIME"])).toBe("One-time purchase");
+    expect(softwarePricingLabel(["ONE_TIME", "SUBSCRIPTION"])).toBe("One-time purchase or Subscription");
     expect(softwarePricingLabel(undefined)).toBe("");
+  });
+});
+
+describe("appPlatformChoices", () => {
+  it("maps platforms to the apps list choices, folding iOS and iPadOS together", () => {
+    expect(appPlatformChoices({ Platforms: ["IPADOS"] })).toEqual(["IPAD"]);
+    expect(appPlatformChoices({ Platforms: ["IOS", "WINDOWS"] })).toEqual(["WINDOWS", "IPAD"]);
+    expect(appPlatformChoices({ Platforms: [] })).toEqual([]);
   });
 });
