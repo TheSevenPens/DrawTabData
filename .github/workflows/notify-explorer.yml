@@ -1,0 +1,41 @@
+name: Notify Explorer
+
+# Tells DrawTabDataExplorer that the data on master changed, so its
+# bump-data.yml picks the new commit up within minutes instead of polling.
+# Runs only after CI passes on a push to master: a commit that fails CI here
+# is not offered to the Explorer (its own checks would reject it anyway).
+#
+# Needs the repository secret EXPLORER_DISPATCH_TOKEN: a fine-grained personal
+# access token for TheSevenPens/DrawTabDataExplorer only, with the
+# "Contents: Read and write" permission (what the repository_dispatch API
+# requires). Without it this workflow skips with a notice instead of failing,
+# and the Explorer's daily safety-net run still catches up.
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [master]
+
+permissions: {}
+
+jobs:
+  notify:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Send data-updated to DrawTabDataExplorer
+        env:
+          GH_TOKEN: ${{ secrets.EXPLORER_DISPATCH_TOKEN }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::EXPLORER_DISPATCH_TOKEN is not set, so the Explorer was not notified. Its daily run will pick up $SHA."
+            exit 0
+          fi
+          gh api -X POST repos/TheSevenPens/DrawTabDataExplorer/dispatches \
+            -f event_type=data-updated \
+            -f "client_payload[sha]=$SHA"
+          echo "Sent data-updated for $SHA."
