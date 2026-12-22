@@ -9,9 +9,19 @@
 
 export type DriverPlatform = "WINDOWS" | "MACOS";
 
+export const FIRST_SUPPORTED_DRIVER_FIELDS = [
+  { field: "FirstSupportedWindowsDriver", platform: "WINDOWS" },
+  { field: "FirstSupportedMacOSDriver", platform: "MACOS" },
+] as const satisfies readonly { field: string; platform: DriverPlatform }[];
+
 export const LAST_SUPPORTED_DRIVER_FIELDS = [
   { field: "LastSupportedWindowsDriver", platform: "WINDOWS" },
   { field: "LastSupportedMacOSDriver", platform: "MACOS" },
+] as const satisfies readonly { field: string; platform: DriverPlatform }[];
+
+export const SUPPORTED_DRIVER_FIELDS = [
+  ...FIRST_SUPPORTED_DRIVER_FIELDS,
+  ...LAST_SUPPORTED_DRIVER_FIELDS,
 ] as const satisfies readonly { field: string; platform: DriverPlatform }[];
 
 /**

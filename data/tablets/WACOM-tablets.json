@@ -244,7 +244,7 @@
         "EntityId": "wacom.tablet.ctc4110wl",
         "_id": "25487c6c-8759-473d-b92a-68be45189112",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -350,13 +350,16 @@
         ],
         "Family": "wacom.tabletfamily.wacom_one_2023",
         "Notes": "Report rate is Kuuube's measurement (Pen/Mouse Report Rate column of Kuuube's Wacom Tablet Mastersheet), not a manufacturer spec.",
+        "FirstSupportedWindowsDriver": "6.4.3-1",
+        "FirstSupportedMacOSDriver": "6.4.3-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -364,7 +367,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -413,7 +417,7 @@
         "EntityId": "wacom.tablet.ctc6110wl",
         "_id": "0f06387e-bc05-4ebf-804f-48baaa5ec759",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -532,13 +536,16 @@
         ],
         "Family": "wacom.tabletfamily.wacom_one_2023",
         "Notes": "Report rate is Kuuube's measurement (Pen/Mouse Report Rate column of Kuuube's Wacom Tablet Mastersheet), not a manufacturer spec.",
+        "FirstSupportedWindowsDriver": "6.4.3-1",
+        "FirstSupportedMacOSDriver": "6.4.3-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -546,7 +553,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -1820,7 +1828,7 @@
         "EntityId": "wacom.tablet.cth490",
         "_id": "eefb4b7e-5061-4a89-8b9a-de7515d462e5",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -1849,6 +1857,8 @@
             }
           }
         ],
+        "FirstSupportedWindowsDriver": "6.3.14-1",
+        "FirstSupportedMacOSDriver": "6.3.14-2",
         "LastSupportedWindowsDriver": "6.4.10-3",
         "LastSupportedMacOSDriver": "6.4.10-3",
         "Name": "Intuos Draw|Art|Photo|Comic Small",
@@ -1870,7 +1880,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -1881,7 +1892,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -2204,7 +2216,7 @@
         "EntityId": "wacom.tablet.cth690",
         "_id": "21687a90-eddd-4727-81cc-bc30b4f04a21",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -2223,6 +2235,8 @@
             }
           }
         ],
+        "FirstSupportedWindowsDriver": "6.3.14-1",
+        "FirstSupportedMacOSDriver": "6.3.14-2",
         "LastSupportedWindowsDriver": "6.4.10-3",
         "LastSupportedMacOSDriver": "6.4.10-3",
         "Name": "Intuos Draw|Art|Photo|Comic Medium",
@@ -2244,7 +2258,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -2255,7 +2270,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -2302,7 +2318,7 @@
         "EntityId": "wacom.tablet.ctk4120",
         "_id": "2dc21f15-56f9-41ee-b349-64a6ff9e7060",
         "_CreateDate": "2026-09-29T12:27:10.486Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -2321,13 +2337,16 @@
           "wacom.pen.acp502"
         ],
         "Notes": "Specs from Wacom China's spec sheet for the small (announced and opened for pre-order 2026-09-29) and Kuuube's Wacom Tablet Mastersheet. Ships with the Wacom Lite Pen (ACP-502). Also works with Pro Pen 3 nibs and pens, the Wacom One pen, and Wacom-EMR stationery pens. Requires Windows 11, macOS 14, Android 14 or HarmonyOS 7 or later.",
+        "FirstSupportedWindowsDriver": "6.4.15-1",
+        "FirstSupportedMacOSDriver": "6.4.15-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -2335,7 +2354,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -2378,7 +2398,7 @@
         "EntityId": "wacom.tablet.ctk6120",
         "_id": "bd9a2f40-b2f6-498f-9f85-0942ff50d80f",
         "_CreateDate": "2026-09-29T12:27:10.486Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -2397,13 +2417,16 @@
           "wacom.pen.acp502"
         ],
         "Notes": "Specs from Wacom China's spec sheet for the medium (announced and opened for pre-order 2026-09-29) and Kuuube's Wacom Tablet Mastersheet. Ships with the Wacom Lite Pen (ACP-502). Also works with Pro Pen 3 nibs and pens, the Wacom One pen, and Wacom-EMR stationery pens. Requires Windows 11, macOS 14, Android 14 or HarmonyOS 7 or later.",
+        "FirstSupportedWindowsDriver": "6.4.15-1",
+        "FirstSupportedMacOSDriver": "6.4.15-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -2411,7 +2434,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -2454,7 +2478,7 @@
         "EntityId": "wacom.tablet.ctl4100",
         "_id": "c0b798db-e061-45fe-8ba5-b82bc6497936",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -2533,13 +2557,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_intuos_2018",
+        "FirstSupportedWindowsDriver": "6.3.28-3",
+        "FirstSupportedMacOSDriver": "6.3.28-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -2547,7 +2574,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -2597,7 +2625,7 @@
         "EntityId": "wacom.tablet.ctl4100wl",
         "_id": "8e17d9b8-7a38-4c37-9add-6bdc82091525",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -2676,13 +2704,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_intuos_2018",
+        "FirstSupportedWindowsDriver": "6.3.28-3",
+        "FirstSupportedMacOSDriver": "6.3.28-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -2690,7 +2721,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -2967,7 +2999,7 @@
         "EntityId": "wacom.tablet.ctl472",
         "_id": "3d706816-ba5d-4787-a333-bea467bed0b3",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -3020,13 +3052,16 @@
           "wacom.pen.lp190k"
         ],
         "Family": "wacom.tabletfamily.wacom_onebywacom_2019",
+        "FirstSupportedWindowsDriver": "6.3.24-2",
+        "FirstSupportedMacOSDriver": "6.3.24-1",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -3034,7 +3069,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -3171,7 +3207,7 @@
         "EntityId": "wacom.tablet.ctl490",
         "_id": "fe35e68e-3e14-4769-9387-014cd5a2f258",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -3200,6 +3236,8 @@
             }
           }
         ],
+        "FirstSupportedWindowsDriver": "6.3.14-1",
+        "FirstSupportedMacOSDriver": "6.3.14-2",
         "LastSupportedWindowsDriver": "6.4.10-3",
         "LastSupportedMacOSDriver": "6.4.10-3",
         "Name": "Intuos Small",
@@ -3221,7 +3259,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -3232,7 +3271,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -3275,7 +3315,7 @@
         "EntityId": "wacom.tablet.ctl6100",
         "_id": "592ea84b-72ab-4a58-8085-bbb92bd848e3",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -3342,13 +3382,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_intuos_2018",
+        "FirstSupportedWindowsDriver": "6.3.28-3",
+        "FirstSupportedMacOSDriver": "6.3.28-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -3356,7 +3399,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -3406,7 +3450,7 @@
         "EntityId": "wacom.tablet.ctl6100wl",
         "_id": "7ceb1b93-8807-4054-99b4-5ad82c4907ce",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -3485,13 +3529,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_intuos_2018",
+        "FirstSupportedWindowsDriver": "6.3.28-3",
+        "FirstSupportedMacOSDriver": "6.3.28-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -3499,7 +3546,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -3692,7 +3740,7 @@
         "EntityId": "wacom.tablet.ctl672",
         "_id": "1590d7ad-3e30-40ef-95ee-95ecaa36bd65",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -3745,13 +3793,16 @@
           "wacom.pen.lp190k"
         ],
         "Family": "wacom.tabletfamily.wacom_onebywacom_2019",
+        "FirstSupportedWindowsDriver": "6.3.24-2",
+        "FirstSupportedMacOSDriver": "6.3.24-1",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -3759,7 +3810,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -3896,7 +3948,7 @@
         "EntityId": "wacom.tablet.ctl690",
         "_id": "6cae6cd5-eaa2-43b1-ac8c-26379890532b",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -3914,6 +3966,8 @@
             }
           }
         ],
+        "FirstSupportedWindowsDriver": "6.3.14-1",
+        "FirstSupportedMacOSDriver": "6.3.14-2",
         "LastSupportedWindowsDriver": "6.4.10-3",
         "LastSupportedMacOSDriver": "6.4.10-3",
         "Name": "Intuos Medium",
@@ -3935,7 +3989,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -3946,7 +4001,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -4057,7 +4113,7 @@
         "EntityId": "wacom.tablet.dtc121",
         "_id": "488f6512-a695-49d9-83fe-92d90b70a5d3",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -4136,13 +4192,16 @@
           "wacom.pen.cp923"
         ],
         "Family": "wacom.tabletfamily.wacom_ondpendisplaygen2",
+        "FirstSupportedWindowsDriver": "6.4.3-1",
+        "FirstSupportedMacOSDriver": "6.4.3-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -4150,7 +4209,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -4225,7 +4285,7 @@
         "EntityId": "wacom.tablet.dtc133",
         "_id": "24a318ae-8530-4678-ad33-ff117efe7b57",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -4369,13 +4429,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_ondpendisplaygen1",
+        "FirstSupportedWindowsDriver": "6.3.38-2",
+        "FirstSupportedMacOSDriver": "6.3.38-3",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -4383,7 +4446,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -4451,7 +4515,7 @@
         "EntityId": "wacom.tablet.dtc141",
         "_id": "79fc0e63-3dc7-4a14-9e99-dc1400196da7",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -4588,13 +4652,16 @@
           "1 x nib removal tool",
           "1 x USB Type-C Cable (1.8m)"
         ],
+        "FirstSupportedWindowsDriver": "6.4.11-1",
+        "FirstSupportedMacOSDriver": "6.4.11-1",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -4602,7 +4669,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -4886,7 +4954,7 @@
         "EntityId": "wacom.tablet.dth1152",
         "_id": "4298e139-ddbb-4f23-9411-5ceff251a0e5",
         "_CreateDate": "2026-11-20T01:16:29.845Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -4904,6 +4972,8 @@
             "ContentType": "PDF"
           }
         ],
+        "FirstSupportedWindowsDriver": "6.3.24-5a",
+        "FirstSupportedMacOSDriver": "6.3.24-1",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
@@ -4941,11 +5011,13 @@
         "EntityId": "wacom.tablet.dth1300",
         "_id": "34036930-e9ad-47c6-95de-d09dddda173a",
         "_CreateDate": "2026-04-21T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-06T07:34:13Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
         "Id": "DTH-1300",
+        "FirstSupportedWindowsDriver": "6.3.11-4a",
+        "FirstSupportedMacOSDriver": "6.3.11-3a",
         "LastSupportedWindowsDriver": "6.4.10-3",
         "LastSupportedMacOSDriver": "6.4.10-3",
         "Status": "DISCONTINUED",
@@ -4963,7 +5035,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -4974,7 +5047,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         },
@@ -4999,7 +5073,7 @@
         "EntityId": "wacom.tablet.dth1320",
         "_id": "3b565a01-0544-4dee-bbd2-aeba06af96b4",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -5028,6 +5102,8 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_cintiqpro",
+        "FirstSupportedWindowsDriver": "6.3.19-3",
+        "FirstSupportedMacOSDriver": "6.3.19-6",
         "LastSupportedWindowsDriver": "6.4.14-1",
         "LastSupportedMacOSDriver": "6.4.14-2",
         "DriverSupport": {
@@ -5038,7 +5114,8 @@
             "EvidenceUrls": [
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.14-1.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ],
             "Notes": "Wacom’s update manifest is not consistent with the explicit cutoff for these first-generation products. Use the release notes and regional notice."
           },
@@ -5050,7 +5127,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.14-2.html",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
-              "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7"
+              "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7",
+              "https://link.wacom.com/wdc/update.xml"
             ],
             "Notes": "6.4.15-1 for macOS was publicly available by 2026-10-07; its build-specific notes were not found. 6.4.15-2 is the earliest explicit macOS removal note verified, not a claim that -2 was the first incompatible build. Wacom’s update manifest is not consistent with the explicit cutoff for these first-generation products. Use the release notes and regional notice."
           }
@@ -5102,7 +5180,7 @@
         "EntityId": "wacom.tablet.dth134",
         "_id": "d7c42106-22bf-4ce6-94a6-69780728df21",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -5233,13 +5311,16 @@
           "wacom.pen.cp923"
         ],
         "Family": "wacom.tabletfamily.wacom_ondpendisplaygen2",
+        "FirstSupportedWindowsDriver": "6.4.3-1",
+        "FirstSupportedMacOSDriver": "6.4.3-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -5247,7 +5328,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -5322,7 +5404,7 @@
         "EntityId": "wacom.tablet.dth135",
         "_id": "8d4308af-a529-453e-a394-1a739a337785",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -5450,13 +5532,16 @@
           "wacom.pen.acp500"
         ],
         "Family": "wacom.tabletfamily.wacom_movink_2024",
+        "FirstSupportedWindowsDriver": "6.4.6-1",
+        "FirstSupportedMacOSDriver": "6.4.6-3",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.6-1.html"
             ]
           },
           "MacOS": {
@@ -5464,7 +5549,9 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml",
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.6-3.html"
             ]
           }
         }
@@ -5542,7 +5629,7 @@
         "EntityId": "wacom.tablet.dth1620",
         "_id": "10e6422e-9fd3-47dd-9a57-e356ce4ca446",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -5610,6 +5697,8 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_cintiqpro",
+        "FirstSupportedWindowsDriver": "6.3.19-3",
+        "FirstSupportedMacOSDriver": "6.3.19-6",
         "LastSupportedWindowsDriver": "6.4.14-1",
         "LastSupportedMacOSDriver": "6.4.14-2",
         "DriverSupport": {
@@ -5620,7 +5709,8 @@
             "EvidenceUrls": [
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.14-1.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ],
             "Notes": "Wacom’s update manifest is not consistent with the explicit cutoff for these first-generation products. Use the release notes and regional notice."
           },
@@ -5632,7 +5722,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.14-2.html",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
-              "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7"
+              "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7",
+              "https://link.wacom.com/wdc/update.xml"
             ],
             "Notes": "6.4.15-1 for macOS was publicly available by 2026-10-07; its build-specific notes were not found. 6.4.15-2 is the earliest explicit macOS removal note verified, not a claim that -2 was the first incompatible build. Wacom’s update manifest is not consistent with the explicit cutoff for these first-generation products. Use the release notes and regional notice."
           }
@@ -5711,7 +5802,7 @@
         "EntityId": "wacom.tablet.dth167",
         "_id": "6211dc1c-5a5c-45f3-988f-917870e4e0c1",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -5813,13 +5904,16 @@
           "wacom.pen.kp504e"
         ],
         "Family": "wacom.tabletfamily.wacom_cintiqpro",
+        "FirstSupportedWindowsDriver": "6.3.44-1",
+        "FirstSupportedMacOSDriver": "6.3.44-1",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -5827,7 +5921,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -5902,7 +5997,7 @@
         "EntityId": "wacom.tablet.dth172",
         "_id": "89036dec-a3cc-4f7a-8ee8-1d9ff9faadba",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -5979,13 +6074,16 @@
           "wacom.pen.acp500"
         ],
         "Family": "wacom.tabletfamily.wacom_cintiqpro",
+        "FirstSupportedWindowsDriver": "6.4.4-2",
+        "FirstSupportedMacOSDriver": "6.4.4-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.4-2.html"
             ]
           },
           "MacOS": {
@@ -5993,7 +6091,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.4-2.html"
             ]
           }
         }
@@ -6153,7 +6252,7 @@
         "EntityId": "wacom.tablet.dth227",
         "_id": "f74b002f-cac5-4490-9ace-943893d53427",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -6216,13 +6315,16 @@
           "wacom.pen.acp500"
         ],
         "Family": "wacom.tabletfamily.wacom_cintiqpro",
+        "FirstSupportedWindowsDriver": "6.4.4-2",
+        "FirstSupportedMacOSDriver": "6.4.4-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.4-2.html"
             ]
           },
           "MacOS": {
@@ -6230,7 +6332,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.4-2.html"
             ]
           }
         }
@@ -6398,7 +6501,7 @@
         "EntityId": "wacom.tablet.dth2420",
         "_id": "b70dbf2f-ceb0-415c-873f-33b4a0e07ad3",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -6479,13 +6582,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_cintiqpro",
+        "FirstSupportedWindowsDriver": "6.3.27-2",
+        "FirstSupportedMacOSDriver": "6.3.27-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -6493,7 +6599,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -6589,7 +6696,7 @@
         "EntityId": "wacom.tablet.dth246",
         "_id": "62cd9b73-c996-422b-93c4-4c128acdaf6e",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -6681,13 +6788,16 @@
           "wacom.pen.acp500"
         ],
         "Family": "wacom.tabletfamily.wacom_cintiq",
+        "FirstSupportedWindowsDriver": "6.4.10-3",
+        "FirstSupportedMacOSDriver": "6.4.10-3",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -6695,7 +6805,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -6774,7 +6885,7 @@
         "EntityId": "wacom.tablet.dth2700",
         "_id": "b1f8fdf3-b111-45f7-9586-10af017cc2ec",
         "_CreateDate": "2026-04-21T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -6792,6 +6903,8 @@
             }
           }
         ],
+        "FirstSupportedWindowsDriver": "6.3.11w3",
+        "FirstSupportedMacOSDriver": "6.3.11w3",
         "LastSupportedWindowsDriver": "6.4.10-3",
         "LastSupportedMacOSDriver": "6.4.10-3",
         "Name": "Cintiq 27 QHD touch",
@@ -6812,7 +6925,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -6823,7 +6937,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -6878,7 +6993,7 @@
         "EntityId": "wacom.tablet.dth271",
         "_id": "8bcb5bb8-87eb-4afb-b6e2-8bbb78675d0c",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -7046,13 +7161,17 @@
           "wacom.pen.acp500"
         ],
         "Family": "wacom.tabletfamily.wacom_cintiqpro",
+        "FirstSupportedWindowsDriver": "6.4.0-8",
+        "FirstSupportedMacOSDriver": "6.4.0-5",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml",
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.0.html"
             ]
           },
           "MacOS": {
@@ -7060,7 +7179,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.0.html"
             ]
           }
         }
@@ -7149,7 +7269,7 @@
         "EntityId": "wacom.tablet.dth3220",
         "_id": "98f3cf20-2478-4184-a94d-bafcf512f740",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -7242,13 +7362,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_cintiqpro",
+        "FirstSupportedWindowsDriver": "6.3.27-2",
+        "FirstSupportedMacOSDriver": "6.3.27-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -7256,7 +7379,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -8006,6 +8130,8 @@
       "Model": {
         "Brand": "WACOM",
         "Id": "DTH-W1310",
+        "FirstSupportedWindowsDriver": "6.3.11w3",
+        "FirstSupportedMacOSDriver": "6.3.11w3",
         "LastSupportedWindowsDriver": "6.4.7-3",
         "LastSupportedMacOSDriver": "6.4.7-2",
         "Name": "Cintiq Companion 2",
@@ -8059,7 +8185,7 @@
         "EntityId": "wacom.tablet.dthw1310",
         "_id": "beddd516-fceb-41cd-a2c4-5359eda92a72",
         "_CreateDate": "2026-07-19T04:17:19.215Z",
-        "_ModifiedDate": "2026-12-06T07:34:13Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "OtherInputs": {
         "Touch": "YES"
@@ -8080,6 +8206,8 @@
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_mobilestudiopro",
         "Notes": "Gen 1 13-inch, sibling of the 16-inch DTH-W1620. Physical/Standalone SKU specs pending.",
+        "FirstSupportedWindowsDriver": "6.3.18-3",
+        "FirstSupportedMacOSDriver": "6.3.18-4",
         "LastSupportedWindowsDriver": "6.4.14-1",
         "LastSupportedMacOSDriver": "6.4.14-2",
         "DriverSupport": {
@@ -8090,7 +8218,8 @@
             "EvidenceUrls": [
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.14-1.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ],
             "Notes": "Wacom’s update manifest is not consistent with the explicit cutoff for these first-generation products. Use the release notes and regional notice."
           },
@@ -8102,7 +8231,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.14-2.html",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
-              "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7"
+              "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7",
+              "https://link.wacom.com/wdc/update.xml"
             ],
             "Notes": "6.4.15-1 for macOS was publicly available by 2026-10-07; its build-specific notes were not found. 6.4.15-2 is the earliest explicit macOS removal note verified, not a claim that -2 was the first incompatible build. Wacom’s update manifest is not consistent with the explicit cutoff for these first-generation products. Use the release notes and regional notice."
           }
@@ -8124,7 +8254,7 @@
         "EntityId": "wacom.tablet.dthw1320",
         "_id": "2fd0da23-3a4e-4951-b2d7-040b4758ac05",
         "_CreateDate": "2026-07-19T04:17:14.020Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "OtherInputs": {
         "Touch": "YES"
@@ -8135,7 +8265,7 @@
         "EntityId": "wacom.tablet.dthw1321",
         "_id": "a7f3b829-1d4c-4e6a-9b2c-3d5e7f1a8b0c",
         "_CreateDate": "2026-04-13T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -8175,13 +8305,16 @@
           "wacom.pen.kp504e"
         ],
         "Status": "DISCONTINUED",
+        "FirstSupportedWindowsDriver": "6.3.36-1",
+        "FirstSupportedMacOSDriver": "6.3.36-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -8189,7 +8322,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -8260,7 +8394,7 @@
         "EntityId": "wacom.tablet.dthw1620",
         "_id": "c9e1f247-3a5b-4d7e-8f0a-1b2c3d4e5f6a",
         "_CreateDate": "2026-04-13T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -8288,6 +8422,8 @@
           "wacom.pen.kp504e"
         ],
         "Status": "DISCONTINUED",
+        "FirstSupportedWindowsDriver": "6.3.18-3",
+        "FirstSupportedMacOSDriver": "6.3.18-4",
         "LastSupportedWindowsDriver": "6.4.14-1",
         "LastSupportedMacOSDriver": "6.4.14-2",
         "DriverSupport": {
@@ -8298,7 +8434,8 @@
             "EvidenceUrls": [
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.14-1.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ],
             "Notes": "Wacom’s update manifest is not consistent with the explicit cutoff for these first-generation products. Use the release notes and regional notice."
           },
@@ -8310,7 +8447,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.14-2.html",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
-              "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7"
+              "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7",
+              "https://link.wacom.com/wdc/update.xml"
             ],
             "Notes": "6.4.15-1 for macOS was publicly available by 2026-10-07; its build-specific notes were not found. 6.4.15-2 is the earliest explicit macOS removal note verified, not a claim that -2 was the first incompatible build. Wacom’s update manifest is not consistent with the explicit cutoff for these first-generation products. Use the release notes and regional notice."
           }
@@ -8373,7 +8511,7 @@
         "EntityId": "wacom.tablet.dthw1621",
         "_id": "f1a2b3c4-d5e6-4f7a-8b9c-0d1e2f3a4b5c",
         "_CreateDate": "2026-04-13T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -8413,13 +8551,16 @@
           "wacom.pen.kp504e"
         ],
         "Status": "DISCONTINUED",
+        "FirstSupportedWindowsDriver": "6.3.36-1",
+        "FirstSupportedMacOSDriver": "6.3.36-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -8427,7 +8568,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -8776,7 +8918,7 @@
         "EntityId": "wacom.tablet.dtk1660",
         "_id": "2c1a78ac-9e67-4650-96cb-c0b526034f5c",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -8880,13 +9022,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_cintiq",
+        "FirstSupportedWindowsDriver": "6.3.32-4",
+        "FirstSupportedMacOSDriver": "6.3.32-4",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -8894,7 +9039,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -8963,7 +9109,7 @@
         "EntityId": "wacom.tablet.dtk168",
         "_id": "fae638fa-e305-434a-a2a6-f6852ec8c02e",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -9042,13 +9188,16 @@
           "wacom.pen.acp500"
         ],
         "Family": "wacom.tabletfamily.wacom_cintiq",
+        "FirstSupportedWindowsDriver": "6.4.10-3",
+        "FirstSupportedMacOSDriver": "6.4.10-3",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -9056,7 +9205,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -9388,7 +9538,7 @@
         "EntityId": "wacom.tablet.dtk2260",
         "_id": "105e4152-9817-43dc-9a12-33a64bb9d820",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -9469,13 +9619,16 @@
           "wacom.pen.kp504e"
         ],
         "Family": "wacom.tabletfamily.wacom_cintiq",
+        "FirstSupportedWindowsDriver": "6.3.35-3",
+        "FirstSupportedMacOSDriver": "6.3.35-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -9483,7 +9636,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -9666,7 +9820,7 @@
         "EntityId": "wacom.tablet.dtk2420",
         "_id": "c7993e5b-4283-4365-8a0d-97fece793f37",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -9747,13 +9901,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_cintiqpro",
+        "FirstSupportedWindowsDriver": "6.3.27-2",
+        "FirstSupportedMacOSDriver": "6.3.27-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -9761,7 +9918,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -9857,7 +10015,7 @@
         "EntityId": "wacom.tablet.dtk246",
         "_id": "98f59bc7-4ba6-49f0-b3b2-4acafcffe64c",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -9898,13 +10056,16 @@
           "wacom.pen.acp500"
         ],
         "Family": "wacom.tabletfamily.wacom_cintiq",
+        "FirstSupportedWindowsDriver": "6.4.10-3",
+        "FirstSupportedMacOSDriver": "6.4.10-3",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -9912,7 +10073,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -9967,7 +10129,7 @@
         "EntityId": "wacom.tablet.dtk2700",
         "_id": "d8b80e4e-6210-418c-a611-cfc63cfc5635",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -10035,6 +10197,8 @@
             }
           }
         ],
+        "FirstSupportedWindowsDriver": "6.3.11w3",
+        "FirstSupportedMacOSDriver": "6.3.11w3",
         "LastSupportedWindowsDriver": "6.4.10-3",
         "LastSupportedMacOSDriver": "6.4.10-3",
         "Name": "Cintiq 27 QHD",
@@ -10055,7 +10219,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -10066,7 +10231,8 @@
               "https://community.wacom.com.cn/driver_detail_1698.html",
               "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
               "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -13670,7 +13836,7 @@
         "EntityId": "wacom.tablet.pth460",
         "_id": "8ab0e087-96ce-41cd-aaae-95e09aec20be",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -13737,13 +13903,16 @@
           "wacom.pen.kp504e"
         ],
         "Family": "wacom.tabletfamily.wacom_intuospro_2017",
+        "FirstSupportedWindowsDriver": "6.3.33-3",
+        "FirstSupportedMacOSDriver": "6.3.33-5",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -13751,7 +13920,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -14124,7 +14294,7 @@
         "EntityId": "wacom.tablet.pth660",
         "_id": "01d122e2-5c75-47df-bc91-171476994174",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -14204,13 +14374,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_intuospro_2017",
+        "FirstSupportedWindowsDriver": "6.3.20-3",
+        "FirstSupportedMacOSDriver": "6.3.20-4",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -14218,7 +14391,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -14482,7 +14656,7 @@
         "EntityId": "wacom.tablet.pth860",
         "_id": "adc0adc8-d2dc-4208-abd3-ec22fb66951d",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -14536,13 +14710,16 @@
         ],
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_intuospro_2017",
+        "FirstSupportedWindowsDriver": "6.3.20-3",
+        "FirstSupportedMacOSDriver": "6.3.20-4",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -14550,7 +14727,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -14933,7 +15111,7 @@
         "EntityId": "wacom.tablet.ptk470",
         "_id": "f710bda9-5117-4828-bf93-c6303182a107",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -15089,13 +15267,16 @@
           }
         ],
         "Family": "wacom.tabletfamily.wacom_intuospro_2025",
+        "FirstSupportedWindowsDriver": "6.4.9-2",
+        "FirstSupportedMacOSDriver": "6.4.9-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -15103,7 +15284,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -15466,7 +15648,7 @@
         "EntityId": "wacom.tablet.ptk670",
         "_id": "5da0b9e8-2bb6-4b3e-a586-186eda0a3a5e",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -15635,13 +15817,16 @@
           }
         ],
         "Family": "wacom.tabletfamily.wacom_intuospro_2025",
+        "FirstSupportedWindowsDriver": "6.4.9-2",
+        "FirstSupportedMacOSDriver": "6.4.9-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -15649,7 +15834,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }
@@ -15799,7 +15985,7 @@
         "EntityId": "wacom.tablet.ptk870",
         "_id": "14541a09-3326-4ab0-90e7-92ffa5f49d95",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -15955,13 +16141,16 @@
           }
         ],
         "Family": "wacom.tabletfamily.wacom_intuospro_2025",
+        "FirstSupportedWindowsDriver": "6.4.9-2",
+        "FirstSupportedMacOSDriver": "6.4.9-2",
         "DriverSupport": {
           "Windows": {
             "Status": "CURRENT",
             "LatestVerifiedCompatibleDriver": "6.4.15-1",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           },
           "MacOS": {
@@ -15969,7 +16158,8 @@
             "LatestVerifiedCompatibleDriver": "6.4.15-2",
             "CheckedOn": "2026-12-03",
             "EvidenceUrls": [
-              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+              "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+              "https://link.wacom.com/wdc/update.xml"
             ]
           }
         }

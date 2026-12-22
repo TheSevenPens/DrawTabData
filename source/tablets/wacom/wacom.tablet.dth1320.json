@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dth1320",
     "_id": "3b565a01-0544-4dee-bbd2-aeba06af96b4",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-22T23:15:00.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -32,6 +32,8 @@
     ],
     "Status": "DISCONTINUED",
     "Family": "wacom.tabletfamily.wacom_cintiqpro",
+    "FirstSupportedWindowsDriver": "6.3.19-3",
+    "FirstSupportedMacOSDriver": "6.3.19-6",
     "LastSupportedWindowsDriver": "6.4.14-1",
     "LastSupportedMacOSDriver": "6.4.14-2",
     "DriverSupport": {
@@ -42,7 +44,8 @@
         "EvidenceUrls": [
           "https://community.wacom.com.cn/driver_detail_1698.html",
           "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.14-1.html",
-          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+          "https://link.wacom.com/wdc/update.xml"
         ],
         "Notes": "Wacom’s update manifest is not consistent with the explicit cutoff for these first-generation products. Use the release notes and regional notice."
       },
@@ -54,7 +57,8 @@
           "https://community.wacom.com.cn/driver_detail_1698.html",
           "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.14-2.html",
           "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
-          "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7"
+          "https://github.com/Homebrew/homebrew-cask/commit/724912bb022b5724f713ac3bc2e9997dc92c11b7",
+          "https://link.wacom.com/wdc/update.xml"
         ],
         "Notes": "6.4.15-1 for macOS was publicly available by 2026-10-07; its build-specific notes were not found. 6.4.15-2 is the earliest explicit macOS removal note verified, not a claim that -2 was the first incompatible build. Wacom’s update manifest is not consistent with the explicit cutoff for these first-generation products. Use the release notes and regional notice."
       }

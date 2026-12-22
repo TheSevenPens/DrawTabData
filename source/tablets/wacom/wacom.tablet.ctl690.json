@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ctl690",
     "_id": "6cae6cd5-eaa2-43b1-ac8c-26379890532b",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-22T23:15:00.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -21,6 +21,8 @@
         }
       }
     ],
+    "FirstSupportedWindowsDriver": "6.3.14-1",
+    "FirstSupportedMacOSDriver": "6.3.14-2",
     "LastSupportedWindowsDriver": "6.4.10-3",
     "LastSupportedMacOSDriver": "6.4.10-3",
     "Name": "Intuos Medium",
@@ -42,7 +44,8 @@
           "https://community.wacom.com.cn/driver_detail_1698.html",
           "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
           "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
-          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html",
+          "https://link.wacom.com/wdc/update.xml"
         ]
       },
       "MacOS": {
@@ -53,7 +56,8 @@
           "https://community.wacom.com.cn/driver_detail_1698.html",
           "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
           "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
-          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html",
+          "https://link.wacom.com/wdc/update.xml"
         ]
       }
     }
