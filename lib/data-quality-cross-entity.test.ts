@@ -183,6 +183,15 @@ describe("last-supported-driver references (#307)", () => {
       "wacom.tablet.pth660 Model.LastSupportedWindowsDriver: references unknown Driver (WINDOWS 6.3.47-1)",
     ]);
   });
+
+  it("validates FirstSupportedWindowsDriver and FirstSupportedMacOSDriver against the same OS", () => {
+    withLastDrivers({ FirstSupportedWindowsDriver: "6.3.46-2", FirstSupportedMacOSDriver: "6.3.46-2" });
+    expect(issues(unknownDriver)).toEqual([]);
+    withLastDrivers({ FirstSupportedWindowsDriver: "6.3.99-1" });
+    expect(issues(unknownDriver)).toEqual([
+      "wacom.tablet.pth660 Model.FirstSupportedWindowsDriver: references unknown Driver (WINDOWS 6.3.99-1)",
+    ]);
+  });
 });
 
 describe("driver support references", () => {

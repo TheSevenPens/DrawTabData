@@ -26,7 +26,7 @@ import { BRANDS } from "./loader-shared.js";
 import { deriveSessionEntityId, sessionEntityId } from "./pressure/session-id.js";
 import { findEncodingDamage, describeEncodingDamage } from "./encoding-damage.js";
 import { releaseOrigin } from "./entities/age-format.js";
-import { buildDriverIndex, driverVersionKey, LAST_SUPPORTED_DRIVER_FIELDS, resolveDriver, UNRECORDED_DRIVERS } from "./driver-lookup.js";
+import { buildDriverIndex, driverVersionKey, resolveDriver, SUPPORTED_DRIVER_FIELDS, UNRECORDED_DRIVERS } from "./driver-lookup.js";
 
 // --- Types ---
 
@@ -834,7 +834,7 @@ function runCrossEntityChecks(dataDir: string): Issue[] {
   );
   for (const { file, record } of tablets) {
     const brand = getNestedString(record, "Model", "Brand") ?? "";
-    for (const { field, platform } of LAST_SUPPORTED_DRIVER_FIELDS) {
+    for (const { field, platform } of SUPPORTED_DRIVER_FIELDS) {
       const version = getNestedString(record, "Model", field);
       if (!version || UNRECORDED_DRIVERS.has(`${platform}|${version}`)) continue;
       if (!resolveDriver(driverIndex, brand, platform, version)) {

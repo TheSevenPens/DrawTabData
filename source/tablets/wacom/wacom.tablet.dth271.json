@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dth271",
     "_id": "8bcb5bb8-87eb-4afb-b6e2-8bbb78675d0c",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-22T23:15:00.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -171,13 +171,17 @@
       "wacom.pen.acp500"
     ],
     "Family": "wacom.tabletfamily.wacom_cintiqpro",
+    "FirstSupportedWindowsDriver": "6.4.0-8",
+    "FirstSupportedMacOSDriver": "6.4.0-5",
     "DriverSupport": {
       "Windows": {
         "Status": "CURRENT",
         "LatestVerifiedCompatibleDriver": "6.4.15-1",
         "CheckedOn": "2026-12-03",
         "EvidenceUrls": [
-          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+          "https://link.wacom.com/wdc/update.xml",
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.0.html"
         ]
       },
       "MacOS": {
@@ -185,7 +189,8 @@
         "LatestVerifiedCompatibleDriver": "6.4.15-2",
         "CheckedOn": "2026-12-03",
         "EvidenceUrls": [
-          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.0.html"
         ]
       }
     }

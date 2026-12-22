@@ -52,4 +52,23 @@ describe("tablet driver support", () => {
     expect(v.safeParse(TabletSchema, withWindows({ ...windows, CheckedOn: "2026" }, "6.4.14-1")).success).toBe(false);
     expect(v.safeParse(TabletSchema, withWindows({ ...windows, EvidenceUrls: ["citation"] }, "6.4.14-1")).success).toBe(false);
   });
+
+  it("allows first-supported drivers on CURRENT/ENDED and forbids them on NOT_APPLICABLE/SEPARATE_SOFTWARE", () => {
+    const withFirst = (assessment: DriverSupportAssessment, first?: string, last?: string) => ({
+      ...sample,
+      Model: {
+        ...sample.Model,
+        FirstSupportedWindowsDriver: first,
+        LastSupportedWindowsDriver: last,
+        DriverSupport: { Windows: assessment },
+      },
+    });
+    expect(v.safeParse(TabletSchema, withFirst(windows, "6.3.19-3", "6.4.14-1")).success).toBe(true);
+    const current = { ...windows, Status: "CURRENT", FirstExplicitDropDriver: undefined } as const;
+    expect(v.safeParse(TabletSchema, withFirst(current, "6.3.19-3")).success).toBe(true);
+    const separate = { ...windows, Status: "SEPARATE_SOFTWARE", FirstExplicitDropDriver: undefined } as const;
+    expect(v.safeParse(TabletSchema, withFirst(separate, "6.3.19-3")).success).toBe(false);
+    const notApplicable = { ...windows, Status: "NOT_APPLICABLE", FirstExplicitDropDriver: undefined } as const;
+    expect(v.safeParse(TabletSchema, withFirst(notApplicable, "6.3.19-3")).success).toBe(false);
+  });
 });

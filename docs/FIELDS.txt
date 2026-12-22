@@ -80,6 +80,13 @@ The intended market segment.
 Values: Consumer, Enthusiast, Professional
 Required: no
 
+### Model.FirstSupportedWindowsDriver / Model.FirstSupportedMacOSDriver
+The earliest compatible desktop driver when verified, as a bare version string.
+Resolve by brand, OS family and version using lib/driver-lookup.ts.
+Allowed on both active (CURRENT) and retired (ENDED) models; do not populate
+for NOT_APPLICABLE or SEPARATE_SOFTWARE statuses or unverified manifest floors.
+Required: no
+
 ### Model.LastSupportedWindowsDriver / Model.LastSupportedMacOSDriver
 The final compatible desktop driver when known, as a bare version string.
 Resolve by brand, OS family and version using lib/driver-lookup.ts.

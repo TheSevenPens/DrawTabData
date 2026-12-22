@@ -188,6 +188,11 @@ const ModelSchema = v.strictObject({
   // Wacom-only: matches a `sensorid` in data/wacom-update/products.json
   // and lets the Explorer surface the supported driver-version range.
   SensorId: v.optional(TrimmedString),
+  // First driver version that supports this model, per platform (bare
+  // version string, e.g. "6.3.20-3"). Source details live in DriverSupport;
+  // absent when the initial compatible build has not been verified.
+  FirstSupportedWindowsDriver: v.optional(TrimmedString),
+  FirstSupportedMacOSDriver: v.optional(TrimmedString),
   // Last driver version that still supports this model, per platform (bare
   // version string, e.g. "6.3.46-2"). Source details live in DriverSupport;
   // absent while the model is still on the current driver. Windows and
@@ -423,15 +428,24 @@ export const TabletSchema = v.pipe(
   v.rawCheck(({ dataset, addIssue }) => {
     if (!dataset.typed) return;
     const val = dataset.value;
-    const { DriverSupport: support, LastSupportedWindowsDriver, LastSupportedMacOSDriver } = val.Model;
+    const {
+      DriverSupport: support,
+      FirstSupportedWindowsDriver,
+      FirstSupportedMacOSDriver,
+      LastSupportedWindowsDriver,
+      LastSupportedMacOSDriver,
+    } = val.Model;
     if (support && !support.Windows && !support.MacOS) {
       addIssue({ message: "Model.DriverSupport must contain an OS assessment" });
     }
-    for (const [os, assessment, last] of [
-      ["Windows", support?.Windows, LastSupportedWindowsDriver],
-      ["MacOS", support?.MacOS, LastSupportedMacOSDriver],
+    for (const [os, assessment, first, last] of [
+      ["Windows", support?.Windows, FirstSupportedWindowsDriver, LastSupportedWindowsDriver],
+      ["MacOS", support?.MacOS, FirstSupportedMacOSDriver, LastSupportedMacOSDriver],
     ] as const) {
       if (!assessment) continue;
+      if (first && (assessment.Status === "NOT_APPLICABLE" || assessment.Status === "SEPARATE_SOFTWARE")) {
+        addIssue({ message: `Model.DriverSupport.${os}: a first-supported driver is not allowed for ${assessment.Status}` });
+      }
       if ((assessment.Status === "ENDED") !== Boolean(last)) {
         addIssue({ message: `Model.DriverSupport.${os}: a last-supported driver is required for ENDED and only allowed for ENDED` });
       }

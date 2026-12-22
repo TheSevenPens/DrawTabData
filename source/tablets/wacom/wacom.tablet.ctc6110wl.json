@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ctc6110wl",
     "_id": "0f06387e-bc05-4ebf-804f-48baaa5ec759",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-22T23:15:00.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -122,13 +122,16 @@
     ],
     "Family": "wacom.tabletfamily.wacom_one_2023",
     "Notes": "Report rate is Kuuube's measurement (Pen/Mouse Report Rate column of Kuuube's Wacom Tablet Mastersheet), not a manufacturer spec.",
+    "FirstSupportedWindowsDriver": "6.4.3-1",
+    "FirstSupportedMacOSDriver": "6.4.3-2",
     "DriverSupport": {
       "Windows": {
         "Status": "CURRENT",
         "LatestVerifiedCompatibleDriver": "6.4.15-1",
         "CheckedOn": "2026-12-03",
         "EvidenceUrls": [
-          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+          "https://link.wacom.com/wdc/update.xml"
         ]
       },
       "MacOS": {
@@ -136,7 +139,8 @@
         "LatestVerifiedCompatibleDriver": "6.4.15-2",
         "CheckedOn": "2026-12-03",
         "EvidenceUrls": [
-          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+          "https://link.wacom.com/wdc/update.xml"
         ]
       }
     }

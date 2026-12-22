@@ -3,11 +3,13 @@
     "EntityId": "wacom.tablet.dth1300",
     "_id": "34036930-e9ad-47c6-95de-d09dddda173a",
     "_CreateDate": "2026-04-21T00:00:00.000Z",
-    "_ModifiedDate": "2026-12-06T07:34:13Z"
+    "_ModifiedDate": "2026-12-22T23:15:00.000Z"
   },
   "Model": {
     "Brand": "WACOM",
     "Id": "DTH-1300",
+    "FirstSupportedWindowsDriver": "6.3.11-4a",
+    "FirstSupportedMacOSDriver": "6.3.11-3a",
     "LastSupportedWindowsDriver": "6.4.10-3",
     "LastSupportedMacOSDriver": "6.4.10-3",
     "Status": "DISCONTINUED",
@@ -25,7 +27,8 @@
           "https://community.wacom.com.cn/driver_detail_1698.html",
           "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
           "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.10-3.html",
-          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.11-1.html",
+          "https://link.wacom.com/wdc/update.xml"
         ]
       },
       "MacOS": {
@@ -36,7 +39,8 @@
           "https://community.wacom.com.cn/driver_detail_1698.html",
           "https://support.wacom.com/hc/zh-tw/articles/4415799565719",
           "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.10-3.html",
-          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.11-1.html",
+          "https://link.wacom.com/wdc/update.xml"
         ]
       }
     },

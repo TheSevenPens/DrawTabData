@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dth134",
     "_id": "d7c42106-22bf-4ce6-94a6-69780728df21",
     "_CreateDate": "2025-12-12T12:33:46.983Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-22T23:15:00.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -134,13 +134,16 @@
       "wacom.pen.cp923"
     ],
     "Family": "wacom.tabletfamily.wacom_ondpendisplaygen2",
+    "FirstSupportedWindowsDriver": "6.4.3-1",
+    "FirstSupportedMacOSDriver": "6.4.3-2",
     "DriverSupport": {
       "Windows": {
         "Status": "CURRENT",
         "LatestVerifiedCompatibleDriver": "6.4.15-1",
         "CheckedOn": "2026-12-03",
         "EvidenceUrls": [
-          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/win/professional/releasenotes/Windows_6.4.15.html",
+          "https://link.wacom.com/wdc/update.xml"
         ]
       },
       "MacOS": {
@@ -148,7 +151,8 @@
         "LatestVerifiedCompatibleDriver": "6.4.15-2",
         "CheckedOn": "2026-12-03",
         "EvidenceUrls": [
-          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html"
+          "https://cdn.wacom.com/u/productsupport/drivers/mac/professional/releasenotes/Mac_6.4.15.html",
+          "https://link.wacom.com/wdc/update.xml"
         ]
       }
     }
