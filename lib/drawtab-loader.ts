@@ -358,6 +358,17 @@ export async function loadUSPaperSizesFromURL(dataBaseUrl: string): Promise<USPa
   return data.USPaperSizes ?? [];
 }
 
+export type { PressureTier, PressureTierScale } from "./schemas.js";
+import type { PressureTierScale } from "./schemas.js";
+
+/** The IAF and MAX letter tiers (docs/PRESSURE-TIERS.md). */
+export async function loadPressureTiersFromURL(dataBaseUrl: string): Promise<PressureTierScale[]> {
+  const url = `${dataBaseUrl}/reference/pressure-tiers.json`;
+  const data = await fetchDataFile(url);
+  if (data === undefined) return [];
+  return data.PressureTiers ?? [];
+}
+
 // --- Version info ---
 
 /** Version metadata is informational: the app shows a "version unavailable"

@@ -42,6 +42,7 @@ git push
 | Inventory | Yes | — |
 | Brands | Yes | — |
 | ISO Paper Sizes | Yes | — |
+| Pressure tiers | Yes | — |
 | Schemas (valibot) | Yes | — |
 | Pipeline engine | Yes | — |
 | Entity field defs | Yes | Yes |

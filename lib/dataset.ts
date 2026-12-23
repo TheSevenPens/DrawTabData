@@ -20,12 +20,13 @@
 //
 //   const pens = await wacomTablets[0].getCompatiblePens();
 
-import type { Tablet, Pen, PenFamily, TabletFamily, Driver, PenCompat, PressureResponse, PressureRange, Brand, VersionInfo, ISOPaperSize, USPaperSize, WacomUpdateProduct, OTDConfigFile, OTDAuditStatus, MacHollywoodDataset, MacHollywoodAnnotations } from "./drawtab-loader.js";
+import type { Tablet, Pen, PenFamily, TabletFamily, Driver, PenCompat, PressureResponse, PressureRange, Brand, VersionInfo, ISOPaperSize, USPaperSize, PressureTierScale, WacomUpdateProduct, OTDConfigFile, OTDAuditStatus, MacHollywoodDataset, MacHollywoodAnnotations } from "./drawtab-loader.js";
 import {
   ShardedURLLoader,
   loadVersionFromURL,
   loadISOPaperSizesFromURL,
   loadUSPaperSizesFromURL,
+  loadPressureTiersFromURL,
   loadWacomUpdateProductsFromURL,
   loadOtdConfigFromURL,
   loadOtdEntityAuditFromURL,
@@ -791,6 +792,13 @@ export class DrawTabDataSet extends DataSet {
   getUSPaperSizes(): Promise<USPaperSize[]> {
     return this.cachedFile("USPaperSizes", () => loadUSPaperSizesFromURL(
       this.requireUrlSource("getUSPaperSizes"),
+    ));
+  }
+
+  /** Load the IAF and MAX letter tiers. */
+  getPressureTiers(): Promise<PressureTierScale[]> {
+    return this.cachedFile("PressureTiers", () => loadPressureTiersFromURL(
+      this.requireUrlSource("getPressureTiers"),
     ));
   }
 

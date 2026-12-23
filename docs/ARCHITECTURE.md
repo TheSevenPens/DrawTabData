@@ -14,7 +14,7 @@ DrawTabData/
 │   ├── drivers/                  # WACOM
 │   ├── pressure-response/        # HUION, SAMSUNG, WACOM, XENCELABS, XPPEN
 │   ├── inventory/                # Per-user (sevenpens)
-│   └── reference/                # Controlled vocabularies (defect-kinds, paper sizes)
+│   └── reference/                # Shared reference data (defect-kinds, paper sizes, pressure tiers)
 ├── lib/
 │   ├── schemas.ts                # Valibot schemas (single source of truth for shape + types)
 │   ├── drawtab-loader.ts         # URL-based loaders (types re-exported from schemas)
@@ -48,6 +48,7 @@ DrawTabData/
 │   ├── DATALAYOUT.txt
 │   ├── DECISIONS.txt
 │   ├── DEFECTS.md                # Defects field and defect-kinds vocabulary
+│   ├── PRESSURE-TIERS.md         # IAF and MAX letter tiers
 │   ├── ASPECT-RATIOS.md          # Aspect-ratio category buckets
 │   ├── USERMANUAL.md
 │   └── ARCHITECTURE.md           # This file
