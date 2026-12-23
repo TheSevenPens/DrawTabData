@@ -1,0 +1,86 @@
+{
+  "PressureTiers": [
+    {
+      "Metric": "IAF",
+      "Unit": "gf",
+      "Tiers": [
+        {
+          "Label": "S+",
+          "Min": 0,
+          "Max": 1
+        },
+        {
+          "Label": "S",
+          "Min": 1,
+          "Max": 2
+        },
+        {
+          "Label": "A",
+          "Min": 2,
+          "Max": 4
+        },
+        {
+          "Label": "B",
+          "Min": 4,
+          "Max": 6
+        },
+        {
+          "Label": "C",
+          "Min": 6,
+          "Max": 10
+        },
+        {
+          "Label": "D",
+          "Min": 10,
+          "Max": 13
+        },
+        {
+          "Label": "F",
+          "Min": 13,
+          "Max": null
+        }
+      ]
+    },
+    {
+      "Metric": "MAX",
+      "Unit": "gf",
+      "Tiers": [
+        {
+          "Label": "F",
+          "Min": 0,
+          "Max": 100
+        },
+        {
+          "Label": "D",
+          "Min": 100,
+          "Max": 200
+        },
+        {
+          "Label": "C",
+          "Min": 200,
+          "Max": 300
+        },
+        {
+          "Label": "B",
+          "Min": 300,
+          "Max": 400
+        },
+        {
+          "Label": "A",
+          "Min": 400,
+          "Max": 500
+        },
+        {
+          "Label": "S",
+          "Min": 500,
+          "Max": 900
+        },
+        {
+          "Label": "X",
+          "Min": 900,
+          "Max": null
+        }
+      ]
+    }
+  ]
+}

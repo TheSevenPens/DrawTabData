@@ -118,6 +118,16 @@ export function loadISOPaperSizesFromDisk(dataDir: string): ISOPaperSize[] {
   return data.ISOPaperSizes ?? [];
 }
 
+import type { PressureTierScale } from "./schemas.js";
+
+export function loadPressureTiersFromDisk(dataDir: string): PressureTierScale[] {
+  const filePath = path.join(dataDir, "reference", "pressure-tiers.json");
+  if (!fs.existsSync(filePath)) return [];
+  const raw = fs.readFileSync(filePath, "utf-8");
+  const data = JSON.parse(raw);
+  return data.PressureTiers ?? [];
+}
+
 // --- Pressure response loader ---
 
 import type { PressureResponse } from "./schemas.js";

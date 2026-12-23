@@ -20,6 +20,7 @@ import {
   InventoryPenSchema,
   InventoryTabletSchema,
   SoftwareSchema,
+  PressureTiersFileSchema,
 } from "./schemas.js";
 import { publisherSlug } from "./software/software-helpers.js";
 import { BRANDS } from "./loader-shared.js";
@@ -461,6 +462,21 @@ function runBrandsChecks(dataDir: string): Issue[] {
   }
   issues.push(...checkDuplicateEntityIds(records));
   return issues;
+}
+
+// --- Pressure tiers (data/reference/pressure-tiers.json) ---
+
+function runPressureTierChecks(dataDir: string): Issue[] {
+  const filePath = path.join(dataDir, "reference", "pressure-tiers.json");
+  if (!fs.existsSync(filePath)) return [];
+  const result = v.safeParse(PressureTiersFileSchema, readDataJson(filePath));
+  if (result.success) return [];
+  return result.issues.map((i) => ({
+    file: "pressure-tiers.json",
+    entityId: "",
+    field: v.getDotPath(i) ?? "",
+    issue: i.message,
+  }));
 }
 
 // --- Brand drift: brands.json must agree with the BRANDS / BrandEnum list ---
@@ -1118,6 +1134,7 @@ export function runDataQuality(dataDir: string): Issue[] {
     }),
     ...runBrandsChecks(dataDir),
     ...runBrandDriftCheck(dataDir),
+    ...runPressureTierChecks(dataDir),
     ...runCrossEntityChecks(dataDir),
     ...runInventoryDuplicateCheck(dataDir),
     ...runEncodingChecks(dataDir),

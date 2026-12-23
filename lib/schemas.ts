@@ -1027,6 +1027,47 @@ export const DefectKindsFileSchema = v.strictObject({
   DefectKinds: v.array(DefectKindSchema),
 });
 
+// --- Pressure tiers (data/reference/pressure-tiers.json) ---
+//
+// The letter tiers for initial activation force (IAF) and maximum pressure
+// (MAX). See docs/PRESSURE-TIERS.md.
+
+/** `Min` is included in the tier, `Max` is not; `null` means no upper limit. */
+export const PressureTierSchema = v.strictObject({
+  Label: v.pipe(TrimmedString, v.nonEmpty()),
+  Min: v.pipe(v.number(), v.minValue(0)),
+  Max: v.nullable(v.number()),
+});
+
+/** One metric's tiers, listed from the lowest force up. Together they cover
+ * every force from 0 with no gap or overlap, so each value has one tier. */
+export const PressureTierScaleSchema = v.strictObject({
+  Metric: v.picklist(["IAF", "MAX"]),
+  Unit: v.literal("gf"),
+  Tiers: v.pipe(
+    v.array(PressureTierSchema),
+    v.nonEmpty(),
+    v.check((ts) => ts[0]?.Min === 0, "the first tier must start at 0"),
+    v.check((ts) => ts.at(-1)?.Max === null, "the last tier must have no upper limit (Max: null)"),
+    v.check(
+      (ts) => ts.every((t, i) => i === 0 || t.Min === ts[i - 1].Max),
+      "each tier must start where the previous one ends",
+    ),
+    v.check((ts) => ts.every((t) => t.Max === null || t.Max > t.Min), "Max must be greater than Min"),
+    v.check((ts) => new Set(ts.map((t) => t.Label)).size === ts.length, "tier labels must be unique"),
+  ),
+});
+
+export const PressureTiersFileSchema = v.strictObject({
+  PressureTiers: v.pipe(
+    v.array(PressureTierScaleSchema),
+    v.check(
+      (scales) => ["IAF", "MAX"].every((m) => scales.filter((s) => s.Metric === m).length === 1),
+      "IAF and MAX must each appear exactly once",
+    ),
+  ),
+});
+
 // --- Version info (data/version.json) ---
 
 export const VersionInfoSchema = v.strictObject({
@@ -1121,6 +1162,8 @@ export type Price = v.InferOutput<typeof PriceSchema>;
 export type InventoryPen = v.InferOutput<typeof InventoryPenSchema>;
 export type InventoryTablet = v.InferOutput<typeof InventoryTabletSchema>;
 export type DefectKind = v.InferOutput<typeof DefectKindSchema>;
+export type PressureTier = v.InferOutput<typeof PressureTierSchema>;
+export type PressureTierScale = v.InferOutput<typeof PressureTierScaleSchema>;
 export type WacomUpdateProduct = v.InferOutput<typeof WacomUpdateProductSchema>;
 export type OTDTablet = v.InferOutput<typeof OTDTabletSchema>;
 export type OTDConfigFile = v.InferOutput<typeof OTDConfigFileSchema>;

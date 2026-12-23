@@ -155,6 +155,7 @@ changes):
 		/reference
 			defect-kinds.json
 			iso-paper-sizes.json
+			pressure-tiers.json
 			us-paper-sizes.json
 
 Third-party captures live in their own directories, one per source. These
@@ -188,6 +189,7 @@ Each file wraps its records in a top-level key:
 - software: { "Software": [...] }
 - prices: { "Prices": [...] }
 - defect kinds: { "DefectKinds": [...] }
+- pressure tiers: { "PressureTiers": [...] }
 - iso paper sizes: { "ISOPaperSizes": [...] }
 - us paper sizes: { "USPaperSizes": [...] }
 
@@ -204,4 +206,5 @@ File naming:
 - Third-party captures: SOURCE-topic.json under /SOURCE (e.g. machollywood/machollywood-pen-compat.json)
 
 See docs/DEFECTS.md for the Defects field on inventory records
-and the defect-kinds vocabulary.
+and the defect-kinds vocabulary. See docs/PRESSURE-TIERS.md for the
+IAF and MAX tiers.
