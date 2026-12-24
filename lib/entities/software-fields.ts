@@ -91,7 +91,8 @@ export const SOFTWARE_FIELDS: FieldDisplayDef<Software>[] = [
   // Links
   { key: "RepoURL", label: "Repository", getValue: (s) => s.RepoURL ?? "", type: "string", group: "Links" },
   { key: "HomepageURL", label: "Homepage", getValue: (s) => s.HomepageURL ?? "", type: "string", group: "Links" },
-  { key: "DocsPage", label: "Docs Page", getValue: (s) => s.DocsPage ?? "", type: "string", group: "Links" },
+  { key: "DocsURL", label: "Official Docs", getValue: (s) => s.DocsURL ?? "", type: "string", group: "Links" },
+  { key: "DocsPage", label: "Seven Pens Docs", getValue: (s) => s.DocsPage ?? "", type: "string", group: "Links" },
 ];
 
 export const SOFTWARE_DEFAULT_COLUMNS = [
