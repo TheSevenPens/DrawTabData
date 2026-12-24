@@ -137,7 +137,7 @@
       "xppen.pen.pd04b": 2
     }
   },
-  "sourceDigest": "7bdde0bd0cebb5c00a640c5bde9694ee75302397003112630111e3c2a4e312de",
+  "sourceDigest": "95539295f3b723bebf3de6dcf99ffeec3b1f6c7afde9563d94937c0ff3231aad",
   "bundles": [
     {
       "path": "tablets/APPLE-tablets.json",
@@ -151,7 +151,7 @@
     },
     {
       "path": "tablets/DIGIDRAW-tablets.json",
-      "sha256": "f29ca0bc1188245c298a8ea096998774dfcd2f34d36f047ea19bc9411f9b5caa",
+      "sha256": "4fc2cf05dad0daeaa130af337b0db7ab2e016951216362041561f11b8cee32d2",
       "count": 6
     },
     {
@@ -181,7 +181,7 @@
     },
     {
       "path": "tablets/WACOM-tablets.json",
-      "sha256": "b1c1f9f00adc8049652873cc6e255aa76067fc8b9d900f3746448331a9fa99cb",
+      "sha256": "4ef8637a9fdf5a01ec6fe7120a7dbbfe6b7844b893d2f1c31fc8472e78e287a0",
       "count": 202
     },
     {
@@ -191,7 +191,7 @@
     },
     {
       "path": "tablets/XPPEN-tablets.json",
-      "sha256": "af46291451038a73371844315e21ed8470912c341072127df5a80dafb535ba5a",
+      "sha256": "c38effb2dc15892d62787afd14046d3e1915b2fb622cefc7e29578521cb5699b",
       "count": 77
     },
     {
