@@ -3,9 +3,9 @@
 import type { Loader } from "@thesevenpens/queriton";
 import { BRANDS, expandPenCompat, type PenCompatGrouped } from "./loader-shared.js";
 
-export type { Tablet, Dimensions, ColorGamuts, Port, PortType, Pen, PenFamily, TabletFamily, Driver, Brand, PressureResponse, PressureRange, VersionInfo, WacomUpdateProduct, OTDTablet, OTDConfigFile, OTDAuditStatus, OTDEntityAudit, Link, LinkCheck, LinkContentType } from "./schemas.js";
+export type { Tablet, Dimensions, ColorGamuts, Port, PortType, Pen, PenFamily, TabletFamily, Driver, Brand, PressureResponse, PressureRange, VersionInfo, WacomUpdateProduct, Link, LinkCheck, LinkContentType } from "./schemas.js";
 
-import type { Tablet, Dimensions, Pen, PenFamily, TabletFamily, Driver, Brand, PressureResponse, VersionInfo, WacomUpdateProduct, OTDTablet, OTDConfigFile, OTDAuditStatus } from "./schemas.js";
+import type { Tablet, Dimensions, Pen, PenFamily, TabletFamily, Driver, Brand, PressureResponse, VersionInfo, WacomUpdateProduct } from "./schemas.js";
 
 export interface PenCompat {
   Brand: string;
@@ -217,37 +217,6 @@ export async function loadWacomUpdateProductsFromURL(
   const data = await fetchDataFile(url);
   if (data === undefined) return [];
   return data;
-}
-
-// --- OpenTabletDriver config loader ---
-
-/** Loads the full OTD reference file (provenance + tablet list). Refresh it
- * with scripts/extract-otd-configs.mjs. Returns null if unavailable. */
-export async function loadOtdConfigFromURL(
-  dataBaseUrl: string,
-): Promise<OTDConfigFile | null> {
-  const url = `${dataBaseUrl}/otd/otd-tablets.json`;
-  const data = await fetchDataFile(url);
-  if (data === undefined) return null;
-  return data as OTDConfigFile;
-}
-
-/** Loads just the OTD tablet list (drops provenance). */
-export async function loadOtdTabletsFromURL(
-  dataBaseUrl: string,
-): Promise<OTDTablet[]> {
-  return (await loadOtdConfigFromURL(dataBaseUrl))?.tablets ?? [];
-}
-
-/** Loads the OTD→entity audit overlay: a map of `"<otdFile>|<entityId>"` →
- * verdict. Missing keys mean "unreviewed". Returns {} if unavailable. */
-export async function loadOtdEntityAuditFromURL(
-  dataBaseUrl: string,
-): Promise<Record<string, OTDAuditStatus>> {
-  const url = `${dataBaseUrl}/otd/otd-entity-audit.json`;
-  const data = await fetchDataFile(url);
-  if (data === undefined) return {};
-  return data.audits ?? {};
 }
 
 // --- Doc-links review dataset (data/links/doc-links.json) ---

@@ -961,69 +961,6 @@ export const WacomUpdateProductSchema = v.strictObject({
   platforms: v.array(v.picklist(["Windows", "MacOS"])),
 });
 
-// --- OpenTabletDriver configs (data/otd/otd-tablets.json) ---
-
-/** One USB identifier from an OTD config's DigitizerIdentifiers. VendorID +
- * ProductID are NOT unique across models (many share a pair), so `name` is
- * the model key — see issue #308. */
-export const OTDIdentifierSchema = v.strictObject({
-  vendorID: v.nullable(v.number()),
-  productID: v.nullable(v.number()),
-});
-
-/** Meaningful reference specs from an OTD config's Specifications block.
- * width/height are the digitizer active area in mm; maxX/maxY are raw
- * coordinate units; auxButtons is the express-key count (null when absent).
- * Driver-internal plumbing (report lengths, init strings) is not captured. */
-export const OTDSpecsSchema = v.strictObject({
-  widthMM: v.nullable(v.number()),
-  heightMM: v.nullable(v.number()),
-  maxX: v.nullable(v.number()),
-  maxY: v.nullable(v.number()),
-  penMaxPressure: v.nullable(v.number()),
-  penButtons: v.nullable(v.number()),
-  auxButtons: v.nullable(v.number()),
-});
-
-/** One OpenTabletDriver tablet config: the authoritative model `name` plus
- * its vendor, source file, physical/pen specs, and USB identifiers.
- * Harvested from the OTD repo by scripts/extract-otd-configs.mjs. */
-export const OTDTabletSchema = v.strictObject({
-  vendor: TrimmedString,
-  file: TrimmedString,
-  name: v.nullable(TrimmedString),
-  specs: OTDSpecsSchema,
-  identifiers: v.array(OTDIdentifierSchema),
-});
-
-/** The otd-tablets.json file: provenance (which OTD commit it was pulled
- * from) plus the harvested tablet list. */
-export const OTDConfigFileSchema = v.strictObject({
-  source: v.strictObject({
-    repo: TrimmedString,
-    ref: TrimmedString,
-    commit: TrimmedString,
-    commitDate: v.nullable(TrimmedString),
-    configGlob: TrimmedString,
-  }),
-  tablets: v.array(OTDTabletSchema),
-});
-
-// --- OTD → entity audit overlay (data/otd/otd-entity-audit.json) ---
-
-/** A curator's verdict on one OTD→entity correlation. "unreviewed" is the
- * default (absence from the overlay), so only these three are ever stored. */
-export const OTDAuditStatusSchema = v.picklist(["approved", "rejected", "unclear"]);
-
-/** Hand-curated overlay of OTD→entity correlations that need review. Keyed by
- * `"<otdFile>|<entityId>"` (e.g. `"Huion/Kamvas 16 (2021).json|huion.tablet.gs1562"`);
- * a missing key means the correlation is still unreviewed. The correlations
- * themselves are computed (src/lib/otd-entity-match.ts) — this stores only the
- * human verdict, so it survives data/matcher changes. */
-export const OTDEntityAuditSchema = v.strictObject({
-  audits: v.record(TrimmedString, OTDAuditStatusSchema),
-});
-
 // --- Defect kinds vocabulary (data/reference/defect-kinds.json) ---
 
 export const DefectKindSchema = v.strictObject({
@@ -1174,8 +1111,4 @@ export type DefectKind = v.InferOutput<typeof DefectKindSchema>;
 export type PressureTier = v.InferOutput<typeof PressureTierSchema>;
 export type PressureTierScale = v.InferOutput<typeof PressureTierScaleSchema>;
 export type WacomUpdateProduct = v.InferOutput<typeof WacomUpdateProductSchema>;
-export type OTDTablet = v.InferOutput<typeof OTDTabletSchema>;
-export type OTDConfigFile = v.InferOutput<typeof OTDConfigFileSchema>;
-export type OTDAuditStatus = v.InferOutput<typeof OTDAuditStatusSchema>;
-export type OTDEntityAudit = v.InferOutput<typeof OTDEntityAuditSchema>;
 export type VersionInfo = v.InferOutput<typeof VersionInfoSchema>;

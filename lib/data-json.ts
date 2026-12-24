@@ -27,7 +27,7 @@ import * as path from "node:path";
 
 /**
  * Directories under data/ whose files are authored/edited by this project's
- * tools and must stay canonical. Third-party captures (otd/, machollywood/,
+ * tools and must stay canonical. Third-party captures (machollywood/,
  * wacom-update/, links/) and version.json keep the format their own
  * extract scripts produce.
  */

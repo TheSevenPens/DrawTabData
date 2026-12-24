@@ -88,7 +88,7 @@ through PowerShell ConvertTo-Json (#43).
 	npx tsx scripts/format-data.ts --write    # normalize
 
 Captures keep the bytes their extract scripts produce and are not
-managed: otd/, machollywood/, wacom-update/ (including source.xml),
+managed: machollywood/, wacom-update/ (including source.xml),
 links/, and version.json.
 
 History: the formatting migration was two mechanical commits --
@@ -164,9 +164,6 @@ a script; they are never hand-edited, and our reading of them lives in a
 separate annotations file rather than in the capture itself.
 
 	/data
-		/otd
-			otd-tablets.json          OpenTabletDriver configurations
-			otd-entity-audit.json
 		/machollywood
 			machollywood-pen-compat.txt              article text, verbatim
 			machollywood-pen-compat.json             structured, lossless
