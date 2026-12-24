@@ -137,7 +137,7 @@
       "xppen.pen.pd04b": 2
     }
   },
-  "sourceDigest": "95539295f3b723bebf3de6dcf99ffeec3b1f6c7afde9563d94937c0ff3231aad",
+  "sourceDigest": "484c6c94e8ce767e025b27246999f9684e1bdbf8d571ee234f4cc5399c5c2e7b",
   "bundles": [
     {
       "path": "tablets/APPLE-tablets.json",
@@ -161,37 +161,37 @@
     },
     {
       "path": "tablets/HUION-tablets.json",
-      "sha256": "ca60c5f4f530d5409a32d83486982b6669f4b721cb0b4ddb31beb431078bd646",
+      "sha256": "3a4dfdb7df1fdfd2afdd76c2d59047fba5519670ffd200416b6efd1a9df3c59d",
       "count": 83
     },
     {
       "path": "tablets/SAMSUNG-tablets.json",
-      "sha256": "dff1a636c8115a2c5002fcca24a3c220363e963675e6806fe3cb0f8f73c14cab",
+      "sha256": "573e456bb792dbde5bfa2f9f1a7143cd97b3788c922245ba9f3ace3fa6ffec76",
       "count": 5
     },
     {
       "path": "tablets/UGEE-tablets.json",
-      "sha256": "40b9751ebd9ded25e970e4acd4c2d4bf9a07cfc8f3ef3d6c87bcb78cb639b1bd",
+      "sha256": "9fa7054e2feb80c0a37050bc35ff545300182251b4218172ba3ee1475eb2ad7a",
       "count": 8
     },
     {
       "path": "tablets/VEIKK-tablets.json",
-      "sha256": "6d2962c4aea71e469c424f5a9de3df40fa37ae2ef67007accdbf75a80894b1cd",
+      "sha256": "23b740c0d8f47401d75212cc02e788d67f893cd9a8f0e5c1d8f9b1c7c0be99b0",
       "count": 1
     },
     {
       "path": "tablets/WACOM-tablets.json",
-      "sha256": "4ef8637a9fdf5a01ec6fe7120a7dbbfe6b7844b893d2f1c31fc8472e78e287a0",
+      "sha256": "90a16b7f562c424e5d93c1e6062622a946e9f262ab84ed324ebbeb92606e59dc",
       "count": 202
     },
     {
       "path": "tablets/XENCELABS-tablets.json",
-      "sha256": "f8a9a661f89f5fccdbb58bc45c83ca8e8b8348fce63ac345e320b01ebef5cdf7",
+      "sha256": "25fd88416073f78b1375747a288a7b1d43052855ec848ba7a7f0dc8f6e750d34",
       "count": 5
     },
     {
       "path": "tablets/XPPEN-tablets.json",
-      "sha256": "c38effb2dc15892d62787afd14046d3e1915b2fb622cefc7e29578521cb5699b",
+      "sha256": "eb637ae0442ea124421b1795258999a23aa38fd428b35e76fdb9599e0f21fbf2",
       "count": 77
     },
     {
@@ -216,7 +216,7 @@
     },
     {
       "path": "pens/HUION-pens.json",
-      "sha256": "bda72c615447322ff4e8168852533b847807974411d6111f53bfb2d75c420e41",
+      "sha256": "cdb6aefee11f2de4080c221120bc127f44ba3ee9b6e7224f1500ac5d45c4f9bc",
       "count": 22
     },
     {
@@ -251,7 +251,7 @@
     },
     {
       "path": "pens/XPPEN-pens.json",
-      "sha256": "248879a2450c5ef0a1616dd6bd1fafc24f319d9b1d05d3f6b3021da0f1d2557d",
+      "sha256": "75b83ff414c65230a3f4f8027a6f80face562c1cacd3fe2f0459d2980287001d",
       "count": 27
     },
     {

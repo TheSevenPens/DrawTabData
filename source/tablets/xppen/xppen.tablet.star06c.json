@@ -3,7 +3,7 @@
     "EntityId": "xppen.tablet.star06c",
     "_id": "f189d228-6cc4-4867-88e9-a7dbbd24d364",
     "_CreateDate": "2026-09-25T01:31:20.033Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "XPPEN",
@@ -24,7 +24,8 @@
     ],
     "Name": "Star 06C Wired",
     "Type": "PENTABLET",
-    "ReleaseYear": "",
+    "ReleaseYear": "2017",
+    "ReleaseDate": "2017",
     "IncludedPen": [
       "xppen.pen.p06"
     ],

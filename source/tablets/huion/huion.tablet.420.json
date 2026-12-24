@@ -3,7 +3,7 @@
     "EntityId": "huion.tablet.420",
     "_id": "05988fb0-a04e-4760-9630-f8241f03253d",
     "_CreateDate": "2026-11-26T04:53:54.000Z",
-    "_ModifiedDate": "2026-11-26T04:53:54.000Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "HUION",
@@ -30,7 +30,8 @@
       "huion.pen.pen68"
     ],
     "Notes": "Supports drawing and electronic signatures. Unlike the H420, the 420 has no programmable tablet buttons.",
-    "ReleaseYear": "2013"
+    "ReleaseYear": "2012",
+    "ReleaseDate": "2012"
   },
   "Digitizer": {
     "Type": "ACTIVE_EMR",

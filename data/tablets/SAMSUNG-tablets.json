@@ -5,7 +5,7 @@
         "EntityId": "samsung.tablet.galaxybook5pro360",
         "_id": "d98ac606-74a8-4c17-81f5-c7609b7567cc",
         "_CreateDate": "2026-09-24T16:21:12.270Z",
-        "_ModifiedDate": "2026-12-06T07:34:13Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "SAMSUNG",
@@ -16,6 +16,7 @@
         ],
         "Type": "STANDALONE",
         "ReleaseYear": "2024",
+        "ReleaseDate": "2024-09-24",
         "IncludedPen": [
           "samsung.pen.spen"
         ]
@@ -32,7 +33,7 @@
         "EntityId": "samsung.tablet.galaxytabs11ultra",
         "_id": "4cc5328f-b80f-4ef9-bf37-fd88513297b9",
         "_CreateDate": "2026-10-09T18:39:59.106Z",
-        "_ModifiedDate": "2026-10-09T18:39:59.106Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "SAMSUNG",
@@ -44,6 +45,7 @@
         ],
         "Type": "STANDALONE",
         "ReleaseYear": "2025",
+        "ReleaseDate": "2025-09-04",
         "IncludedPen": [
           "samsung.pen.spen"
         ]
@@ -84,7 +86,7 @@
         "EntityId": "samsung.tablet.galaxytabs6lite2022",
         "_id": "3f966b92-b724-40aa-860b-dabc350194f6",
         "_CreateDate": "2026-10-09T18:39:59.106Z",
-        "_ModifiedDate": "2026-10-09T18:39:59.106Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "SAMSUNG",
@@ -96,6 +98,7 @@
         ],
         "Type": "STANDALONE",
         "ReleaseYear": "2022",
+        "ReleaseDate": "2022-05-23",
         "IncludedPen": [
           "samsung.pen.spen"
         ]
@@ -136,7 +139,7 @@
         "EntityId": "samsung.tablet.galaxytabs8ultra",
         "_id": "ea7cdd1f-9f6e-4d9b-a955-1af86153a3b0",
         "_CreateDate": "2026-10-09T18:39:59.106Z",
-        "_ModifiedDate": "2026-10-09T18:39:59.106Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "SAMSUNG",
@@ -148,6 +151,7 @@
         ],
         "Type": "STANDALONE",
         "ReleaseYear": "2022",
+        "ReleaseDate": "2022-02-25",
         "IncludedPen": [
           "samsung.pen.spen"
         ]
@@ -188,7 +192,7 @@
         "EntityId": "samsung.tablet.galaxytabs9fe",
         "_id": "1078ab7e-c782-4976-8da0-7ebbbd6d4615",
         "_CreateDate": "2026-10-09T18:39:59.106Z",
-        "_ModifiedDate": "2026-10-09T18:39:59.106Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "SAMSUNG",
@@ -200,6 +204,7 @@
         ],
         "Type": "STANDALONE",
         "ReleaseYear": "2023",
+        "ReleaseDate": "2023-10-10",
         "IncludedPen": [
           "samsung.pen.spen"
         ]

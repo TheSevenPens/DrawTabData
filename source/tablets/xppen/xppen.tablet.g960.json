@@ -3,7 +3,7 @@
     "EntityId": "xppen.tablet.g960",
     "_id": "06d33795-37f5-4390-8e7a-191647f13a6e",
     "_CreateDate": "2026-09-25T01:31:11.827Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "XPPEN",
@@ -24,7 +24,8 @@
     ],
     "Name": "Star G960",
     "Type": "PENTABLET",
-    "ReleaseYear": "",
+    "ReleaseYear": "2019",
+    "ReleaseDate": "2019-12",
     "IncludedPen": [],
     "Notes": "8.35 x 5.33 in, 4 express keys, PH3 pen (no pen record yet); specs from XP-Pen's product page. ReleaseYear left empty: no dated source found (#42)."
   },

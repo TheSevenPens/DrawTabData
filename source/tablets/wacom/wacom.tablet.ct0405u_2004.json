@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ct0405u_2004",
     "_id": "801b8cd8-a4c2-487e-8d2b-13fdfc30fb52",
     "_CreateDate": "2026-04-20T00:00:00.000Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -12,6 +12,7 @@
     "Name": "PenPartner A8 USB",
     "Type": "PENTABLET",
     "ReleaseYear": "2004",
+    "ReleaseDate": "2004",
     "Status": "DISCONTINUED",
     "Family": "wacom.tabletfamily.wacom_penpartner_legacy",
     "DriverSupport": {

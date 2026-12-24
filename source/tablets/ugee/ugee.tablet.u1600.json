@@ -3,7 +3,7 @@
     "EntityId": "ugee.tablet.u1600",
     "_id": "5ca874a8-ba5a-4940-a019-a20faf568051",
     "_CreateDate": "2026-09-25T01:17:20.118Z",
-    "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "UGEE",
@@ -11,6 +11,7 @@
     "Name": "U1600 Drawing Monitor",
     "Type": "PENDISPLAY",
     "ReleaseYear": "2021",
+    "ReleaseDate": "2021-11",
     "IncludedPen": [
       "ugee.pen.ph12"
     ],

@@ -3,7 +3,7 @@
     "EntityId": "huion.tablet.rte100",
     "_id": "0dd8fb9f-035d-4704-a83b-a48dd733b353",
     "_CreateDate": "2026-11-26T04:53:54.000Z",
-    "_ModifiedDate": "2026-11-26T04:53:54.000Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "HUION",
@@ -30,7 +30,8 @@
       "huion.pen.pw400"
     ],
     "Notes": "The recorded active area is for computer mode. Huion specifies a report rate over 300 PPS. Manufacturer manual copyright 2021; actual retail release year not verified.",
-    "ReleaseYear": ""
+    "ReleaseYear": "2021",
+    "ReleaseDate": "2021-11"
   },
   "Digitizer": {
     "Type": "PASSIVE_EMR",

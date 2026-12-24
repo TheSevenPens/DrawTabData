@@ -3,7 +3,7 @@
     "EntityId": "ugee.tablet.u1200",
     "_id": "c1270aa6-c0ce-48fe-9a0b-1861ed699645",
     "_CreateDate": "2026-04-03T06:01:40.000Z",
-    "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "UGEE",
@@ -25,7 +25,7 @@
     "Name": "U1200 Drawing Monitor",
     "Type": "PENDISPLAY",
     "ReleaseYear": "2021",
-    "ReleaseDate": "2021",
+    "ReleaseDate": "2021-11",
     "IncludedPen": [
       "ugee.pen.ph12"
     ]

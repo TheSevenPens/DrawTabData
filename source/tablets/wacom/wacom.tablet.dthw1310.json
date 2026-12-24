@@ -9,6 +9,7 @@
     "Name": "Cintiq Companion 2",
     "Type": "STANDALONE",
     "ReleaseYear": "2015",
+    "ReleaseDate": "2015-02-20",
     "Status": "DISCONTINUED",
     "Notes": "Standalone Windows pen computer. Physical/Standalone SKU specs pending.",
     "DriverSupport": {
@@ -57,7 +58,7 @@
     "EntityId": "wacom.tablet.dthw1310",
     "_id": "beddd516-fceb-41cd-a2c4-5359eda92a72",
     "_CreateDate": "2026-07-19T04:17:19.215Z",
-    "_ModifiedDate": "2026-12-22T23:15:00.000Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "OtherInputs": {
     "Touch": "YES"

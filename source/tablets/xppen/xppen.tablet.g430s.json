@@ -3,7 +3,7 @@
     "EntityId": "xppen.tablet.g430s",
     "_id": "b63fe887-2cf4-45a5-b9ae-2bc89348e2d3",
     "_CreateDate": "2026-09-25T01:31:10.646Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "XPPEN",
@@ -24,7 +24,8 @@
     ],
     "Name": "Star G430S",
     "Type": "PENTABLET",
-    "ReleaseYear": "",
+    "ReleaseYear": "2017",
+    "ReleaseDate": "2017",
     "IncludedPen": [
       "xppen.pen.p01"
     ],

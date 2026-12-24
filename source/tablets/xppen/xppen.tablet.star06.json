@@ -3,7 +3,7 @@
     "EntityId": "xppen.tablet.star06",
     "_id": "0785cd66-d503-483d-98b5-f5adb79f2624",
     "_CreateDate": "2026-09-25T01:31:18.880Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "XPPEN",
@@ -25,6 +25,7 @@
     "Name": "Star 06 Wireless",
     "Type": "PENTABLET",
     "ReleaseYear": "2017",
+    "ReleaseDate": "2017-06",
     "IncludedPen": [
       "xppen.pen.p06"
     ],

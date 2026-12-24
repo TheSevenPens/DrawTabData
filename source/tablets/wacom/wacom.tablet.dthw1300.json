@@ -6,6 +6,7 @@
     "Name": "Cintiq Companion",
     "Type": "STANDALONE",
     "ReleaseYear": "2013",
+    "ReleaseDate": "2013-09",
     "Status": "DISCONTINUED",
     "Notes": "Standalone Windows 8 pen computer. Physical/Standalone SKU specs pending.",
     "DriverSupport": {
@@ -45,7 +46,7 @@
     "EntityId": "wacom.tablet.dthw1300",
     "_id": "5e0db01f-3e84-474b-b0a1-a8b3cb9e7e11",
     "_CreateDate": "2026-07-19T04:17:15.777Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "OtherInputs": {
     "Touch": "YES"

@@ -3,7 +3,7 @@
     "EntityId": "samsung.tablet.galaxytabs8ultra",
     "_id": "ea7cdd1f-9f6e-4d9b-a955-1af86153a3b0",
     "_CreateDate": "2026-10-09T18:39:59.106Z",
-    "_ModifiedDate": "2026-10-09T18:39:59.106Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "SAMSUNG",
@@ -15,6 +15,7 @@
     ],
     "Type": "STANDALONE",
     "ReleaseYear": "2022",
+    "ReleaseDate": "2022-02-25",
     "IncludedPen": [
       "samsung.pen.spen"
     ]
