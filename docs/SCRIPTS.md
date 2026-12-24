@@ -245,8 +245,8 @@ is the commit, not the wall clock. The model key is the config's top-level
 VendorID+ProductID pair; see GitHub #308).
 
 The sibling `data/otd/otd-entity-audit.json` is not written by this script:
-it is our OTD-model-to-EntityId curation, saved from the `/otd-audit` page in
-the Explorer.
+it is our OTD-model-to-EntityId curation, saved from an audit page the Explorer
+no longer has.
 
 **When to use:** to refresh the OTD mirror after upstream adds or corrects
 configurations.

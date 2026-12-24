@@ -34,7 +34,7 @@ npx tsx scripts/show-family.ts xppenartistgen2 # one family's member tablets
 npx tsx scripts/find-unfamilied.ts --brand XPPEN
 ```
 
-The Explorer's `/tablet-families` page shows the same list.
+The Explorer's `/tablets/families` page shows the same list.
 
 ## Data structure
 
