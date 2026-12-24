@@ -681,7 +681,10 @@ export const SoftwareSchema = v.pipe(v.strictObject({
   AIAssistance: v.optional(SoftwareAIAssistanceEnum),
   AIAssistanceNote: v.optional(TrimmedString),
   Links: v.optional(v.array(LinkSchema)),
-  // URL of the docs page with Seven's notes on it (docs.sevenpens.com).
+  // The project's own documentation, wherever its maintainers publish it.
+  DocsURL: v.optional(TrimmedString),
+  // Documentation for this software on docs.sevenpens.com, written in addition
+  // to the official docs. Not for pages that only list or mention it.
   DocsPage: v.optional(TrimmedString),
   LastReviewed: v.optional(DayString),
   Notes: v.optional(TrimmedString),

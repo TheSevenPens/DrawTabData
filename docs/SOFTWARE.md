@@ -48,7 +48,8 @@ like every other EntityId, so `/entity/<id>` in the Explorer resolves it.
 | `TargetNote` | Free text about targets. |
 | `TechStack` | List of languages and frameworks. |
 | `AIAssistance`, `AIAssistanceNote` | `DISCLOSED` or `NOT_DISCLOSED`. |
-| `DocsPage` | URL of the docs page with Seven's notes. |
+| `DocsURL` | The project's own official documentation. For OpenTabletArtist that is on docs.sevenpens.com, because Seven makes it. |
+| `DocsPage` | Seven's own documentation for the software, in addition to the official docs (OpenTabletDriver). Leave it out when docs.sevenpens.com only lists the software or has notes on it. |
 | `LastReviewed` | `YYYY-MM-DD` when a person last checked the record. |
 | `Notes` | Short factual summary. Opinions stay in the docs. |
 
