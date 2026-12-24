@@ -3,7 +3,7 @@
     "EntityId": "huion.tablet.kt1001",
     "_id": "b021ffb3-2736-4209-8f58-27e603f7115d",
     "_CreateDate": "2026-11-26T04:54:35.198Z",
-    "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "HUION",
@@ -11,6 +11,7 @@
     "Name": "Kamvas Slate 10",
     "Type": "STANDALONE",
     "ReleaseYear": "2023",
+    "ReleaseDate": "2023-12",
     "Audience": "Consumer",
     "IncludedPen": [
       "huion.pen.hs200"

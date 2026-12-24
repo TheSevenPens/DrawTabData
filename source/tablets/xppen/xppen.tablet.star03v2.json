@@ -3,7 +3,7 @@
     "EntityId": "xppen.tablet.star03v2",
     "_id": "53c2fab5-e0a4-4a51-a7da-213ec9c258f8",
     "_CreateDate": "2026-09-25T01:31:16.558Z",
-    "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "XPPEN",
@@ -24,7 +24,8 @@
     ],
     "Name": "Star 03 V2",
     "Type": "PENTABLET",
-    "ReleaseYear": "",
+    "ReleaseYear": "2017",
+    "ReleaseDate": "2017",
     "IncludedPen": [
       "xppen.pen.p01"
     ],

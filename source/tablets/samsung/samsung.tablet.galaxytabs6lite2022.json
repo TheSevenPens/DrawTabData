@@ -3,7 +3,7 @@
     "EntityId": "samsung.tablet.galaxytabs6lite2022",
     "_id": "3f966b92-b724-40aa-860b-dabc350194f6",
     "_CreateDate": "2026-10-09T18:39:59.106Z",
-    "_ModifiedDate": "2026-10-09T18:39:59.106Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "SAMSUNG",
@@ -15,6 +15,7 @@
     ],
     "Type": "STANDALONE",
     "ReleaseYear": "2022",
+    "ReleaseDate": "2022-05-23",
     "IncludedPen": [
       "samsung.pen.spen"
     ]

@@ -180,7 +180,7 @@
         "EntityId": "wacom.tablet.ct0405u_2004",
         "_id": "801b8cd8-a4c2-487e-8d2b-13fdfc30fb52",
         "_CreateDate": "2026-04-20T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -189,6 +189,7 @@
         "Name": "PenPartner A8 USB",
         "Type": "PENTABLET",
         "ReleaseYear": "2004",
+        "ReleaseDate": "2004",
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_penpartner_legacy",
         "DriverSupport": {
@@ -212,7 +213,7 @@
         "EntityId": "wacom.tablet.ct0405u_2005",
         "_id": "5c9c5a27-d174-4e07-8461-82de9c4d5537",
         "_CreateDate": "2026-04-20T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -221,6 +222,7 @@
         "Name": "PenPartner 2",
         "Type": "PENTABLET",
         "ReleaseYear": "2005",
+        "ReleaseDate": "2005",
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_penpartner_legacy",
         "DriverSupport": {
@@ -1278,7 +1280,7 @@
         "EntityId": "wacom.tablet.ctf420",
         "_id": "a7f1f73e-e80e-45c6-a65e-110405e88cf3",
         "_CreateDate": "2026-04-01T18:30:12.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -1289,7 +1291,7 @@
         "Name": "Wacom CTF-420",
         "Type": "PENTABLET",
         "ReleaseYear": "2005",
-        "ReleaseDate": "2005",
+        "ReleaseDate": "2005-03",
         "IncludedPen": [
           "wacom.pen.fp410"
         ],
@@ -1404,7 +1406,7 @@
         "EntityId": "wacom.tablet.cth300",
         "_id": "700f785f-aca8-403d-a347-4c9c7b342a2c",
         "_CreateDate": "2026-04-01T18:30:12.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -1415,7 +1417,7 @@
         "Name": "Wacom CTH-300",
         "Type": "PENTABLET",
         "ReleaseYear": "2013",
-        "ReleaseDate": "2013",
+        "ReleaseDate": "2013-09-13",
         "Family": "wacom.tabletfamily.wacom_bamboo_legacy",
         "DriverSupport": {
           "Windows": {
@@ -2999,7 +3001,7 @@
         "EntityId": "wacom.tablet.ctl472",
         "_id": "3d706816-ba5d-4787-a333-bea467bed0b3",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -3046,7 +3048,7 @@
         "Name": "One by Wacom Small",
         "Type": "PENTABLET",
         "ReleaseYear": "2017",
-        "ReleaseDate": "2017",
+        "ReleaseDate": "2017-09-04",
         "Audience": "Consumer",
         "IncludedPen": [
           "wacom.pen.lp190k"
@@ -3740,7 +3742,7 @@
         "EntityId": "wacom.tablet.ctl672",
         "_id": "1590d7ad-3e30-40ef-95ee-95ecaa36bd65",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -3787,7 +3789,7 @@
         "Name": "One by Wacom Medium",
         "Type": "PENTABLET",
         "ReleaseYear": "2017",
-        "ReleaseDate": "2017",
+        "ReleaseDate": "2017-09-04",
         "Audience": "Consumer",
         "IncludedPen": [
           "wacom.pen.lp190k"
@@ -4739,7 +4741,7 @@
         "EntityId": "wacom.tablet.dtf510",
         "_id": "b746098e-7824-4ea4-a4a1-a6de465889f2",
         "_CreateDate": "2026-11-20T01:16:25.689Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -4750,6 +4752,7 @@
         ],
         "Type": "PENDISPLAY",
         "ReleaseYear": "2003",
+        "ReleaseDate": "2003",
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_cintiqlegacy",
         "Links": [
@@ -4865,7 +4868,7 @@
         "EntityId": "wacom.tablet.dtf720",
         "_id": "1b899bfa-f9bd-454c-bddd-c5a8b98d3f26",
         "_CreateDate": "2026-09-04T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -4883,6 +4886,7 @@
         "Name": "DTF-720",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2008",
+        "ReleaseDate": "2008-08-20",
         "IncludedPen": [
           "wacom.pen.fp320"
         ],
@@ -4954,7 +4958,7 @@
         "EntityId": "wacom.tablet.dth1152",
         "_id": "4298e139-ddbb-4f23-9411-5ceff251a0e5",
         "_CreateDate": "2026-11-20T01:16:29.845Z",
-        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -4962,6 +4966,7 @@
         "Name": "DTH-1152",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2017",
+        "ReleaseDate": "2017-07",
         "Status": "DISCONTINUED",
         "SensorId": "90833754",
         "Links": [
@@ -6177,7 +6182,7 @@
         "EntityId": "wacom.tablet.dth2200",
         "_id": "0d8bdb56-2e37-4d3c-9886-5a159c78c83a",
         "_CreateDate": "2026-07-19T04:01:44.987Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -6187,6 +6192,7 @@
         "Name": "Cintiq 22HD Touch",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2013",
+        "ReleaseDate": "2013-05-17",
         "IncludedPen": [
           "wacom.pen.kp501e"
         ],
@@ -7742,6 +7748,7 @@
         "Name": "Cintiq Companion Hybrid",
         "Type": "STANDALONE",
         "ReleaseYear": "2013",
+        "ReleaseDate": "2013-09",
         "Status": "DISCONTINUED",
         "Notes": "Standalone Android pen computer (also usable as a tethered Cintiq). Specs pending.",
         "DriverSupport": {
@@ -7786,7 +7793,7 @@
         "EntityId": "wacom.tablet.dtha1300",
         "_id": "17fe5a44-7ce1-451e-929a-f7287dcfebf9",
         "_CreateDate": "2026-07-19T04:17:17.523Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "OtherInputs": {
         "Touch": "YES"
@@ -8086,6 +8093,7 @@
         "Name": "Cintiq Companion",
         "Type": "STANDALONE",
         "ReleaseYear": "2013",
+        "ReleaseDate": "2013-09",
         "Status": "DISCONTINUED",
         "Notes": "Standalone Windows 8 pen computer. Physical/Standalone SKU specs pending.",
         "DriverSupport": {
@@ -8125,7 +8133,7 @@
         "EntityId": "wacom.tablet.dthw1300",
         "_id": "5e0db01f-3e84-474b-b0a1-a8b3cb9e7e11",
         "_CreateDate": "2026-07-19T04:17:15.777Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "OtherInputs": {
         "Touch": "YES"
@@ -8142,6 +8150,7 @@
         "Name": "Cintiq Companion 2",
         "Type": "STANDALONE",
         "ReleaseYear": "2015",
+        "ReleaseDate": "2015-02-20",
         "Status": "DISCONTINUED",
         "Notes": "Standalone Windows pen computer. Physical/Standalone SKU specs pending.",
         "DriverSupport": {
@@ -8190,7 +8199,7 @@
         "EntityId": "wacom.tablet.dthw1310",
         "_id": "beddd516-fceb-41cd-a2c4-5359eda92a72",
         "_CreateDate": "2026-07-19T04:17:19.215Z",
-        "_ModifiedDate": "2026-12-22T23:15:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "OtherInputs": {
         "Touch": "YES"
@@ -8842,7 +8851,8 @@
           "Cintiq 13HD (DTK-1301)"
         ],
         "Type": "PENDISPLAY",
-        "ReleaseYear": "2013",
+        "ReleaseYear": "2015",
+        "ReleaseDate": "2015-07",
         "IncludedPen": [
           "wacom.pen.kp503e"
         ],
@@ -8906,7 +8916,7 @@
         "EntityId": "wacom.tablet.dtk1301",
         "_id": "185bc0ec-1d1a-43f8-899e-86e51e4aba63",
         "_CreateDate": "2026-07-19T04:01:50.281Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "OtherInputs": {
         "Touch": "NO"
@@ -10294,7 +10304,7 @@
         "EntityId": "wacom.tablet.dtu1631",
         "_id": "e615381b-a9f1-45d8-a6f1-fff739edce18",
         "_CreateDate": "2026-11-20T01:16:27.002Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -10302,6 +10312,7 @@
         "Name": "DTU-1631",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2010",
+        "ReleaseDate": "2010-05",
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_cintiqlegacy",
         "Links": [
@@ -10350,7 +10361,7 @@
         "EntityId": "wacom.tablet.dtu2231",
         "_id": "fd87fd41-a7bf-4d45-8b8b-2bf1c61d8526",
         "_CreateDate": "2026-11-20T01:16:28.554Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -10358,6 +10369,7 @@
         "Name": "DTU-2231",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2010",
+        "ReleaseDate": "2010-03",
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_cintiqlegacy",
         "Links": [
@@ -10489,6 +10501,7 @@
         "Name": "Cintiq 12WX",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2007",
+        "ReleaseDate": "2007-11-16",
         "Status": "DISCONTINUED",
         "Family": "wacom.tabletfamily.wacom_cintiq",
         "DriverSupport": {
@@ -10531,7 +10544,7 @@
         "EntityId": "wacom.tablet.dtz1200",
         "_id": "dbb822bd-88eb-467e-823f-9dfb08b6cdd4",
         "_CreateDate": "2026-07-19T04:01:48.501Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Power": {
         "InputSource": "ADAPTER",
@@ -11276,7 +11289,7 @@
         "EntityId": "wacom.tablet.ft0203v",
         "_id": "1ebaa480-87c3-4db3-80da-268ea74f41b0",
         "_CreateDate": "2026-09-04T00:00:00.000Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -11285,6 +11298,7 @@
         "Name": "PenPartner 2004",
         "Type": "PENTABLET",
         "ReleaseYear": "2004",
+        "ReleaseDate": "2004",
         "Notes": "Listed on machollywood.com's Wacom tablet-and-pen compatibility page (\"PenPartner, 2004\"), with the FP-100V as its pen. No manufacturer specifications sourced yet.",
         "Family": "wacom.tabletfamily.wacom_misc_preintuos",
         "DriverSupport": {
@@ -14223,6 +14237,7 @@
         ],
         "Type": "PENTABLET",
         "ReleaseYear": "2013",
+        "ReleaseDate": "2013-09-06",
         "Audience": "Professional",
         "IncludedPen": [
           "wacom.pen.kp501e"
@@ -14283,7 +14298,7 @@
         "EntityId": "wacom.tablet.pth651se",
         "_id": "465cf7e1-4bd3-42b4-a947-986ef7282b22",
         "_CreateDate": "2026-07-19T04:12:16.715Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Connectivity": {
         "Ports": [
@@ -17245,7 +17260,7 @@
         "EntityId": "wacom.tablet.sd320l",
         "_id": "10a09c18-1999-422d-ad0a-da9120e6e0a9",
         "_CreateDate": "2026-09-25T01:17:22.480Z",
-        "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "WACOM",
@@ -17253,6 +17268,7 @@
         "Name": "SD-320L",
         "Type": "PENTABLET",
         "ReleaseYear": "1988",
+        "ReleaseDate": "1988",
         "Family": "wacom.tabletfamily.wacom_sd_1988",
         "IncludedPen": [],
         "Status": "DISCONTINUED",

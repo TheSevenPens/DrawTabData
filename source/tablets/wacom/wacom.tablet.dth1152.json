@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dth1152",
     "_id": "4298e139-ddbb-4f23-9411-5ceff251a0e5",
     "_CreateDate": "2026-11-20T01:16:29.845Z",
-    "_ModifiedDate": "2026-12-22T23:15:00.000Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -11,6 +11,7 @@
     "Name": "DTH-1152",
     "Type": "PENDISPLAY",
     "ReleaseYear": "2017",
+    "ReleaseDate": "2017-07",
     "Status": "DISCONTINUED",
     "SensorId": "90833754",
     "Links": [

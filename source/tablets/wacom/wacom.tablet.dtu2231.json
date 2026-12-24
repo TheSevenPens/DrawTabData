@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtu2231",
     "_id": "fd87fd41-a7bf-4d45-8b8b-2bf1c61d8526",
     "_CreateDate": "2026-11-20T01:16:28.554Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -11,6 +11,7 @@
     "Name": "DTU-2231",
     "Type": "PENDISPLAY",
     "ReleaseYear": "2010",
+    "ReleaseDate": "2010-03",
     "Status": "DISCONTINUED",
     "Family": "wacom.tabletfamily.wacom_cintiqlegacy",
     "Links": [

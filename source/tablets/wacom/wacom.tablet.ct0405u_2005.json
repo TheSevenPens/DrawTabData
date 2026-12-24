@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.ct0405u_2005",
     "_id": "5c9c5a27-d174-4e07-8461-82de9c4d5537",
     "_CreateDate": "2026-04-20T00:00:00.000Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -12,6 +12,7 @@
     "Name": "PenPartner 2",
     "Type": "PENTABLET",
     "ReleaseYear": "2005",
+    "ReleaseDate": "2005",
     "Status": "DISCONTINUED",
     "Family": "wacom.tabletfamily.wacom_penpartner_legacy",
     "DriverSupport": {

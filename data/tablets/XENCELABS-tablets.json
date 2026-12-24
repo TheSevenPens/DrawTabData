@@ -5,7 +5,7 @@
         "EntityId": "xencelabs.tablet.bph0812wa",
         "_id": "a41b1c0c-ccf6-4337-8643-df8b9e494541",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "XENCELABS",
@@ -28,7 +28,7 @@
         "Name": "Pen Tablet Small",
         "Type": "PENTABLET",
         "ReleaseYear": "2021",
-        "ReleaseDate": "2021",
+        "ReleaseDate": "2021-09-08",
         "Audience": "Professional",
         "IncludedPen": [
           "xencelabs.pen.3buttonv1",
@@ -230,7 +230,7 @@
         "EntityId": "xencelabs.tablet.bph1212wv2",
         "_id": "a1c2d3e4-f5a6-7b8c-9d0e-1f2a3b4c5d6e",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "XENCELABS",
@@ -253,7 +253,7 @@
         "Name": "Pen Tablet Medium V2",
         "Type": "PENTABLET",
         "ReleaseYear": "2025",
-        "ReleaseDate": "2025",
+        "ReleaseDate": "2025-06",
         "Audience": "Professional",
         "IncludedPen": [
           "xencelabs.pen.3buttonv2",

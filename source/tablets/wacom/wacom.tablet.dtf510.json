@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtf510",
     "_id": "b746098e-7824-4ea4-a4a1-a6de465889f2",
     "_CreateDate": "2026-11-20T01:16:25.689Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -14,6 +14,7 @@
     ],
     "Type": "PENDISPLAY",
     "ReleaseYear": "2003",
+    "ReleaseDate": "2003",
     "Status": "DISCONTINUED",
     "Family": "wacom.tabletfamily.wacom_cintiqlegacy",
     "Links": [

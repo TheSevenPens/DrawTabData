@@ -3,7 +3,7 @@
     "EntityId": "samsung.tablet.galaxybook5pro360",
     "_id": "d98ac606-74a8-4c17-81f5-c7609b7567cc",
     "_CreateDate": "2026-09-24T16:21:12.270Z",
-    "_ModifiedDate": "2026-12-06T07:34:13Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "SAMSUNG",
@@ -14,6 +14,7 @@
     ],
     "Type": "STANDALONE",
     "ReleaseYear": "2024",
+    "ReleaseDate": "2024-09-24",
     "IncludedPen": [
       "samsung.pen.spen"
     ]

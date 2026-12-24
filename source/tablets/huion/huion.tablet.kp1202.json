@@ -3,7 +3,7 @@
     "EntityId": "huion.tablet.kp1202",
     "_id": "8a3a2451-e06c-461c-8b3b-255e8479a80a",
     "_CreateDate": "2026-09-30T20:10:14.420Z",
-    "_ModifiedDate": "2026-10-02T20:40:27.022Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "HUION",
@@ -12,6 +12,7 @@
     "Type": "STANDALONE",
     "Status": "ACTIVE",
     "ReleaseYear": "2026",
+    "ReleaseDate": "2026-09-07",
     "Audience": "Consumer",
     "IncludedPen": [
       "huion.pen.pw600c"

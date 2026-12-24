@@ -5,7 +5,7 @@
         "EntityId": "huion.tablet.420",
         "_id": "05988fb0-a04e-4760-9630-f8241f03253d",
         "_CreateDate": "2026-11-26T04:53:54.000Z",
-        "_ModifiedDate": "2026-11-26T04:53:54.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -32,7 +32,8 @@
           "huion.pen.pen68"
         ],
         "Notes": "Supports drawing and electronic signatures. Unlike the H420, the 420 has no programmable tablet buttons.",
-        "ReleaseYear": "2013"
+        "ReleaseYear": "2012",
+        "ReleaseDate": "2012"
       },
       "Digitizer": {
         "Type": "ACTIVE_EMR",
@@ -353,7 +354,7 @@
         "EntityId": "huion.tablet.gs1161",
         "_id": "0cb64320-e097-486a-8537-ea48d10076e3",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -376,7 +377,7 @@
         "Name": "Kamvas 12",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2020",
-        "ReleaseDate": "2020",
+        "ReleaseDate": "2020-11-11",
         "Audience": "Consumer",
         "Family": "huion.tabletfamily.huion_kamvas_2020",
         "IncludedPen": [
@@ -951,7 +952,7 @@
         "EntityId": "huion.tablet.gs1562",
         "_id": "480759f8-807e-4e21-ab91-1e00e5bcc12c",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -1036,7 +1037,7 @@
         "Name": "Kamvas 16 (2021)",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2020",
-        "ReleaseDate": "2020",
+        "ReleaseDate": "2020-11-11",
         "Audience": "Consumer",
         "Family": "huion.tabletfamily.huion_kamvas_2020",
         "IncludedPen": [
@@ -1981,7 +1982,7 @@
         "EntityId": "huion.tablet.gt116",
         "_id": "8dae172b-105b-47a5-82a6-5c3c2e377935",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -2004,7 +2005,7 @@
         "Name": "Kamvas Pro 12",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2018",
-        "ReleaseDate": "2018",
+        "ReleaseDate": "2018-11",
         "Audience": "Professional",
         "Family": "huion.tabletfamily.huion_kamvaspro_2019",
         "IncludedPen": [
@@ -2516,7 +2517,7 @@
         "EntityId": "huion.tablet.gt156hdv2",
         "_id": "08e4e2c1-5332-4979-a105-a0b79986cc1e",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -2539,7 +2540,7 @@
         "Name": "Kamvas GT-156HD V2",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2017",
-        "ReleaseDate": "2017",
+        "ReleaseDate": "2017-11",
         "Audience": "Consumer",
         "IncludedPen": [
           "huion.pen.pe330"
@@ -2831,7 +2832,7 @@
         "EntityId": "huion.tablet.gt190",
         "_id": "056de896-c23f-4c31-b057-8fa49fe759ba",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-19T04:17:08.437Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -3042,8 +3043,8 @@
         ],
         "Name": "Kamvas GT-190",
         "Type": "PENDISPLAY",
-        "ReleaseYear": "2015",
-        "ReleaseDate": "2015",
+        "ReleaseYear": "2014",
+        "ReleaseDate": "2014-05",
         "IncludedPen": [
           "huion.pen.pen68d"
         ],
@@ -3092,7 +3093,7 @@
         "EntityId": "huion.tablet.gt1901",
         "_id": "d4ef79e8-754b-4b99-8af4-336a81e6b211",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -3113,7 +3114,7 @@
         "Name": "Kamvas Pro 20 (2019)",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2019",
-        "ReleaseDate": "2019",
+        "ReleaseDate": "2019-05-15",
         "Audience": "Professional",
         "Family": "huion.tabletfamily.huion_kamvaspro_2019",
         "IncludedPen": [
@@ -3495,7 +3496,7 @@
         "EntityId": "huion.tablet.gt191",
         "_id": "478ce434-6f08-43d8-865e-c76ec9777e4f",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -3530,7 +3531,7 @@
         "Name": "Kamvas GT-191 (2017)",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2017",
-        "ReleaseDate": "2017",
+        "ReleaseDate": "2017-06-12",
         "Audience": "Consumer",
         "IncludedPen": [
           "huion.pen.pe330"
@@ -3591,7 +3592,7 @@
         "EntityId": "huion.tablet.gt191v2",
         "_id": "53363949-0e82-4c88-b231-e1e77cd95c89",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T20:27:43.029Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -3614,7 +3615,7 @@
         "Name": "Kamvas GT-191 V2 (2018)",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2018",
-        "ReleaseDate": "2018",
+        "ReleaseDate": "2018-07-09",
         "Audience": "Consumer",
         "IncludedPen": [
           "huion.pen.pw500"
@@ -3674,7 +3675,7 @@
         "EntityId": "huion.tablet.gt192",
         "_id": "d7715f80-9062-415f-b22b-cfda6c35019b",
         "_CreateDate": "2026-11-26T04:53:54.000Z",
-        "_ModifiedDate": "2026-11-26T04:53:54.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -3705,7 +3706,7 @@
         "Name": "Kamvas Pro 20",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2018",
-        "ReleaseDate": "2018",
+        "ReleaseDate": "2018-11-13",
         "IncludedPen": [
           "huion.pen.pw500"
         ],
@@ -3785,7 +3786,7 @@
         "EntityId": "huion.tablet.gt2201",
         "_id": "7b6cdaf8-ddf9-4815-8589-92c60403a717",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -3806,7 +3807,7 @@
         "Name": "Kamvas 22 Pro (2019)",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2019",
-        "ReleaseDate": "2019",
+        "ReleaseDate": "2019-06",
         "Audience": "Professional",
         "IncludedPen": [
           "huion.pen.pw500"
@@ -3867,7 +3868,7 @@
         "EntityId": "huion.tablet.gt220v2",
         "_id": "4d2be310-8277-45c6-bdc8-0065fb41a689",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -3890,7 +3891,7 @@
         "Name": "Kamvas GT-220 V2",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2016",
-        "ReleaseDate": "2016",
+        "ReleaseDate": "2016-09-23",
         "Audience": "Consumer",
         "IncludedPen": [
           "huion.pen.pe330"
@@ -3950,7 +3951,7 @@
         "EntityId": "huion.tablet.gt221",
         "_id": "6e0f82e2-69a7-476b-813c-fc67eb22f38c",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -3972,8 +3973,8 @@
         ],
         "Name": "Kamvas Pro 22 (2019)",
         "Type": "PENDISPLAY",
-        "ReleaseYear": "2019",
-        "ReleaseDate": "2019",
+        "ReleaseYear": "2018",
+        "ReleaseDate": "2018-07-01",
         "Audience": "Professional",
         "Family": "huion.tabletfamily.huion_kamvaspro_2019",
         "IncludedPen": [
@@ -4859,7 +4860,7 @@
         "EntityId": "huion.tablet.h1060p",
         "_id": "7eee1b16-3b9d-4a8b-ad10-95d083fd652e",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -4881,8 +4882,8 @@
         ],
         "Name": "H1060P",
         "Type": "PENTABLET",
-        "ReleaseYear": "2015",
-        "ReleaseDate": "2015",
+        "ReleaseYear": "2018",
+        "ReleaseDate": "2018-03-13",
         "IncludedPen": [
           "huion.pen.pw100"
         ],
@@ -5085,7 +5086,7 @@
         "EntityId": "huion.tablet.h1161",
         "_id": "dd399ee1-ce80-4f6c-867f-7ef47f8f624f",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -5108,7 +5109,7 @@
         "Name": "H1161",
         "Type": "PENTABLET",
         "ReleaseYear": "2019",
-        "ReleaseDate": "2019",
+        "ReleaseDate": "2019-08-27",
         "IncludedPen": [
           "huion.pen.pw100"
         ]
@@ -5150,7 +5151,7 @@
         "EntityId": "huion.tablet.h320m",
         "_id": "72568bb0-376a-4a39-a909-b95c1ae4af83",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -5173,7 +5174,7 @@
         "Name": "320M",
         "Type": "PENTABLET",
         "ReleaseYear": "2019",
-        "ReleaseDate": "2019",
+        "ReleaseDate": "2019-09-06",
         "IncludedPen": [
           "huion.pen.pw100"
         ]
@@ -5215,7 +5216,7 @@
         "EntityId": "huion.tablet.h420",
         "_id": "a6c1a9a1-8338-4004-9c2a-da4e3d3fce8e",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -5237,8 +5238,8 @@
         ],
         "Name": "H420",
         "Type": "PENTABLET",
-        "ReleaseYear": "2016",
-        "ReleaseDate": "2016",
+        "ReleaseYear": "2012",
+        "ReleaseDate": "2012",
         "Audience": "Consumer",
         "IncludedPen": [
           "huion.pen.pen68"
@@ -5281,7 +5282,7 @@
         "EntityId": "huion.tablet.h420x",
         "_id": "480407c4-377a-432c-aa89-fdb3139c66d6",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -5304,7 +5305,7 @@
         "Name": "H420X",
         "Type": "PENTABLET",
         "ReleaseYear": "2021",
-        "ReleaseDate": "2021",
+        "ReleaseDate": "2021-04-12",
         "IncludedPen": [
           "huion.pen.pw100"
         ]
@@ -5345,7 +5346,7 @@
         "EntityId": "huion.tablet.h430p",
         "_id": "61aef1d3-4824-4c09-8c87-f4e958b98e67",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -5368,7 +5369,7 @@
         "Name": "H430P",
         "Type": "PENTABLET",
         "ReleaseYear": "2017",
-        "ReleaseDate": "2017",
+        "ReleaseDate": "2017-12",
         "IncludedPen": [
           "huion.pen.pw201"
         ],
@@ -5411,7 +5412,7 @@
         "EntityId": "huion.tablet.h580x",
         "_id": "f0d50372-1bf6-4ab2-8be5-59f39a602e3f",
         "_CreateDate": "2026-11-26T04:53:54.000Z",
-        "_ModifiedDate": "2026-11-26T04:53:54.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -5435,7 +5436,7 @@
         "Name": "Inspiroy H580X",
         "Type": "PENTABLET",
         "ReleaseYear": "2021",
-        "ReleaseDate": "2021",
+        "ReleaseDate": "2021-04-12",
         "IncludedPen": [
           "huion.pen.pw100"
         ],
@@ -5610,7 +5611,7 @@
         "EntityId": "huion.tablet.h610x",
         "_id": "79529177-2e4c-49d9-a014-30a73569f047",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -5633,7 +5634,7 @@
         "Name": "H610X",
         "Type": "PENTABLET",
         "ReleaseYear": "2021",
-        "ReleaseDate": "2021",
+        "ReleaseDate": "2021-04-12",
         "IncludedPen": [
           "huion.pen.pw100"
         ]
@@ -5675,7 +5676,7 @@
         "EntityId": "huion.tablet.h640p",
         "_id": "3079d659-46c5-4e8f-a0f0-b47fe608246b",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -5698,7 +5699,7 @@
         "Name": "H640P",
         "Type": "PENTABLET",
         "ReleaseYear": "2017",
-        "ReleaseDate": "2017",
+        "ReleaseDate": "2017-08-30",
         "IncludedPen": [
           "huion.pen.pw100"
         ],
@@ -5808,7 +5809,7 @@
         "EntityId": "huion.tablet.h950p",
         "_id": "356a2e97-a2f1-46bc-8562-c917c5d00f75",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -5830,8 +5831,8 @@
         ],
         "Name": "H950P",
         "Type": "PENTABLET",
-        "ReleaseYear": "2018",
-        "ReleaseDate": "2018",
+        "ReleaseYear": "2017",
+        "ReleaseDate": "2017-11",
         "IncludedPen": [
           "huion.pen.pw100"
         ]
@@ -5939,7 +5940,7 @@
         "EntityId": "huion.tablet.hs610",
         "_id": "198f8590-7929-441e-bc0c-312cb32f06f9",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -5974,7 +5975,7 @@
         "Name": "HS610",
         "Type": "PENTABLET",
         "ReleaseYear": "2019",
-        "ReleaseDate": "2019",
+        "ReleaseDate": "2019-03",
         "IncludedPen": [
           "huion.pen.pw100"
         ],
@@ -6019,7 +6020,7 @@
         "EntityId": "huion.tablet.hs611",
         "_id": "93009765-9e1e-4ab9-94f6-91f4e3acfbc5",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-10-02T21:15:09.417Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -6115,8 +6116,8 @@
         ],
         "Name": "HS611",
         "Type": "PENTABLET",
-        "ReleaseYear": "2019",
-        "ReleaseDate": "2019",
+        "ReleaseYear": "2020",
+        "ReleaseDate": "2020-01-06",
         "IncludedPen": [
           "huion.pen.pw500"
         ]
@@ -6163,7 +6164,7 @@
         "EntityId": "huion.tablet.hs64",
         "_id": "416c2abb-94fd-4564-87c1-c93e6fba1877",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -6186,7 +6187,7 @@
         "Name": "HS64",
         "Type": "PENTABLET",
         "ReleaseYear": "2019",
-        "ReleaseDate": "2019",
+        "ReleaseDate": "2019-03-13",
         "IncludedPen": [
           "huion.pen.pw100"
         ]
@@ -6228,7 +6229,7 @@
         "EntityId": "huion.tablet.kd200",
         "_id": "dc750102-338f-401c-a7a0-5e5dc4c88ddd",
         "_CreateDate": "2026-11-26T04:53:54.000Z",
-        "_ModifiedDate": "2026-11-26T04:53:54.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -6252,7 +6253,7 @@
         "Name": "Inspiroy Keydial",
         "Type": "PENTABLET",
         "ReleaseYear": "2021",
-        "ReleaseDate": "2021",
+        "ReleaseDate": "2021-01-15",
         "IncludedPen": [
           "huion.pen.pw517"
         ],
@@ -6299,7 +6300,7 @@
         "EntityId": "huion.tablet.kp1202",
         "_id": "8a3a2451-e06c-461c-8b3b-255e8479a80a",
         "_CreateDate": "2026-09-30T20:10:14.420Z",
-        "_ModifiedDate": "2026-10-02T20:40:27.022Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -6308,6 +6309,7 @@
         "Type": "STANDALONE",
         "Status": "ACTIVE",
         "ReleaseYear": "2026",
+        "ReleaseDate": "2026-09-07",
         "Audience": "Consumer",
         "IncludedPen": [
           "huion.pen.pw600c"
@@ -6476,7 +6478,7 @@
         "EntityId": "huion.tablet.ks1601",
         "_id": "e4906b6f-085a-49a0-bccb-68a62ff7b195",
         "_CreateDate": "2026-11-26T04:54:35.198Z",
-        "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -6484,6 +6486,7 @@
         "Name": "Kamvas Studio 16",
         "Type": "STANDALONE",
         "ReleaseYear": "2023",
+        "ReleaseDate": "2023-01-05",
         "Audience": "Professional",
         "IncludedPen": [
           "huion.pen.pw550s"
@@ -6731,7 +6734,7 @@
         "EntityId": "huion.tablet.ks2401",
         "_id": "f30f0e6e-a5a5-47f9-8477-2f9a165d4d33",
         "_CreateDate": "2026-11-26T04:54:35.198Z",
-        "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -6739,6 +6742,7 @@
         "Name": "Kamvas Studio 24",
         "Type": "STANDALONE",
         "ReleaseYear": "2023",
+        "ReleaseDate": "2023-01-05",
         "Audience": "Professional",
         "IncludedPen": [
           "huion.pen.pw550",
@@ -6883,7 +6887,7 @@
         "EntityId": "huion.tablet.kt1001",
         "_id": "b021ffb3-2736-4209-8f58-27e603f7115d",
         "_CreateDate": "2026-11-26T04:54:35.198Z",
-        "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -6891,6 +6895,7 @@
         "Name": "Kamvas Slate 10",
         "Type": "STANDALONE",
         "ReleaseYear": "2023",
+        "ReleaseDate": "2023-12",
         "Audience": "Consumer",
         "IncludedPen": [
           "huion.pen.hs200"
@@ -7492,7 +7497,7 @@
         "EntityId": "huion.tablet.new1060plus",
         "_id": "e1784c20-a81a-49ed-8f1a-d80c506b8100",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -7514,8 +7519,8 @@
         ],
         "Name": "NEW 1060 PLUS",
         "Type": "PENTABLET",
-        "ReleaseYear": "2020",
-        "ReleaseDate": "2020",
+        "ReleaseYear": "2017",
+        "ReleaseDate": "2017-07",
         "IncludedPen": [
           "huion.pen.pen80"
         ]
@@ -7557,7 +7562,7 @@
         "EntityId": "huion.tablet.q11k",
         "_id": "918b88cd-b6f1-4da3-a962-55bfb04d7463",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -7592,7 +7597,7 @@
         "Name": "Inspiroy Q11K",
         "Type": "PENTABLET",
         "ReleaseYear": "2017",
-        "ReleaseDate": "2017",
+        "ReleaseDate": "2017-01-06",
         "IncludedPen": [
           "huion.pen.pf150"
         ],
@@ -7635,7 +7640,7 @@
         "EntityId": "huion.tablet.q11kv2",
         "_id": "46cf628f-1a5d-420e-864e-3c8bb3076aee",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -7657,8 +7662,8 @@
         ],
         "Name": "Inspiroy Q11K V2",
         "Type": "PENTABLET",
-        "ReleaseYear": "2019",
-        "ReleaseDate": "2019",
+        "ReleaseYear": "2018",
+        "ReleaseDate": "2018-07-08",
         "IncludedPen": [
           "huion.pen.pw500"
         ]
@@ -8029,7 +8034,7 @@
         "EntityId": "huion.tablet.rds130",
         "_id": "b6749728-f711-4241-bc3f-6283a41dacd8",
         "_CreateDate": "2026-11-26T04:53:54.000Z",
-        "_ModifiedDate": "2026-11-26T04:53:54.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -8061,7 +8066,8 @@
         "Type": "PENDISPLAY",
         "Notes": "Huion Japan lists PW600A under box contents and PW600L in specifications. Both are listed as compatible here, but the exact in-box pen across markets is not confirmed.",
         "Family": "huion.tabletfamily.huion_kamvasgen3",
-        "ReleaseYear": "2025"
+        "ReleaseYear": "2025",
+        "ReleaseDate": "2025-11"
       },
       "Digitizer": {
         "Type": "PASSIVE_EMR",
@@ -8136,7 +8142,7 @@
         "EntityId": "huion.tablet.rds160",
         "_id": "5ef9fa8b-f4f0-4bfb-a1dd-2032a570178d",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -8159,7 +8165,7 @@
         "Name": "Kamvas RDS-160",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2021",
-        "ReleaseDate": "2021",
+        "ReleaseDate": "2021-11-10",
         "Audience": "Consumer",
         "IncludedPen": [
           "huion.pen.pw517"
@@ -8223,7 +8229,7 @@
         "EntityId": "huion.tablet.rds220",
         "_id": "84631815-e88d-4c66-a75e-385e077ce38a",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-23T07:14:28.101Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -8246,7 +8252,7 @@
         "Name": "Kamvas RDS-220",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2022",
-        "ReleaseDate": "2022",
+        "ReleaseDate": "2022-09",
         "Audience": "Consumer",
         "IncludedPen": [
           "huion.pen.pw517"
@@ -8307,7 +8313,7 @@
         "EntityId": "huion.tablet.rte100",
         "_id": "0dd8fb9f-035d-4704-a83b-a48dd733b353",
         "_CreateDate": "2026-11-26T04:53:54.000Z",
-        "_ModifiedDate": "2026-11-26T04:53:54.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -8334,7 +8340,8 @@
           "huion.pen.pw400"
         ],
         "Notes": "The recorded active area is for computer mode. Huion specifies a report rate over 300 PPS. Manufacturer manual copyright 2021; actual retail release year not verified.",
-        "ReleaseYear": ""
+        "ReleaseYear": "2021",
+        "ReleaseDate": "2021-11"
       },
       "Digitizer": {
         "Type": "PASSIVE_EMR",
@@ -8584,7 +8591,7 @@
         "EntityId": "huion.tablet.unkkamvas16_2019",
         "_id": "57514e2a-d827-4282-b13f-961d77c63ce7",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-06-18T18:36:51.565Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -8620,7 +8627,7 @@
         "Name": "Kamvas 16 (2019)",
         "Type": "PENDISPLAY",
         "ReleaseYear": "2019",
-        "ReleaseDate": "2019",
+        "ReleaseDate": "2019-05",
         "Audience": "Consumer",
         "IncludedPen": [
           "huion.pen.pw507"
@@ -8928,7 +8935,7 @@
         "EntityId": "huion.tablet.wh14098192",
         "_id": "18bc12f9-b379-4747-955b-611af15a992a",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-21T22:30:00.000Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -8950,8 +8957,8 @@
         ],
         "Name": "Inspiroy WH1409(8192)",
         "Type": "PENTABLET",
-        "ReleaseYear": "2016",
-        "ReleaseDate": "2016",
+        "ReleaseYear": "2017",
+        "ReleaseDate": "2017",
         "IncludedPen": [
           "huion.pen.pe150"
         ],
@@ -8996,7 +9003,7 @@
         "EntityId": "huion.tablet.wh1409v2",
         "_id": "92357328-ae20-40a4-b570-af719320c879",
         "_CreateDate": "2025-12-12T12:33:46.983Z",
-        "_ModifiedDate": "2026-11-19T01:23:09.255Z"
+        "_ModifiedDate": "2026-12-24T22:06:30.000Z"
       },
       "Model": {
         "Brand": "HUION",
@@ -9030,7 +9037,7 @@
         "Name": "Inspiroy WH1409 V2",
         "Type": "PENTABLET",
         "ReleaseYear": "2018",
-        "ReleaseDate": "2018",
+        "ReleaseDate": "2018-07",
         "IncludedPen": [
           "huion.pen.pw500"
         ],

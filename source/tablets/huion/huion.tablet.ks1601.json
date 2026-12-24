@@ -3,7 +3,7 @@
     "EntityId": "huion.tablet.ks1601",
     "_id": "e4906b6f-085a-49a0-bccb-68a62ff7b195",
     "_CreateDate": "2026-11-26T04:54:35.198Z",
-    "_ModifiedDate": "2026-11-26T04:54:35.198Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "HUION",
@@ -11,6 +11,7 @@
     "Name": "Kamvas Studio 16",
     "Type": "STANDALONE",
     "ReleaseYear": "2023",
+    "ReleaseDate": "2023-01-05",
     "Audience": "Professional",
     "IncludedPen": [
       "huion.pen.pw550s"

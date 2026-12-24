@@ -3,7 +3,7 @@
     "EntityId": "wacom.tablet.dtf720",
     "_id": "1b899bfa-f9bd-454c-bddd-c5a8b98d3f26",
     "_CreateDate": "2026-09-04T00:00:00.000Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "WACOM",
@@ -21,6 +21,7 @@
     "Name": "DTF-720",
     "Type": "PENDISPLAY",
     "ReleaseYear": "2008",
+    "ReleaseDate": "2008-08-20",
     "IncludedPen": [
       "wacom.pen.fp320"
     ],

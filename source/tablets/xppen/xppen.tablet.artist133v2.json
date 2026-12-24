@@ -3,14 +3,15 @@
     "EntityId": "xppen.tablet.artist133v2",
     "_id": "be4ee8f6-e201-4867-a250-c9873b2c4220",
     "_CreateDate": "2026-11-26T04:53:17.671Z",
-    "_ModifiedDate": "2026-11-26T04:53:17.671Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "Model": {
     "Brand": "XPPEN",
     "Id": "ARTIST133V2",
     "Name": "Artist 13.3 V2",
     "Type": "PENDISPLAY",
-    "ReleaseYear": "",
+    "ReleaseYear": "2018",
+    "ReleaseDate": "2018-07",
     "Links": [
       {
         "Type": "MANUFACTURERPRODUCTINFO",

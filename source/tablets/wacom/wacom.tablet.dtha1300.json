@@ -7,6 +7,7 @@
     "Name": "Cintiq Companion Hybrid",
     "Type": "STANDALONE",
     "ReleaseYear": "2013",
+    "ReleaseDate": "2013-09",
     "Status": "DISCONTINUED",
     "Notes": "Standalone Android pen computer (also usable as a tethered Cintiq). Specs pending.",
     "DriverSupport": {
@@ -51,7 +52,7 @@
     "EntityId": "wacom.tablet.dtha1300",
     "_id": "17fe5a44-7ce1-451e-929a-f7287dcfebf9",
     "_CreateDate": "2026-07-19T04:17:17.523Z",
-    "_ModifiedDate": "2026-12-03T01:49:27.804Z"
+    "_ModifiedDate": "2026-12-24T22:06:30.000Z"
   },
   "OtherInputs": {
     "Touch": "YES"
