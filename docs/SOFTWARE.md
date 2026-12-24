@@ -45,6 +45,7 @@ like every other EntityId, so `/entity/<id>` in the Explorer resolves it.
 | `RelationshipNote` | The wording BasedOn can't hold (credits, lineage of projects that have no record). |
 | `TargetScope` | Any kind (a utility for one tablet line uses it too). `ALL_OF_BASE` (every tablet the BasedOn project supports), `BROAD`, `SPECIFIC`. |
 | `Targets` | `{ TabletEntityId?, Label, Tested? }`. Set `TabletEntityId` when DrawTabData has the tablet, which puts the project on that tablet's Explorer page. `Tested`: `TESTED` by the maintainer, or only `LISTED`. |
+| `TargetSummary` | Optional short name for a long `Targets` list ("Legacy Wacom serial tablets"). List views show it with the tablet count; without one, a long list is cut to "+N more". The detail page, filters, search and exports always use every tablet. |
 | `TargetNote` | Free text about targets. |
 | `TechStack` | List of languages and frameworks. |
 | `AIAssistance`, `AIAssistanceNote` | `DISCLOSED` or `NOT_DISCLOSED`. |
@@ -60,7 +61,7 @@ like every other EntityId, so `/entity/<id>` in the Explorer resolves it.
 - EntityId shape, and the publisher segment against the GitHub owner;
 - `BasedOn` names an existing Software record, and not itself;
 - `Targets[].TabletEntityId` names an existing tablet;
-- only `APP` / `UTILITY` carry `Categories` / `Pricing`; `SPECIFIC` needs Targets;
+- only `APP` / `UTILITY` carry `Categories` / `Pricing`; `SPECIFIC` needs Targets; `TargetSummary` needs Targets;
   `ALL_OF_BASE` needs BasedOn.
 
 ## Adding a project

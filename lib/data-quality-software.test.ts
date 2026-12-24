@@ -91,6 +91,11 @@ describe("Software data quality", () => {
     expect(issues.some((i) => i.includes("ALL_OF_BASE needs a BasedOn project"))).toBe(true);
   });
 
+  it("rejects a TargetSummary with no Targets behind it", () => {
+    expect(softwareIssues([sw({ TargetSummary: "Legacy tablets" })]).some((i) => i.includes("TargetSummary needs the Targets"))).toBe(true);
+    expect(softwareIssues([sw({ TargetSummary: "Legacy tablets", Targets: [{ Label: "XD-0405-R" }] })])).toEqual([]);
+  });
+
   it("rejects malformed release dates", () => {
     expect(softwareIssues([sw({ FirstReleaseDate: "May 2026" })]).length).toBeGreaterThan(0);
     expect(softwareIssues([sw({ FirstReleaseDate: "2026" })])).toEqual([]);
