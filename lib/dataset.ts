@@ -20,7 +20,7 @@
 //
 //   const pens = await wacomTablets[0].getCompatiblePens();
 
-import type { Tablet, Pen, PenFamily, TabletFamily, Driver, PenCompat, PressureResponse, PressureRange, Brand, VersionInfo, ISOPaperSize, USPaperSize, PressureTierScale, WacomUpdateProduct, OTDConfigFile, OTDAuditStatus, MacHollywoodDataset, MacHollywoodAnnotations } from "./drawtab-loader.js";
+import type { Tablet, Pen, PenFamily, TabletFamily, Driver, PenCompat, PressureResponse, PressureRange, Brand, VersionInfo, ISOPaperSize, USPaperSize, PressureTierScale, WacomUpdateProduct, MacHollywoodDataset, MacHollywoodAnnotations } from "./drawtab-loader.js";
 import {
   ShardedURLLoader,
   loadVersionFromURL,
@@ -28,8 +28,6 @@ import {
   loadUSPaperSizesFromURL,
   loadPressureTiersFromURL,
   loadWacomUpdateProductsFromURL,
-  loadOtdConfigFromURL,
-  loadOtdEntityAuditFromURL,
   loadMacHollywoodFromURL,
   loadMacHollywoodAnnotationsFromURL,
   loadDocLinksFromURL,
@@ -806,20 +804,6 @@ export class DrawTabDataSet extends DataSet {
   getWacomUpdateProducts(): Promise<WacomUpdateProduct[]> {
     return this.cachedFile("WacomUpdateProducts", () => loadWacomUpdateProductsFromURL(
       this.requireUrlSource("getWacomUpdateProducts"),
-    ));
-  }
-
-  /** Load the OpenTabletDriver config reference dataset (provenance + list). */
-  getOtdConfig(): Promise<OTDConfigFile | null> {
-    return this.cachedFile("OtdConfig", () => loadOtdConfigFromURL(
-      this.requireUrlSource("getOtdConfig"),
-    ));
-  }
-
-  /** Load the OTD→entity audit overlay (`"<otdFile>|<entityId>"` → verdict). */
-  getOtdEntityAudit(): Promise<Record<string, OTDAuditStatus>> {
-    return this.cachedFile("OtdEntityAudit", () => loadOtdEntityAuditFromURL(
-      this.requireUrlSource("getOtdEntityAudit"),
     ));
   }
 

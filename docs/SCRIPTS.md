@@ -226,31 +226,6 @@ Two rules make these safe to re-run and safe to trust:
   capture stays a faithful mirror; the mapping to our EntityIds is a layer
   laid beside it, joined by record id.
 
-### extract-otd-configs
-
-Pulls OpenTabletDriver's per-model configurations from GitHub into
-`data/otd/otd-tablets.json` - the authoritative OTD model `Name`, physical
-and pen specs, and USB identifiers for every tablet OTD supports.
-
-```bash
-node scripts/extract-otd-configs.mjs            # latest master
-node scripts/extract-otd-configs.mjs <ref|sha>  # pin to a ref or SHA
-GITHUB_TOKEN=... node scripts/extract-otd-configs.mjs   # raise the API rate limit
-```
-
-It resolves the ref to a commit SHA and pins every file read to it, so
-re-running against an unchanged OTD rewrites an identical file - provenance
-is the commit, not the wall clock. The model key is the config's top-level
-`Name`, **not** the filename and **not** ProductID (many models share a
-VendorID+ProductID pair; see GitHub #308).
-
-The sibling `data/otd/otd-entity-audit.json` is not written by this script:
-it is our OTD-model-to-EntityId curation, saved from an audit page the Explorer
-no longer has.
-
-**When to use:** to refresh the OTD mirror after upstream adds or corrects
-configurations.
-
 ### capture-machollywood
 
 Captures the MacHollywood page ["Wacom Tablets and Cintiqs with Compatible

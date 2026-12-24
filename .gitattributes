@@ -9,5 +9,4 @@
 # byte): never convert their line endings, on any platform.
 data/machollywood/** -text
 data/wacom-update/** -text
-data/otd/** -text
 data/links/** -text
