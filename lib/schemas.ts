@@ -676,6 +676,9 @@ export const SoftwareSchema = v.pipe(v.strictObject({
   RelationshipNote: v.optional(TrimmedString),
   TargetScope: v.optional(SoftwareTargetScopeEnum),
   Targets: v.optional(v.array(SoftwareTargetSchema)),
+  // Short name for a long Targets list ("Legacy Wacom serial tablets"), shown
+  // in list views in place of the tablets.
+  TargetSummary: v.optional(v.pipe(TrimmedString, v.nonEmpty())),
   TargetNote: v.optional(TrimmedString),
   TechStack: v.optional(v.array(TrimmedString)),
   AIAssistance: v.optional(SoftwareAIAssistanceEnum),
@@ -701,6 +704,9 @@ export const SoftwareSchema = v.pipe(v.strictObject({
   }
   if (s.TargetScope === "SPECIFIC" && !s.Targets?.length) {
     addIssue({ message: "TargetScope SPECIFIC needs at least one Targets entry" });
+  }
+  if (s.TargetSummary && !s.Targets?.length) {
+    addIssue({ message: "TargetSummary needs the Targets it summarises" });
   }
   if (s.TargetScope === "ALL_OF_BASE" && !s.BasedOn?.length) {
     addIssue({ message: "TargetScope ALL_OF_BASE needs a BasedOn project" });

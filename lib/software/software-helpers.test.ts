@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   isBuiltOnExistingDriver, parseSoftwareEntityId, softwareCategoriesLabel, softwarePricingLabel, appPlatformChoices, publisherSlug, softwareBuiltOn, softwareForTablet,
-  softwarePlatformsLabel, softwareTargetsLabel, softwareLicenseLabel,
+  softwarePlatformsLabel, softwareTargetsLabel, softwareTargetsShortLabel, TARGETS_SHORT_MAX, softwareLicenseLabel,
 } from "./software-helpers.js";
 
 const OTD = "opentabletdriver.software.opentabletdriver";
@@ -53,6 +53,43 @@ describe("software helpers", () => {
       BasedOn: [{ SoftwareId: "thesevenpens.software.opentabletartist", Relationship: "FORK" }, { SoftwareId: OTD, Relationship: "FORK" }],
       Targets: [{ Label: "RTM-500" }],
     })).toBe("RTM-500; all OTD-supported tablets");
+  });
+});
+
+describe("softwareTargetsShortLabel", () => {
+  const listed = (...labels: string[]) => labels.map((Label) => ({ Label }));
+
+  it("shows a short list in full", () => {
+    const s = { TargetScope: "SPECIFIC" as const, Targets: listed("HS64", "HS611") };
+    expect(softwareTargetsShortLabel(s)).toBe("HS64, HS611");
+    expect(softwareTargetsShortLabel({})).toBe("");
+  });
+
+  it("uses the summary with the tablet count, and leaves the full label alone", () => {
+    const s = { TargetSummary: "Legacy Wacom serial tablets", Targets: listed("XD-0405-R", "SD-421E") };
+    expect(softwareTargetsShortLabel(s)).toBe("Legacy Wacom serial tablets (2)");
+    expect(softwareTargetsLabel(s)).toBe("XD-0405-R, SD-421E");
+  });
+
+  it("cuts a long list to the tablets that fit, counting the rest", () => {
+    const Targets = listed("Wacom Intuos CTL-490", "Wacom Intuos CTH-490", "Wacom Intuos CTL-690", "Wacom Intuos CTH-690");
+    const label = softwareTargetsShortLabel({ Targets });
+    expect(label).toBe("Wacom Intuos CTL-490, Wacom Intuos CTH-490 +2 more");
+    expect(label.length).toBeLessThanOrEqual(TARGETS_SHORT_MAX);
+  });
+
+  it("keeps one tablet when even that is too long, and never cuts a single target", () => {
+    const long = "x".repeat(TARGETS_SHORT_MAX + 1);
+    expect(softwareTargetsShortLabel({ Targets: listed(long, "b") })).toBe(`${long} +1 more`);
+    expect(softwareTargetsShortLabel({ Targets: listed(long) })).toBe(long);
+  });
+
+  it("still says a project covers its base driver's tablets", () => {
+    expect(softwareTargetsShortLabel({
+      TargetScope: "ALL_OF_BASE",
+      BasedOn: [{ SoftwareId: OTD, Relationship: "FORK" }],
+      Targets: listed("Huion Inspiroy RTM-500", "Huion Inspiroy RTP-700"),
+    })).toBe("Huion Inspiroy RTM-500 +1 more; all OTD-supported tablets");
   });
 });
 

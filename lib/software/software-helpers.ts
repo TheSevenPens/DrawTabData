@@ -138,18 +138,50 @@ export const BASE_DRIVER_SHORT_NAMES: Record<string, string> = {
   "digimend.software.digimend": "DIGImend",
 };
 
-/** Targets as one display string: "Intuos Pro Small (PTH-451)", untested
- * ones marked. */
-export function softwareTargetsLabel(s: Pick<Software, "TargetScope" | "Targets" | "BasedOn">): string {
-  const targets = s.Targets ?? [];
-  const listed = targets.map((t) => (t.Tested === "LISTED" ? `${t.Label} (untested)` : t.Label));
-  if (s.TargetScope === "ALL_OF_BASE") {
-    const bases = (s.BasedOn ?? []).map((b) => b.SoftwareId);
-    // A fork of a fork (OpenTabletArtist -> OTD) still names the driver.
-    const base = bases.find((id) => id in BASE_DRIVER_SHORT_NAMES) ?? bases[0];
-    const short = base ? BASE_DRIVER_SHORT_NAMES[base] ?? base.split(".")[2] : "base driver";
-    const all = `All ${short}-supported tablets`;
-    return listed.length ? `${listed.join(", ")}; ${all.charAt(0).toLowerCase()}${all.slice(1)}` : all;
+type TargetsInput = Pick<Software, "TargetScope" | "Targets" | "BasedOn">;
+
+const targetLabels = (s: TargetsInput): string[] =>
+  (s.Targets ?? []).map((t) => (t.Tested === "LISTED" ? `${t.Label} (untested)` : t.Label));
+
+/** "All OTD-supported tablets" for ALL_OF_BASE, otherwise "". */
+function baseTargetsLabel(s: TargetsInput): string {
+  if (s.TargetScope !== "ALL_OF_BASE") return "";
+  const bases = (s.BasedOn ?? []).map((b) => b.SoftwareId);
+  // A fork of a fork (OpenTabletArtist -> OTD) still names the driver.
+  const base = bases.find((id) => id in BASE_DRIVER_SHORT_NAMES) ?? bases[0];
+  const short = base ? BASE_DRIVER_SHORT_NAMES[base] ?? base.split(".")[2] : "base driver";
+  return `All ${short}-supported tablets`;
+}
+
+/** "<listed>; all OTD-supported tablets", or whichever half exists. */
+function joinTargets(listed: string, all: string): string {
+  if (!listed || !all) return listed || all;
+  return `${listed}; ${all.charAt(0).toLowerCase()}${all.slice(1)}`;
+}
+
+/** Targets as one string, every tablet named: "Intuos Pro Small (PTH-451)",
+ * untested ones marked. The full value that filters, search and exports use. */
+export function softwareTargetsLabel(s: TargetsInput): string {
+  return joinTargets(targetLabels(s).join(", "), baseTargetsLabel(s));
+}
+
+/** Longest target text a table cell shows before it is shortened. */
+export const TARGETS_SHORT_MAX = 60;
+
+/** Targets for a table cell. The record's TargetSummary with the number of
+ * tablets behind it, when there is one; otherwise the full label, cut to the
+ * first tablets "+N more" when it runs past TARGETS_SHORT_MAX characters. */
+export function softwareTargetsShortLabel(s: TargetsInput & Pick<Software, "TargetSummary">): string {
+  const labels = targetLabels(s);
+  const all = baseTargetsLabel(s);
+  if (s.TargetSummary) return joinTargets(`${s.TargetSummary} (${labels.length})`, all);
+
+  const full = softwareTargetsLabel(s);
+  if (full.length <= TARGETS_SHORT_MAX || labels.length < 2) return full;
+  // Always at least one tablet, even if it alone is over the limit.
+  for (let shown = labels.length - 1; shown > 1; shown--) {
+    const short = joinTargets(`${labels.slice(0, shown).join(", ")} +${labels.length - shown} more`, all);
+    if (short.length <= TARGETS_SHORT_MAX) return short;
   }
-  return listed.join(", ");
+  return joinTargets(`${labels[0]} +${labels.length - 1} more`, all);
 }

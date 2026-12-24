@@ -1353,6 +1353,7 @@
           "Tested": "LISTED"
         }
       ],
+      "TargetSummary": "Legacy Wacom serial tablets",
       "TargetNote": "Old serial-port Wacom tablets (Wacom II, II-S, IV, IVe and V ROMs). Needs a serial port or serial-to-USB adapter.",
       "TechStack": [
         "Python",

@@ -4,7 +4,7 @@ import {
 } from "../schemas.js";
 import type { FieldDisplayDef, Step } from "@thesevenpens/queriton";
 import {
-  softwareKindLabel, softwarePlatformsLabel, softwareLicenseLabel, softwareTargetsLabel,
+  softwareKindLabel, softwarePlatformsLabel, softwareLicenseLabel, softwareTargetsLabel, softwareTargetsShortLabel,
   softwareCategoriesLabel, softwarePricingLabel, SOFTWARE_RELATIONSHIP_LABELS,
 } from "../software/software-helpers.js";
 
@@ -81,8 +81,10 @@ export const SOFTWARE_FIELDS: FieldDisplayDef<Software>[] = [
     type: "enum", enumValues: [...SOFTWARE_TARGET_SCOPES], group: "Driver",
   },
   {
-    key: "Targets", label: "Target Tablets", getValue: (s) => softwareTargetsLabel(s), type: "string", group: "Driver",
+    key: "Targets", label: "Target Tablets", getValue: (s) => softwareTargetsLabel(s),
+    getDisplayValue: (s) => softwareTargetsShortLabel(s), type: "string", group: "Driver",
   },
+  { key: "TargetSummary", label: "Target Summary", getValue: (s) => s.TargetSummary ?? "", type: "string", group: "Driver" },
   {
     key: "TargetTabletIds", label: "Target Tablet IDs",
     getValue: (s) => (s.Targets ?? []).map((t) => t.TabletEntityId).filter(Boolean).join(", "),
