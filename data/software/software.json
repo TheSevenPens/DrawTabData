@@ -410,6 +410,36 @@
       ]
     },
     {
+      "EntityId": "certual.software.osupoint",
+      "Name": "osu!Point",
+      "Publisher": "Certual",
+      "Kind": "DRIVER",
+      "Origin": "COMMUNITY",
+      "Platforms": [
+        "WINDOWS",
+        "LINUX"
+      ],
+      "PlatformNotes": "Windows (x64); Linux edition on a separate branch",
+      "FirstReleaseDate": "2026-09",
+      "License": "GPL-3.0",
+      "RepoURL": "https://github.com/Certual/osuPoint",
+      "RelationshipNote": "OTD relationship: No - independent C++20 driver reading raw HID reports directly",
+      "TargetScope": "BROAD",
+      "TargetNote": "170+ built-in tablet profiles across Wacom, XP-Pen, Huion, Gaomon, VEIKK, UC-Logic, Artisul, Ugee, and Xencelabs, plus custom .cfg overrides",
+      "TechStack": [
+        "C++20",
+        "Win32",
+        "GDI+",
+        "HID",
+        "hidraw / uinput (Linux)"
+      ],
+      "AIAssistance": "NOT_DISCLOSED",
+      "Notes": "Low-latency tablet driver focused on osu! and pen input. Bypasses the Windows input pipeline via raw HID and NtUserSendInput, with built-in filter plugins (extrapolation, anti-noise, smoothing, reconstructor, temporal resampler).",
+      "_id": "d90d5cd7-4a58-4a11-97f3-c4a375b0ddcd",
+      "_CreateDate": "2026-12-27T00:00:00.000Z",
+      "_ModifiedDate": "2026-12-27T00:00:00.000Z"
+    },
+    {
       "EntityId": "cooldogstudios.software.kalapaint",
       "Name": "Kala Paint",
       "Publisher": "Cooldog Studios",
