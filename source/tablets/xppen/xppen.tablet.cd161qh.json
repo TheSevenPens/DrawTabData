@@ -3,7 +3,7 @@
     "EntityId": "xppen.tablet.cd161qh",
     "_id": "715d8547-df0b-4a19-be93-a86516bfd48b",
     "_CreateDate": "2026-11-26T04:53:17.671Z",
-    "_ModifiedDate": "2026-12-06T07:34:13Z"
+    "_ModifiedDate": "2026-12-31T06:09:34.299Z"
   },
   "Model": {
     "Brand": "XPPEN",
@@ -26,6 +26,14 @@
         "Author": "XPPen",
         "ContentType": "HTML",
         "PublishDate": "2026-11-16"
+      },
+      {
+        "Type": "REVIEW",
+        "URL": "https://www.youtube.com/watch?v=30kBHQ73kQA",
+        "Title": "Tablets & Chill: XP-Pen Artist 16 3rd 2.5K, Chat, Q&A",
+        "Author": "Seven Pens",
+        "PublishDate": "2026-12-06",
+        "ContentType": "VIDEO"
       }
     ],
     "ReleaseDate": "2026-11-16",
